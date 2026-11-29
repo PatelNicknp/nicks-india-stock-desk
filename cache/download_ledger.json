@@ -1,6 +1,10 @@
 {
  "incomplete": {
   "statements": [
+   "ARTEMISMED",
+   "INDRAYANIPP",
+   "FRATELLIPP",
+   "AANJAAY",
    "POWERIETF",
    "THAKKERS",
    "FRONTCORP",
@@ -196,18 +200,14 @@
    "GROWWDEFNC",
    "FMCGIETF",
    "FMCGADD",
-   "FLEXIADD",
-   "FINIETF",
-   "EVINDIA",
-   "EVIETF",
-   "ESG"
+   "FLEXIADD"
   ]
  },
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-11-29T01:00Z",
-   "fails": 28,
+   "cooldown_until": "2026-11-30T01:13Z",
+   "fails": 29,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
@@ -217,8 +217,8 @@
   },
   "NSE results": {
    "cooldown_until": "",
-   "fails": 0,
-   "last_error": ""
+   "fails": 1,
+   "last_error": "skipped after repeated failures in this run"
   },
   "NSE shareholding": {
    "cooldown_until": "",
@@ -241,9 +241,9 @@
    "last_error": ""
   },
   "Yahoo NS": {
-   "cooldown_until": "2026-11-29T01:00Z",
-   "fails": 3,
-   "last_error": "skipped after repeated failures in this run"
+   "cooldown_until": "",
+   "fails": 0,
+   "last_error": ""
   }
  },
  "stalls": {
@@ -434,12 +434,12 @@
   },
   "statements:AANJAAY": {
    "kind": "statements",
-   "last_on": "2026-11-29",
-   "note": "no statement source answered",
-   "retry_after": "2026-11-30",
+   "last_on": "2026-11-30",
+   "note": "quote only, no results",
+   "retry_after": "2026-12-07",
    "since": "2026-11-26",
    "ticker": "AANJAAY",
-   "tries": 4
+   "tries": 5
   },
   "statements:AARNAV": {
    "kind": "statements",
@@ -495,15 +495,6 @@
    "ticker": "ABSLPSE",
    "tries": 2
   },
-  "statements:AGL": {
-   "kind": "statements",
-   "last_on": "2026-11-23",
-   "note": "quote only, no results",
-   "retry_after": "2026-11-30",
-   "since": "2026-11-16",
-   "ticker": "AGL",
-   "tries": 2
-  },
   "statements:AGVENTURES": {
    "kind": "statements",
    "last_on": "2026-11-25",
@@ -551,12 +542,12 @@
   },
   "statements:ARTEMISMED": {
    "kind": "statements",
-   "last_on": "2026-11-23",
+   "last_on": "2026-11-30",
    "note": "quote only, no results",
-   "retry_after": "2026-11-30",
+   "retry_after": "2026-12-07",
    "since": "2026-11-16",
    "ticker": "ARTEMISMED",
-   "tries": 2
+   "tries": 3
   },
   "statements:AUTOIETF": {
    "kind": "statements",
@@ -1028,12 +1019,12 @@
   },
   "statements:FRATELLIPP": {
    "kind": "statements",
-   "last_on": "2026-11-29",
-   "note": "no statement source answered",
-   "retry_after": "2026-11-30",
+   "last_on": "2026-11-30",
+   "note": "quote only, no results",
+   "retry_after": "2026-12-07",
    "since": "2026-11-27",
    "ticker": "FRATELLIPP",
-   "tries": 3
+   "tries": 4
   },
   "statements:FRONTCORP": {
    "kind": "statements",
@@ -1352,12 +1343,12 @@
   },
   "statements:INDRAYANIPP": {
    "kind": "statements",
-   "last_on": "2026-11-29",
-   "note": "no statement source answered",
-   "retry_after": "2026-11-30",
+   "last_on": "2026-11-30",
+   "note": "quote only, no results",
+   "retry_after": "2026-12-07",
    "since": "2026-11-27",
    "ticker": "INDRAYANIPP",
-   "tries": 3
+   "tries": 4
   },
   "statements:INFRA": {
    "kind": "statements",
