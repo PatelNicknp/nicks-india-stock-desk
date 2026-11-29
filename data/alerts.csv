@@ -1,2 +1,5 @@
 ticker,kind,text,score,score_prev,verdict,verdict_prev,price,data_status,note,disclaimer
+TURTLEMINT,verdict_change,TURTLEMINT changed from HOLD to AVOID.,2,4,AVOID,HOLD,67.76,OK,,"Research only. Not a recommendation to buy or sell. This desk never places trades. Stocks only, no option contracts."
+TURTLEMINT,score_jump,TURTLEMINT score moved from 4 to 2.,2,4,AVOID,HOLD,67.76,OK,,"Research only. Not a recommendation to buy or sell. This desk never places trades. Stocks only, no option contracts."
+TURTLEMINT,score_cross,TURTLEMINT crossed the hold line (4).,2,4,AVOID,HOLD,67.76,OK,,"Research only. Not a recommendation to buy or sell. This desk never places trades. Stocks only, no option contracts."
 LASERPOWER,score_jump,LASERPOWER score moved from 1 to -1.,-1,1,AVOID,AVOID,190.03,OK,,"Research only. Not a recommendation to buy or sell. This desk never places trades. Stocks only, no option contracts."
