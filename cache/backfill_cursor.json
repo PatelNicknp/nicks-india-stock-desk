@@ -21,8 +21,8 @@
   "GOLDENTOBC": "2026-12-07",
   "GUJRAFFIA": "2026-12-02",
   "IL&FSTRANS": "2026-12-02",
-  "LAKPRE": "2026-12-01",
-  "ORTEL": "2026-12-01",
+  "LAKPRE": "2026-12-08",
+  "ORTEL": "2026-12-08",
   "ZODIAC": "2026-12-02",
   "SHIVAM-RE1": "2026-11-23",
   "08AGG": "2026-12-02",
@@ -202,7 +202,7 @@
   "OILIETF": "2026-12-02",
   "OIVL": "2026-12-02",
   "ORIENTTR": "2026-12-02",
-  "RAJVIR": "2026-12-01",
+  "RAJVIR": "2026-12-08",
   "11QPR": "2026-12-03",
   "ABSLMSCIN": "2026-12-02",
   "KLIFESTYL": "2026-12-02",
@@ -313,9 +313,9 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-11-30T22:59Z",
- "last_statements_ok": 0,
- "last_statements_fail": 6,
+ "last_batch_at": "2026-11-30T23:54Z",
+ "last_statements_ok": 76,
+ "last_statements_fail": 0,
  "last_shareholding_ok": 183,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
@@ -448,14 +448,14 @@
   },
   "LAKPRE": {
    "count": 0,
-   "last_on": "2026-11-24",
-   "retry_after": "2026-12-01",
+   "last_on": "2026-12-01",
+   "retry_after": "2026-12-08",
    "note": "quote only, no results"
   },
   "ORTEL": {
    "count": 0,
-   "last_on": "2026-11-24",
-   "retry_after": "2026-12-01",
+   "last_on": "2026-12-01",
+   "retry_after": "2026-12-08",
    "note": "quote only, no results"
   },
   "ZODIAC": {
@@ -1534,8 +1534,8 @@
   },
   "RAJVIR": {
    "count": 0,
-   "last_on": "2026-11-24",
-   "retry_after": "2026-12-01",
+   "last_on": "2026-12-01",
+   "retry_after": "2026-12-08",
    "note": "quote only, no results"
   },
   "11QPR": {

@@ -1,6 +1,9 @@
 {
  "incomplete": {
   "statements": [
+   "RAJVIR",
+   "ORTEL",
+   "LAKPRE",
    "RRPDEFENSE",
    "TCC",
    "SINGERIND",
@@ -197,10 +200,7 @@
    "HDFCNEXT50",
    "HDFCMOMENT",
    "HDFCMID150",
-   "HDFCLOWVOL",
-   "HDFCGROWTH",
-   "HDFCBSE500",
-   "HARCR"
+   "HDFCLOWVOL"
   ]
  },
  "needs_person": {},
@@ -216,8 +216,8 @@
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE results": {
-   "cooldown_until": "",
-   "fails": 2,
+   "cooldown_until": "2026-12-01T05:37Z",
+   "fails": 3,
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE shareholding": {
@@ -242,8 +242,8 @@
   },
   "Yahoo NS": {
    "cooldown_until": "",
-   "fails": 1,
-   "last_error": "skipped after repeated failures in this run"
+   "fails": 0,
+   "last_error": ""
   }
  },
  "stalls": {
@@ -257,7 +257,7 @@
   },
   "statements": {
    "cooldown_until": "",
-   "runs": 1
+   "runs": 0
   }
  },
  "unavailable": {
@@ -1568,12 +1568,12 @@
   },
   "statements:LAKPRE": {
    "kind": "statements",
-   "last_on": "2026-11-24",
+   "last_on": "2026-12-01",
    "note": "quote only, no results",
-   "retry_after": "2026-12-01",
+   "retry_after": "2026-12-08",
    "since": "2026-11-16",
    "ticker": "LAKPRE",
-   "tries": 2
+   "tries": 3
   },
   "statements:LARGEMID50": {
    "kind": "statements",
@@ -2234,12 +2234,12 @@
   },
   "statements:ORTEL": {
    "kind": "statements",
-   "last_on": "2026-11-24",
+   "last_on": "2026-12-01",
    "note": "quote only, no results",
-   "retry_after": "2026-12-01",
+   "retry_after": "2026-12-08",
    "since": "2026-11-16",
    "ticker": "ORTEL",
-   "tries": 2
+   "tries": 3
   },
   "statements:PHARMABEES": {
    "kind": "statements",
@@ -2351,12 +2351,12 @@
   },
   "statements:RAJVIR": {
    "kind": "statements",
-   "last_on": "2026-11-24",
+   "last_on": "2026-12-01",
    "note": "quote only, no results",
-   "retry_after": "2026-12-01",
+   "retry_after": "2026-12-08",
    "since": "2026-11-16",
    "ticker": "RAJVIR",
-   "tries": 2
+   "tries": 3
   },
   "statements:RALEGRA": {
    "kind": "statements",
