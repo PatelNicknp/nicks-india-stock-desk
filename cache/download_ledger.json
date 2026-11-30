@@ -1,6 +1,7 @@
 {
  "incomplete": {
   "statements": [
+   "RRPDEFENSE",
    "TCC",
    "SINGERIND",
    "GOLDENTOBC",
@@ -199,20 +200,19 @@
    "HDFCLOWVOL",
    "HDFCGROWTH",
    "HDFCBSE500",
-   "HARCR",
-   "GROWWRAIL"
+   "HARCR"
   ]
  },
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-11-30T01:13Z",
-   "fails": 29,
+   "cooldown_until": "2026-11-30T21:51Z",
+   "fails": 30,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
-   "cooldown_until": "2026-11-30T15:11Z",
-   "fails": 62,
+   "cooldown_until": "2026-11-30T21:51Z",
+   "fails": 63,
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE results": {
@@ -755,6 +755,15 @@
    "since": "2026-11-16",
    "ticker": "BSLSENETFG",
    "tries": 2
+  },
+  "statements:COFI": {
+   "kind": "statements",
+   "last_on": "2026-11-30",
+   "note": "no statement source answered",
+   "retry_after": "2026-12-01",
+   "since": "2026-11-30",
+   "ticker": "COFI",
+   "tries": 1
   },
   "statements:COMMOIETF": {
    "kind": "statements",
@@ -2342,12 +2351,12 @@
   },
   "statements:RRPDEFENSE": {
    "kind": "statements",
-   "last_on": "2026-11-16",
+   "last_on": "2026-11-30",
    "note": "quote only, no results",
-   "retry_after": "2026-11-23",
+   "retry_after": "2026-12-07",
    "since": "2026-11-16",
    "ticker": "RRPDEFENSE",
-   "tries": 1
+   "tries": 2
   },
   "statements:SANCF": {
    "kind": "statements",
@@ -2592,6 +2601,15 @@
    "ticker": "SHIVAM-RE1",
    "tries": 1
   },
+  "statements:SHRADDHAPP": {
+   "kind": "statements",
+   "last_on": "2026-11-30",
+   "note": "no statement source answered",
+   "retry_after": "2026-12-01",
+   "since": "2026-11-30",
+   "ticker": "SHRADDHAPP",
+   "tries": 1
+  },
   "statements:SICAPIT": {
    "kind": "statements",
    "last_on": "2026-11-26",
@@ -2663,6 +2681,15 @@
    "since": "2026-11-16",
    "ticker": "SML100CASE",
    "tries": 2
+  },
+  "statements:SMLMAH-RE": {
+   "kind": "statements",
+   "last_on": "2026-11-30",
+   "note": "no statement source answered",
+   "retry_after": "2026-12-01",
+   "since": "2026-11-30",
+   "ticker": "SMLMAH-RE",
+   "tries": 1
   },
   "statements:SNXT30BEES": {
    "kind": "statements",
