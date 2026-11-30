@@ -1,6 +1,11 @@
 {
  "incomplete": {
   "statements": [
+   "TCC",
+   "SINGERIND",
+   "GOLDENTOBC",
+   "ELCIDIN",
+   "DISAQ",
    "AARNAV",
    "ARTEMISMED",
    "INDRAYANIPP",
@@ -195,12 +200,7 @@
    "HDFCGROWTH",
    "HDFCBSE500",
    "HARCR",
-   "GROWWRAIL",
-   "GROWWPOWER",
-   "GROWWHOSPI",
-   "GROWWDEFNC",
-   "FMCGIETF",
-   "FMCGADD"
+   "GROWWRAIL"
   ]
  },
  "needs_person": {},
@@ -217,7 +217,7 @@
   },
   "NSE results": {
    "cooldown_until": "",
-   "fails": 1,
+   "fails": 2,
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE shareholding": {
@@ -821,12 +821,12 @@
   },
   "statements:DISAQ": {
    "kind": "statements",
-   "last_on": "2026-11-23",
+   "last_on": "2026-11-30",
    "note": "quote only, no results",
-   "retry_after": "2026-11-30",
+   "retry_after": "2026-12-07",
    "since": "2026-11-16",
    "ticker": "DISAQ",
-   "tries": 2
+   "tries": 3
   },
   "statements:DIVIDEND": {
    "kind": "statements",
@@ -875,12 +875,12 @@
   },
   "statements:ELCIDIN": {
    "kind": "statements",
-   "last_on": "2026-11-23",
+   "last_on": "2026-11-30",
    "note": "quote only, no results",
-   "retry_after": "2026-11-30",
+   "retry_after": "2026-12-07",
    "since": "2026-11-16",
    "ticker": "ELCIDIN",
-   "tries": 2
+   "tries": 3
   },
   "statements:ELMDIV": {
    "kind": "statements",
@@ -1037,12 +1037,12 @@
   },
   "statements:GOLDENTOBC": {
    "kind": "statements",
-   "last_on": "2026-11-23",
+   "last_on": "2026-11-30",
    "note": "quote only, no results",
-   "retry_after": "2026-11-30",
+   "retry_after": "2026-12-07",
    "since": "2026-11-16",
    "ticker": "GOLDENTOBC",
-   "tries": 2
+   "tries": 3
   },
   "statements:GROWWDEFNC": {
    "kind": "statements",
@@ -2603,12 +2603,12 @@
   },
   "statements:SINGERIND": {
    "kind": "statements",
-   "last_on": "2026-11-23",
+   "last_on": "2026-11-30",
    "note": "quote only, no results",
-   "retry_after": "2026-11-30",
+   "retry_after": "2026-12-07",
    "since": "2026-11-16",
    "ticker": "SINGERIND",
-   "tries": 2
+   "tries": 3
   },
   "statements:SMALL250": {
    "kind": "statements",
@@ -2702,12 +2702,12 @@
   },
   "statements:TCC": {
    "kind": "statements",
-   "last_on": "2026-11-23",
+   "last_on": "2026-11-30",
    "note": "quote only, no results",
-   "retry_after": "2026-11-30",
+   "retry_after": "2026-12-07",
    "since": "2026-11-16",
    "ticker": "TCC",
-   "tries": 2
+   "tries": 3
   },
   "statements:TEAM24": {
    "kind": "statements",
