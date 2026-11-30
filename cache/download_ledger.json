@@ -206,13 +206,13 @@
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-11-30T21:51Z",
-   "fails": 30,
+   "cooldown_until": "2026-12-01T04:45Z",
+   "fails": 31,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
-   "cooldown_until": "2026-11-30T21:51Z",
-   "fails": 63,
+   "cooldown_until": "2026-12-01T04:45Z",
+   "fails": 64,
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE results": {
@@ -242,8 +242,8 @@
   },
   "Yahoo NS": {
    "cooldown_until": "",
-   "fails": 0,
-   "last_error": ""
+   "fails": 1,
+   "last_error": "skipped after repeated failures in this run"
   }
  },
  "stalls": {
@@ -257,7 +257,7 @@
   },
   "statements": {
    "cooldown_until": "",
-   "runs": 0
+   "runs": 1
   }
  },
  "unavailable": {
@@ -758,12 +758,12 @@
   },
   "statements:COFI": {
    "kind": "statements",
-   "last_on": "2026-11-30",
+   "last_on": "2026-12-01",
    "note": "no statement source answered",
-   "retry_after": "2026-12-01",
+   "retry_after": "2026-12-02",
    "since": "2026-11-30",
    "ticker": "COFI",
-   "tries": 1
+   "tries": 2
   },
   "statements:COMMOIETF": {
    "kind": "statements",
@@ -1422,6 +1422,24 @@
    "ticker": "INTERNET",
    "tries": 2
   },
+  "statements:INVPRECQ": {
+   "kind": "statements",
+   "last_on": "2026-12-01",
+   "note": "no statement source answered",
+   "retry_after": "2026-12-02",
+   "since": "2026-12-01",
+   "ticker": "INVPRECQ",
+   "tries": 1
+  },
+  "statements:IPRINGLTD": {
+   "kind": "statements",
+   "last_on": "2026-12-01",
+   "note": "no statement source answered",
+   "retry_after": "2026-12-02",
+   "since": "2026-12-01",
+   "ticker": "IPRINGLTD",
+   "tries": 1
+  },
   "statements:ISIFHLSG": {
    "kind": "statements",
    "last_on": "2026-11-19",
@@ -1429,6 +1447,15 @@
    "retry_after": "2026-11-26",
    "since": "2026-11-19",
    "ticker": "ISIFHLSG",
+   "tries": 1
+  },
+  "statements:ISTLTD": {
+   "kind": "statements",
+   "last_on": "2026-12-01",
+   "note": "no statement source answered",
+   "retry_after": "2026-12-02",
+   "since": "2026-12-01",
+   "ticker": "ISTLTD",
    "tries": 1
   },
   "statements:ITADD": {
@@ -2603,12 +2630,12 @@
   },
   "statements:SHRADDHAPP": {
    "kind": "statements",
-   "last_on": "2026-11-30",
+   "last_on": "2026-12-01",
    "note": "no statement source answered",
-   "retry_after": "2026-12-01",
+   "retry_after": "2026-12-02",
    "since": "2026-11-30",
    "ticker": "SHRADDHAPP",
-   "tries": 1
+   "tries": 2
   },
   "statements:SICAPIT": {
    "kind": "statements",
@@ -2684,12 +2711,12 @@
   },
   "statements:SMLMAH-RE": {
    "kind": "statements",
-   "last_on": "2026-11-30",
+   "last_on": "2026-12-01",
    "note": "no statement source answered",
-   "retry_after": "2026-12-01",
+   "retry_after": "2026-12-02",
    "since": "2026-11-30",
    "ticker": "SMLMAH-RE",
-   "tries": 1
+   "tries": 2
   },
   "statements:SNXT30BEES": {
    "kind": "statements",
