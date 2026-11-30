@@ -249,7 +249,7 @@
  "stalls": {
   "prices": {
    "cooldown_until": "",
-   "runs": 0
+   "runs": 1
   },
   "shareholding": {
    "cooldown_until": "",
@@ -263,12 +263,12 @@
  "unavailable": {
   "prices:BAGMANE": {
    "kind": "prices",
-   "last_on": "2026-11-23",
+   "last_on": "2026-11-30",
    "note": "Stooq and Yahoo had no daily bars. The saved file was not changed for this name.",
-   "retry_after": "2026-11-30",
+   "retry_after": "2026-12-07",
    "since": "2026-11-09",
    "ticker": "BAGMANE",
-   "tries": 3
+   "tries": 4
   },
   "prices:DUMMYHEG": {
    "kind": "prices",
@@ -281,12 +281,12 @@
   },
   "prices:DUMMYINXGN": {
    "kind": "prices",
-   "last_on": "2026-11-23",
+   "last_on": "2026-11-30",
    "note": "Stooq and Yahoo had no daily bars. The saved file was not changed for this name.",
-   "retry_after": "2026-11-30",
+   "retry_after": "2026-12-07",
    "since": "2026-11-09",
    "ticker": "DUMMYINXGN",
-   "tries": 3
+   "tries": 4
   },
   "prices:PRAXIS-RE3": {
    "kind": "prices",
@@ -295,6 +295,15 @@
    "retry_after": "2026-12-03",
    "since": "2026-11-26",
    "ticker": "PRAXIS-RE3",
+   "tries": 1
+  },
+  "prices:SMLMAH-RE": {
+   "kind": "prices",
+   "last_on": "2026-11-30",
+   "note": "Stooq and Yahoo had no daily bars. The saved file was not changed for this name.",
+   "retry_after": "2026-12-07",
+   "since": "2026-11-30",
+   "ticker": "SMLMAH-RE",
    "tries": 1
   },
   "prices:SUVID-RE": {
