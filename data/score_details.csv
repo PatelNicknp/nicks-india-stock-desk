@@ -16911,22 +16911,6 @@ CSLFINANCE,Sentiment,Institutional 13F trend,0,zero,,,
 CSLFINANCE,Sentiment,Insider buys vs sells,,n/a,,,
 CSLFINANCE,Earnings,Latest earnings vs estimate,,n/a,,,
 CSLFINANCE,Sector,"Sector vs S&P 500, 3 months",1,plus 1,0.79,,
-DELPHIFX,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
-DELPHIFX,Technical,Oscillator (RSI-14),0,zero,44.9,,
-DELPHIFX,Financials,Forward P/E (lower is better),,n/a,,341.91659119715536,
-DELPHIFX,Financials,Trailing P/E (lower is better),,n/a,,341.91659119715536,
-DELPHIFX,Financials,Price / sales (lower is better),1,plus 1,0.10371353742511435,1.7292020938883281,1.0
-DELPHIFX,Financials,Debt / equity (lower is better),-1,minus 1,0.5329813687421144,0.08876749790088263,-1.0
-DELPHIFX,Financials,Price / free cash flow (lower is better),1,plus 1,2.613230002794354,128.7919174112739,1.0
-DELPHIFX,Financials,Revenue growth (higher is better),1,plus 1,-18.8,-15.15,-1.0
-DELPHIFX,Financials,EPS growth (higher is better),,n/a,,1.26,
-DELPHIFX,Financials,Return on equity (higher is better),-1,minus 1,1.33,5.0,-1.0
-DELPHIFX,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-DELPHIFX,Sentiment,Analyst rating,,n/a,,,
-DELPHIFX,Sentiment,Institutional 13F trend,0,zero,,,
-DELPHIFX,Sentiment,Insider buys vs sells,,n/a,,,
-DELPHIFX,Earnings,Latest earnings vs estimate,1,plus 1,,,
-DELPHIFX,Sector,"Sector vs S&P 500, 3 months",1,plus 1,-15.19,,
 DHANBANK,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 DHANBANK,Technical,Oscillator (RSI-14),0,zero,58.5,,
 DHANBANK,Financials,Forward P/E (lower is better),,n/a,,18.34235732172943,
@@ -22815,6 +22799,22 @@ CMPDI,Sentiment,Institutional 13F trend,0,zero,,,
 CMPDI,Sentiment,Insider buys vs sells,,n/a,,,
 CMPDI,Earnings,Latest earnings vs estimate,,n/a,,,
 CMPDI,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-31.61,,
+DELPHIFX,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
+DELPHIFX,Technical,Oscillator (RSI-14),0,zero,44.9,,
+DELPHIFX,Financials,Forward P/E (lower is better),,n/a,,341.91659119715536,
+DELPHIFX,Financials,Trailing P/E (lower is better),,n/a,,341.91659119715536,
+DELPHIFX,Financials,Price / sales (lower is better),1,plus 1,0.10865256036201791,1.7292020938883281,1.0
+DELPHIFX,Financials,Debt / equity (lower is better),-1,minus 1,0.5329813687421144,0.08876749790088263,-1.0
+DELPHIFX,Financials,Price / free cash flow (lower is better),1,plus 1,2.6296372022571166,128.7919174112739,1.0
+DELPHIFX,Financials,Revenue growth (higher is better),1,plus 1,-18.8,-15.15,-1.0
+DELPHIFX,Financials,EPS growth (higher is better),-1,minus 1,122.15,-43.06,1.0
+DELPHIFX,Financials,Return on equity (higher is better),-1,minus 1,-4.55,5.0,-1.0
+DELPHIFX,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+DELPHIFX,Sentiment,Analyst rating,,n/a,,,
+DELPHIFX,Sentiment,Institutional 13F trend,0,zero,,,
+DELPHIFX,Sentiment,Insider buys vs sells,,n/a,,,
+DELPHIFX,Earnings,Latest earnings vs estimate,1,plus 1,,,
+DELPHIFX,Sector,"Sector vs S&P 500, 3 months",1,plus 1,-15.19,,
 DHAMPURSUG,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 DHAMPURSUG,Technical,Oscillator (RSI-14),1,plus 1,66.5,,
 DHAMPURSUG,Financials,Forward P/E (lower is better),,n/a,,13.971970707454782,
@@ -31794,13 +31794,13 @@ DIVGIITTS,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-25.71,,
 EMPIND,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 EMPIND,Technical,Oscillator (RSI-14),0,zero,42.0,,
 EMPIND,Financials,Forward P/E (lower is better),,n/a,,17.396444196174723,
-EMPIND,Financials,Trailing P/E (lower is better),1,plus 1,10.293582887700536,17.396444196174723,1.0
-EMPIND,Financials,Price / sales (lower is better),1,plus 1,0.7721638247643489,1.1653585417674168,1.0
-EMPIND,Financials,Debt / equity (lower is better),1,plus 1,0.4894279408505276,0.5609269258289018,-1.0
-EMPIND,Financials,Price / free cash flow (lower is better),-1,minus 1,12.768742205182397,8.518159344655198,1.0
+EMPIND,Financials,Trailing P/E (lower is better),1,plus 1,9.404436193081883,17.396444196174723,1.0
+EMPIND,Financials,Price / sales (lower is better),1,plus 1,0.7584790006703861,1.1653585417674168,1.0
+EMPIND,Financials,Debt / equity (lower is better),1,plus 1,0.49633161986790725,0.5609269258289018,-1.0
+EMPIND,Financials,Price / free cash flow (lower is better),-1,minus 1,12.766305967648158,8.518159344655198,1.0
 EMPIND,Financials,Revenue growth (higher is better),-1,minus 1,4.63,-0.01,-1.0
 EMPIND,Financials,EPS growth (higher is better),-1,minus 1,49.62,-1.37,1.0
-EMPIND,Financials,Return on equity (higher is better),1,plus 1,15.96,11.94,1.0
+EMPIND,Financials,Return on equity (higher is better),1,plus 1,17.36,11.94,1.0
 EMPIND,Financials,Dividend yield (higher is better),1,plus 1,2.6,1.81,1.0
 EMPIND,Sentiment,Analyst rating,,n/a,,,
 EMPIND,Sentiment,Institutional 13F trend,0,zero,,,
@@ -41732,7 +41732,7 @@ ITL,Technical,Oscillator (RSI-14),0,zero,54.2,,
 ITL,Financials,Forward P/E (lower is better),,n/a,,13.714034303419822,
 ITL,Financials,Trailing P/E (lower is better),0,zero,13.696596669080376,13.714034303419822,1.0
 ITL,Financials,Price / sales (lower is better),1,plus 1,0.567134614792784,0.7422471965196609,1.0
-ITL,Financials,Debt / equity (lower is better),0,zero,0.2571942770948308,0.24847292271315835,-1.0
+ITL,Financials,Debt / equity (lower is better),0,zero,0.2571942770948308,0.24847292271315835,0.0
 ITL,Financials,Price / free cash flow (lower is better),,n/a,,65.84985822738282,
 ITL,Financials,Revenue growth (higher is better),-1,minus 1,10.69,12.97,0.0
 ITL,Financials,EPS growth (higher is better),-1,minus 1,-12.33,10.01,-1.0
@@ -41959,7 +41959,7 @@ MANCREDIT,Financials,Price / sales (lower is better),1,plus 1,6.977835169476015,
 MANCREDIT,Financials,Debt / equity (lower is better),-1,minus 1,1.9209843186962532,1.096105670254943,-1.0
 MANCREDIT,Financials,Price / free cash flow (lower is better),,n/a,,,
 MANCREDIT,Financials,Revenue growth (higher is better),-1,minus 1,39.59,52.69,1.0
-MANCREDIT,Financials,EPS growth (higher is better),-1,minus 1,10.18,26.83,1.0
+MANCREDIT,Financials,EPS growth (higher is better),-1,minus 1,10.18,26.83,0.0
 MANCREDIT,Financials,Return on equity (higher is better),1,plus 1,10.42,8.21,1.0
 MANCREDIT,Financials,Dividend yield (higher is better),-1,minus 1,0.27,0.43,1.0
 MANCREDIT,Sentiment,Analyst rating,,n/a,,,
@@ -47201,7 +47201,7 @@ ELANGO,Earnings,Latest earnings vs estimate,,n/a,,,
 ELANGO,Sector,"Sector vs S&P 500, 3 months",,n/a,56.71,,
 FLFL,Technical,Trend vs 20-day and 50-day,0,zero,,,
 FLFL,Technical,Oscillator (RSI-14),1,plus 1,51.3,,
-FLFL,Financials,Forward P/E (lower is better),,n/a,0.07880133,,1.0
+FLFL,Financials,Forward P/E (lower is better),,n/a,0.087680355,,1.0
 FLFL,Financials,Trailing P/E (lower is better),,n/a,,,
 FLFL,Financials,Price / sales (lower is better),,n/a,0.00539377222143268,,1.0
 FLFL,Financials,Debt / equity (lower is better),,n/a,,,
@@ -60178,13 +60178,13 @@ FAMILYCARE,Sector,"Sector vs S&P 500, 3 months",1,plus 1,-27.32,,
 GLOTTIS,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 GLOTTIS,Technical,Oscillator (RSI-14),0,zero,37.7,,
 GLOTTIS,Financials,Forward P/E (lower is better),,n/a,,,
-GLOTTIS,Financials,Trailing P/E (lower is better),,n/a,13.163465453077945,,1.0
-GLOTTIS,Financials,Price / sales (lower is better),,n/a,0.16517329159322083,,1.0
-GLOTTIS,Financials,Debt / equity (lower is better),1,plus 1,0.18801830720306856,1.0393357063724782,1.0
+GLOTTIS,Financials,Trailing P/E (lower is better),,n/a,19.934615384615388,,1.0
+GLOTTIS,Financials,Price / sales (lower is better),,n/a,0.16172816200967774,,1.0
+GLOTTIS,Financials,Debt / equity (lower is better),1,plus 1,0.34054186530976654,1.0393357063724782,-1.0
 GLOTTIS,Financials,Price / free cash flow (lower is better),,n/a,,,
 GLOTTIS,Financials,Revenue growth (higher is better),-1,minus 1,-23.22,46.63,-1.0
 GLOTTIS,Financials,EPS growth (higher is better),,n/a,-28.08,,-1.0
-GLOTTIS,Financials,Return on equity (higher is better),-1,minus 1,47.17,108.3,1.0
+GLOTTIS,Financials,Return on equity (higher is better),-1,minus 1,41.24,108.3,1.0
 GLOTTIS,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
 GLOTTIS,Sentiment,Analyst rating,,n/a,,,
 GLOTTIS,Sentiment,Institutional 13F trend,0,zero,,,
