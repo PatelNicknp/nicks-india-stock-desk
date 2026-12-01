@@ -270,6 +270,15 @@
    "ticker": "BAGMANE",
    "tries": 4
   },
+  "prices:BONLON-RE": {
+   "kind": "prices",
+   "last_on": "2026-12-01",
+   "note": "Stooq and Yahoo had no daily bars. The saved file was not changed for this name.",
+   "retry_after": "2026-12-08",
+   "since": "2026-12-01",
+   "ticker": "BONLON-RE",
+   "tries": 1
+  },
   "prices:DUMMYHEG": {
    "kind": "prices",
    "last_on": "2026-11-23",
