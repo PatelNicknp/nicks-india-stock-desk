@@ -1,6 +1,7 @@
 {
  "incomplete": {
   "statements": [
+   "LOWVOL",
    "RAJVIR",
    "ORTEL",
    "LAKPRE",
@@ -199,15 +200,14 @@
    "HDFCNIF100",
    "HDFCNEXT50",
    "HDFCMOMENT",
-   "HDFCMID150",
-   "HDFCLOWVOL"
+   "HDFCMID150"
   ]
  },
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-12-01T04:45Z",
-   "fails": 31,
+   "cooldown_until": "2026-12-01T18:15Z",
+   "fails": 32,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
@@ -737,6 +737,15 @@
    "since": "2026-11-18",
    "ticker": "BNKETFAXIS",
    "tries": 2
+  },
+  "statements:BONLON-RE": {
+   "kind": "statements",
+   "last_on": "2026-12-01",
+   "note": "no statement source answered",
+   "retry_after": "2026-12-02",
+   "since": "2026-12-01",
+   "ticker": "BONLON-RE",
+   "tries": 1
   },
   "statements:BSE500IETF": {
    "kind": "statements",
@@ -1631,12 +1640,12 @@
   },
   "statements:LOWVOL": {
    "kind": "statements",
-   "last_on": "2026-11-17",
+   "last_on": "2026-12-01",
    "note": "quote only, no results",
-   "retry_after": "2026-11-24",
+   "retry_after": "2026-12-08",
    "since": "2026-11-17",
    "ticker": "LOWVOL",
-   "tries": 1
+   "tries": 2
   },
   "statements:LOWVOLIETF": {
    "kind": "statements",

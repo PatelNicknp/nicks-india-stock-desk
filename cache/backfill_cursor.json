@@ -277,7 +277,7 @@
   "TSIFDG": "2026-12-03",
   "IDFSENSEXE": "2026-12-03",
   "FRONTCORP": "2026-12-03",
-  "LOWVOL": "2026-11-24",
+  "LOWVOL": "2026-12-08",
   "BNKETFAXIS": "2026-12-03",
   "NATPLY": "2026-12-03",
   "ISIFHLSG": "2026-11-26",
@@ -292,7 +292,8 @@
   "SHRADDHAPP": "2026-12-02",
   "INVPRECQ": "2026-12-02",
   "IPRINGLTD": "2026-12-02",
-  "ISTLTD": "2026-12-02"
+  "ISTLTD": "2026-12-02",
+  "BONLON-RE": "2026-12-02"
  },
  "shareholding_retry_after": {
   "08AGG": "2026-10-27",
@@ -313,10 +314,10 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-01T11:32Z",
- "last_statements_ok": 0,
- "last_statements_fail": 0,
- "last_shareholding_ok": 183,
+ "last_batch_at": "2026-12-01T12:29Z",
+ "last_statements_ok": 4,
+ "last_statements_fail": 1,
+ "last_shareholding_ok": 186,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
   "BIRET": "2026-12-01",
@@ -345,9 +346,10 @@
   "FRATELLIPP": "2026-12-01",
   "INDRAYANIPP": "2026-12-01",
   "SMLMAH-RE": "2026-12-01",
-  "SHRADDHAPP": "2026-12-01"
+  "SHRADDHAPP": "2026-12-01",
+  "BONLON-RE": "2026-12-01"
  },
- "last_shareholding_empty": 17,
+ "last_shareholding_empty": 14,
  "last_shareholding_skipped": 0,
  "statements_failures": {
   "BAGMANE": {
@@ -1984,8 +1986,8 @@
   },
   "LOWVOL": {
    "count": 0,
-   "last_on": "2026-11-17",
-   "retry_after": "2026-11-24",
+   "last_on": "2026-12-01",
+   "retry_after": "2026-12-08",
    "note": "quote only, no results"
   },
   "BNKETFAXIS": {
@@ -2073,6 +2075,12 @@
    "note": "no statement source answered"
   },
   "ISTLTD": {
+   "count": 1,
+   "last_on": "2026-12-01",
+   "retry_after": "2026-12-02",
+   "note": "no statement source answered"
+  },
+  "BONLON-RE": {
    "count": 1,
    "last_on": "2026-12-01",
    "retry_after": "2026-12-02",
