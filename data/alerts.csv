@@ -1,2 +1,12 @@
 ticker,kind,text,score,score_prev,verdict,verdict_prev,price,data_status,note,disclaimer
-,info,No verdict changes or score crossings this run.,,,,,,OK,,"Research only. Not a recommendation to buy or sell. This desk never places trades. Stocks only, no option contracts."
+ADVENZYMES,verdict_change,ADVENZYMES changed from BUY to HOLD.,7,11,HOLD,BUY,288.95,OK,,"Research only. Not a recommendation to buy or sell. This desk never places trades. Stocks only, no option contracts."
+ADVENZYMES,score_jump,ADVENZYMES score moved from 11 to 7.,7,11,HOLD,BUY,288.95,OK,,"Research only. Not a recommendation to buy or sell. This desk never places trades. Stocks only, no option contracts."
+ADVENZYMES,score_cross,ADVENZYMES crossed the buy line (8).,7,11,HOLD,BUY,288.95,OK,,"Research only. Not a recommendation to buy or sell. This desk never places trades. Stocks only, no option contracts."
+ADANIPOWER,verdict_change,ADANIPOWER changed from AVOID to HOLD.,5,3,HOLD,AVOID,200.55,OK,,"Research only. Not a recommendation to buy or sell. This desk never places trades. Stocks only, no option contracts."
+ADANIPOWER,score_jump,ADANIPOWER score moved from 3 to 5.,5,3,HOLD,AVOID,200.55,OK,,"Research only. Not a recommendation to buy or sell. This desk never places trades. Stocks only, no option contracts."
+ADANIPOWER,score_cross,ADANIPOWER crossed the hold line (4).,5,3,HOLD,AVOID,200.55,OK,,"Research only. Not a recommendation to buy or sell. This desk never places trades. Stocks only, no option contracts."
+AGI,verdict_change,AGI changed from AVOID to HOLD.,4,2,HOLD,AVOID,645.3,OK,,"Research only. Not a recommendation to buy or sell. This desk never places trades. Stocks only, no option contracts."
+AGI,score_jump,AGI score moved from 2 to 4.,4,2,HOLD,AVOID,645.3,OK,,"Research only. Not a recommendation to buy or sell. This desk never places trades. Stocks only, no option contracts."
+AGI,score_cross,AGI crossed the hold line (4).,4,2,HOLD,AVOID,645.3,OK,,"Research only. Not a recommendation to buy or sell. This desk never places trades. Stocks only, no option contracts."
+AEROFLEX,score_jump,AEROFLEX score moved from -3 to 1.,1,-3,AVOID,AVOID,490.85,OK,,"Research only. Not a recommendation to buy or sell. This desk never places trades. Stocks only, no option contracts."
+AARTIPHARM,score_jump,AARTIPHARM score moved from -5 to -1.,-1,-5,AVOID,AVOID,1038.5,OK,,"Research only. Not a recommendation to buy or sell. This desk never places trades. Stocks only, no option contracts."
