@@ -1,6 +1,7 @@
 {
  "incomplete": {
   "statements": [
+   "08AGG",
    "FMCGIETF",
    "FMCGADD",
    "FLEXIADD",
@@ -199,8 +200,7 @@
    "MOM50",
    "MOM30IETF",
    "MOM100",
-   "MOLOWVOL",
-   "MOHEALTH"
+   "MOLOWVOL"
   ]
  },
  "needs_person": {},
@@ -335,12 +335,12 @@
   },
   "statements:08AGG": {
    "kind": "statements",
-   "last_on": "2026-11-25",
+   "last_on": "2026-12-02",
    "note": "quote only, no results",
-   "retry_after": "2026-12-02",
+   "retry_after": "2026-12-09",
    "since": "2026-11-16",
    "ticker": "08AGG",
-   "tries": 2
+   "tries": 3
   },
   "statements:08GPG": {
    "kind": "statements",
@@ -863,6 +863,15 @@
    "since": "2026-11-16",
    "ticker": "CONTCHM",
    "tries": 2
+  },
+  "statements:COSENER": {
+   "kind": "statements",
+   "last_on": "2026-12-02",
+   "note": "no statement source answered",
+   "retry_after": "2026-12-03",
+   "since": "2026-12-02",
+   "ticker": "COSENER",
+   "tries": 1
   },
   "statements:CPSEETF": {
    "kind": "statements",

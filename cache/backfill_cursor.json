@@ -25,7 +25,7 @@
   "ORTEL": "2026-12-08",
   "ZODIAC": "2026-12-09",
   "SHIVAM-RE1": "2026-11-23",
-  "08AGG": "2026-12-02",
+  "08AGG": "2026-12-09",
   "08GPG": "2026-12-09",
   "08MPD": "2026-12-09",
   "11AGG": "2026-12-09",
@@ -299,7 +299,8 @@
   "ADVAIT": "2026-12-03",
   "AMAGI": "2026-12-03",
   "OLIL": "2026-12-03",
-  "TRIVENIPT": "2026-12-03"
+  "TRIVENIPT": "2026-12-03",
+  "COSENER": "2026-12-03"
  },
  "shareholding_retry_after": {
   "08AGG": "2026-10-27",
@@ -320,10 +321,10 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-02T11:15Z",
- "last_statements_ok": 102,
- "last_statements_fail": 0,
- "last_shareholding_ok": 186,
+ "last_batch_at": "2026-12-02T14:04Z",
+ "last_statements_ok": 70,
+ "last_statements_fail": 1,
+ "last_shareholding_ok": 184,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
   "BIRET": "2026-12-02",
@@ -334,7 +335,7 @@
   "DUMMYINGL2": "2026-11-04",
   "DUMMYINXGN": "2026-12-02",
   "OLAELEC-RE": "2026-10-27",
-  "APLABPP": "2026-12-01",
+  "APLABPP": "2026-12-02",
   "ATLPP": "2026-12-02",
   "GSAILPP": "2026-12-02",
   "JAYKAYPP": "2026-12-02",
@@ -345,17 +346,17 @@
   "ACESEPP": "2026-11-20",
   "SHIVAM-RE1": "2026-11-16",
   "ANIRITPP": "2026-11-30",
-  "CENTEXTPP": "2026-12-01",
+  "CENTEXTPP": "2026-12-02",
   "OLAPP": "2026-12-02",
   "SUVID-RE": "2026-11-17",
   "PRAXIS-RE3": "2026-12-01",
   "FRATELLIPP": "2026-12-02",
-  "INDRAYANIPP": "2026-12-01",
+  "INDRAYANIPP": "2026-12-02",
   "SMLMAH-RE": "2026-12-02",
   "SHRADDHAPP": "2026-12-02",
   "BONLON-RE": "2026-12-02"
  },
- "last_shareholding_empty": 14,
+ "last_shareholding_empty": 16,
  "last_shareholding_skipped": 0,
  "statements_failures": {
   "BAGMANE": {
@@ -480,8 +481,8 @@
   },
   "08AGG": {
    "count": 0,
-   "last_on": "2026-11-25",
-   "retry_after": "2026-12-02",
+   "last_on": "2026-12-02",
+   "retry_after": "2026-12-09",
    "note": "quote only, no results"
   },
   "08GPG": {
@@ -2123,6 +2124,12 @@
    "note": "no statement source answered"
   },
   "TRIVENIPT": {
+   "count": 1,
+   "last_on": "2026-12-02",
+   "retry_after": "2026-12-03",
+   "note": "no statement source answered"
+  },
+  "COSENER": {
    "count": 1,
    "last_on": "2026-12-02",
    "retry_after": "2026-12-03",
