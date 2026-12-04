@@ -1,6 +1,9 @@
 {
  "incomplete": {
   "statements": [
+   "TSIFDG",
+   "ITBETA",
+   "HDFCLOWVOL",
    "ZMILGFIN",
    "VIKASPROP",
    "VALUEAXIS",
@@ -197,22 +200,19 @@
    "ESG",
    "ESENSEX",
    "EQUAL50ADD",
-   "EQUAL200",
-   "ENEXT50",
-   "ENERGYAXIS",
-   "ENERGY"
+   "EQUAL200"
   ]
  },
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-12-04T09:37Z",
-   "fails": 36,
+   "cooldown_until": "2026-12-04T19:50Z",
+   "fails": 37,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
-   "cooldown_until": "2026-12-04T09:37Z",
-   "fails": 70,
+   "cooldown_until": "2026-12-04T19:50Z",
+   "fails": 71,
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE results": {
@@ -475,6 +475,15 @@
    "retry_after": "2026-12-03",
    "since": "2026-12-02",
    "ticker": "ABBOTINDIA",
+   "tries": 1
+  },
+  "statements:ABCAP": {
+   "kind": "statements",
+   "last_on": "2026-12-04",
+   "note": "no statement source answered",
+   "retry_after": "2026-12-05",
+   "since": "2026-12-04",
+   "ticker": "ABCAP",
    "tries": 1
   },
   "statements:ABLBL": {
@@ -1199,12 +1208,12 @@
   },
   "statements:HDFCLOWVOL": {
    "kind": "statements",
-   "last_on": "2026-11-25",
+   "last_on": "2026-12-04",
    "note": "quote only, no results",
-   "retry_after": "2026-12-02",
+   "retry_after": "2026-12-11",
    "since": "2026-11-16",
    "ticker": "HDFCLOWVOL",
-   "tries": 2
+   "tries": 3
   },
   "statements:HDFCMID150": {
    "kind": "statements",
@@ -1541,12 +1550,12 @@
   },
   "statements:ITBETA": {
    "kind": "statements",
-   "last_on": "2026-11-25",
+   "last_on": "2026-12-04",
    "note": "quote only, no results",
-   "retry_after": "2026-12-02",
+   "retry_after": "2026-12-11",
    "since": "2026-11-16",
    "ticker": "ITBETA",
-   "tries": 2
+   "tries": 3
   },
   "statements:ITETF": {
    "kind": "statements",
@@ -2918,12 +2927,12 @@
   },
   "statements:TSIFDG": {
    "kind": "statements",
-   "last_on": "2026-11-26",
+   "last_on": "2026-12-04",
    "note": "quote only, no results",
-   "retry_after": "2026-12-03",
+   "retry_after": "2026-12-11",
    "since": "2026-11-17",
    "ticker": "TSIFDG",
-   "tries": 2
+   "tries": 3
   },
   "statements:TSIFRG": {
    "kind": "statements",
