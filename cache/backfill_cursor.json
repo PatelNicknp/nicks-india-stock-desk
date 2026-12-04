@@ -255,11 +255,11 @@
   "TOP15IETF": "2026-12-10",
   "TOP20": "2026-12-10",
   "TPINDIA": "2026-12-10",
-  "VAL30IETF": "2026-12-03",
-  "VALUE": "2026-12-03",
-  "VALUEAXIS": "2026-12-03",
-  "VIKASPROP": "2026-12-03",
-  "ZMILGFIN": "2026-12-03",
+  "VAL30IETF": "2026-12-11",
+  "VALUE": "2026-12-11",
+  "VALUEAXIS": "2026-12-11",
+  "VIKASPROP": "2026-12-11",
+  "ZMILGFIN": "2026-12-11",
   "BIRLATOTAL": "2026-12-10",
   "LICNETFSEN": "2026-12-10",
   "MSCIADD": "2026-12-03",
@@ -288,17 +288,18 @@
   "INDRAYANIPP": "2026-12-07",
   "THAKKERS": "2026-12-04",
   "SMLMAH-RE": "2026-12-02",
-  "COFI": "2026-12-04",
-  "SHRADDHAPP": "2026-12-04",
+  "COFI": "2026-12-07",
+  "SHRADDHAPP": "2026-12-07",
   "BONLON-RE": "2026-12-03",
   "ABBOTINDIA": "2026-12-03",
   "ABLBL": "2026-12-03",
   "ADVAIT": "2026-12-03",
   "COSENER": "2026-12-03",
-  "FOODLINK": "2026-12-04",
+  "FOODLINK": "2026-12-05",
   "RAIDEEPIND": "2026-12-10",
   "TSIFRG": "2026-12-10",
-  "IGLFXPL-B": "2026-12-10"
+  "IGLFXPL-B": "2026-12-10",
+  "HEGRAPHITE": "2026-12-11"
  },
  "shareholding_retry_after": {
   "08AGG": "2026-10-27",
@@ -319,43 +320,42 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-03T16:44Z",
- "last_statements_ok": 200,
- "last_statements_fail": 0,
- "last_shareholding_ok": 182,
+ "last_batch_at": "2026-12-04T03:48Z",
+ "last_statements_ok": 40,
+ "last_statements_fail": 3,
+ "last_shareholding_ok": 183,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
-  "BIRET": "2026-12-03",
-  "EMBASSY": "2026-12-03",
-  "BAGMANE": "2026-12-03",
+  "BIRET": "2026-12-04",
+  "EMBASSY": "2026-12-04",
+  "BAGMANE": "2026-12-04",
   "DUMMYHEG": "2026-11-27",
   "DUMMYINGL1": "2026-11-04",
   "DUMMYINGL2": "2026-11-04",
-  "DUMMYINXGN": "2026-12-03",
+  "DUMMYINXGN": "2026-12-04",
   "OLAELEC-RE": "2026-10-27",
-  "APLABPP": "2026-12-03",
-  "ATLPP": "2026-12-03",
-  "GSAILPP": "2026-12-03",
-  "JAYKAYPP": "2026-12-03",
+  "APLABPP": "2026-12-04",
+  "ATLPP": "2026-12-04",
+  "GSAILPP": "2026-12-04",
+  "JAYKAYPP": "2026-12-04",
   "QDLCCPS": "2026-11-26",
-  "SURAJINDPP": "2026-12-03",
-  "VERTEXPP": "2026-12-03",
+  "SURAJINDPP": "2026-12-04",
+  "VERTEXPP": "2026-12-04",
   "ICICIPRULI": "2026-10-27",
   "ACESEPP": "2026-11-20",
   "SHIVAM-RE1": "2026-11-16",
   "ANIRITPP": "2026-11-30",
-  "CENTEXTPP": "2026-12-03",
-  "OLAPP": "2026-12-03",
+  "CENTEXTPP": "2026-12-04",
+  "OLAPP": "2026-12-04",
   "SUVID-RE": "2026-11-17",
   "PRAXIS-RE3": "2026-12-01",
-  "FRATELLIPP": "2026-12-03",
-  "INDRAYANIPP": "2026-12-03",
-  "SMLMAH-RE": "2026-12-03",
-  "SHRADDHAPP": "2026-12-03",
-  "BONLON-RE": "2026-12-03",
-  "FOODLINK": "2026-12-03"
+  "FRATELLIPP": "2026-12-04",
+  "INDRAYANIPP": "2026-12-04",
+  "SMLMAH-RE": "2026-12-04",
+  "SHRADDHAPP": "2026-12-04",
+  "BONLON-RE": "2026-12-04"
  },
- "last_shareholding_empty": 18,
+ "last_shareholding_empty": 17,
  "last_shareholding_skipped": 0,
  "statements_failures": {
   "BAGMANE": {
@@ -1860,32 +1860,32 @@
   },
   "VAL30IETF": {
    "count": 0,
-   "last_on": "2026-11-26",
-   "retry_after": "2026-12-03",
+   "last_on": "2026-12-04",
+   "retry_after": "2026-12-11",
    "note": "quote only, no results"
   },
   "VALUE": {
    "count": 0,
-   "last_on": "2026-11-26",
-   "retry_after": "2026-12-03",
+   "last_on": "2026-12-04",
+   "retry_after": "2026-12-11",
    "note": "quote only, no results"
   },
   "VALUEAXIS": {
    "count": 0,
-   "last_on": "2026-11-26",
-   "retry_after": "2026-12-03",
+   "last_on": "2026-12-04",
+   "retry_after": "2026-12-11",
    "note": "quote only, no results"
   },
   "VIKASPROP": {
    "count": 0,
-   "last_on": "2026-11-26",
-   "retry_after": "2026-12-03",
+   "last_on": "2026-12-04",
+   "retry_after": "2026-12-11",
    "note": "quote only, no results"
   },
   "ZMILGFIN": {
    "count": 0,
-   "last_on": "2026-11-26",
-   "retry_after": "2026-12-03",
+   "last_on": "2026-12-04",
+   "retry_after": "2026-12-11",
    "note": "quote only, no results"
   },
   "BIRLATOTAL": {
@@ -2057,15 +2057,15 @@
    "note": "no statement source answered"
   },
   "COFI": {
-   "count": 4,
-   "last_on": "2026-12-03",
-   "retry_after": "2026-12-04",
+   "count": 5,
+   "last_on": "2026-12-04",
+   "retry_after": "2026-12-07",
    "note": "no statement source answered"
   },
   "SHRADDHAPP": {
-   "count": 4,
-   "last_on": "2026-12-03",
-   "retry_after": "2026-12-04",
+   "count": 5,
+   "last_on": "2026-12-04",
+   "retry_after": "2026-12-07",
    "note": "no statement source answered"
   },
   "BONLON-RE": {
@@ -2099,9 +2099,9 @@
    "note": "no statement source answered"
   },
   "FOODLINK": {
-   "count": 1,
-   "last_on": "2026-12-03",
-   "retry_after": "2026-12-04",
+   "count": 2,
+   "last_on": "2026-12-04",
+   "retry_after": "2026-12-05",
    "note": "no statement source answered"
   },
   "RAIDEEPIND": {
@@ -2120,6 +2120,12 @@
    "count": 0,
    "last_on": "2026-12-03",
    "retry_after": "2026-12-10",
+   "note": "quote only, no results"
+  },
+  "HEGRAPHITE": {
+   "count": 0,
+   "last_on": "2026-12-04",
+   "retry_after": "2026-12-11",
    "note": "quote only, no results"
   }
  },
