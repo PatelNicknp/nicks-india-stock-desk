@@ -206,13 +206,13 @@
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-12-04T19:50Z",
-   "fails": 37,
+   "cooldown_until": "2026-12-05T03:43Z",
+   "fails": 38,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
-   "cooldown_until": "2026-12-04T19:50Z",
-   "fails": 71,
+   "cooldown_until": "2026-12-05T03:43Z",
+   "fails": 72,
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE results": {
@@ -479,12 +479,12 @@
   },
   "statements:ABCAP": {
    "kind": "statements",
-   "last_on": "2026-12-04",
+   "last_on": "2026-12-05",
    "note": "no statement source answered",
-   "retry_after": "2026-12-05",
+   "retry_after": "2026-12-06",
    "since": "2026-12-04",
    "ticker": "ABCAP",
-   "tries": 1
+   "tries": 2
   },
   "statements:ABLBL": {
    "kind": "statements",
@@ -1100,12 +1100,12 @@
   },
   "statements:FOODLINK": {
    "kind": "statements",
-   "last_on": "2026-12-04",
+   "last_on": "2026-12-05",
    "note": "no statement source answered",
-   "retry_after": "2026-12-05",
+   "retry_after": "2026-12-06",
    "since": "2026-12-03",
    "ticker": "FOODLINK",
-   "tries": 2
+   "tries": 3
   },
   "statements:FRATELLIPP": {
    "kind": "statements",
