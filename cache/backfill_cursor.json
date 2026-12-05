@@ -9,7 +9,7 @@
   "TEAM24": "2026-12-08",
   "KHAZANCHI": "2026-10-29",
   "TRANOCE": "2026-11-04",
-  "POWERIETF": "2026-12-06",
+  "POWERIETF": "2026-12-13",
   "SANCF": "2026-12-03",
   "SUVID-RE": "2026-11-22",
   "ARTEMISMED": "2026-12-07",
@@ -295,12 +295,12 @@
   "ABLBL": "2026-12-03",
   "ADVAIT": "2026-12-03",
   "COSENER": "2026-12-03",
-  "FOODLINK": "2026-12-06",
+  "FOODLINK": "2026-12-13",
   "RAIDEEPIND": "2026-12-10",
   "TSIFRG": "2026-12-10",
   "IGLFXPL-B": "2026-12-10",
   "HEGRAPHITE": "2026-12-11",
-  "ABCAP": "2026-12-06"
+  "ABCAP": "2026-12-13"
  },
  "shareholding_retry_after": {
   "08AGG": "2026-10-27",
@@ -321,40 +321,40 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-05T18:07Z",
- "last_statements_ok": 0,
+ "last_batch_at": "2026-12-05T20:55Z",
+ "last_statements_ok": 3,
  "last_statements_fail": 0,
  "last_shareholding_ok": 184,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
-  "BIRET": "2026-12-05",
-  "EMBASSY": "2026-12-05",
-  "BAGMANE": "2026-12-05",
+  "BIRET": "2026-12-06",
+  "EMBASSY": "2026-12-06",
+  "BAGMANE": "2026-12-06",
   "DUMMYHEG": "2026-11-27",
   "DUMMYINGL1": "2026-11-04",
   "DUMMYINGL2": "2026-11-04",
-  "DUMMYINXGN": "2026-12-05",
+  "DUMMYINXGN": "2026-12-06",
   "OLAELEC-RE": "2026-10-27",
   "APLABPP": "2026-12-04",
-  "ATLPP": "2026-12-05",
-  "GSAILPP": "2026-12-05",
-  "JAYKAYPP": "2026-12-05",
+  "ATLPP": "2026-12-06",
+  "GSAILPP": "2026-12-06",
+  "JAYKAYPP": "2026-12-06",
   "QDLCCPS": "2026-11-26",
   "SURAJINDPP": "2026-12-04",
-  "VERTEXPP": "2026-12-05",
+  "VERTEXPP": "2026-12-06",
   "ICICIPRULI": "2026-10-27",
   "ACESEPP": "2026-11-20",
   "SHIVAM-RE1": "2026-11-16",
-  "ANIRITPP": "2026-12-05",
-  "CENTEXTPP": "2026-12-05",
-  "OLAPP": "2026-12-05",
+  "ANIRITPP": "2026-12-06",
+  "CENTEXTPP": "2026-12-06",
+  "OLAPP": "2026-12-06",
   "SUVID-RE": "2026-11-17",
   "PRAXIS-RE3": "2026-12-01",
-  "FRATELLIPP": "2026-12-05",
-  "INDRAYANIPP": "2026-12-05",
-  "SMLMAH-RE": "2026-12-05",
-  "SHRADDHAPP": "2026-12-05",
-  "BONLON-RE": "2026-12-05"
+  "FRATELLIPP": "2026-12-06",
+  "INDRAYANIPP": "2026-12-06",
+  "SMLMAH-RE": "2026-12-06",
+  "SHRADDHAPP": "2026-12-06",
+  "BONLON-RE": "2026-12-06"
  },
  "last_shareholding_empty": 16,
  "last_shareholding_skipped": 0,
@@ -385,8 +385,8 @@
   },
   "POWERIETF": {
    "count": 0,
-   "last_on": "2026-11-29",
-   "retry_after": "2026-12-06",
+   "last_on": "2026-12-06",
+   "retry_after": "2026-12-13",
    "note": "quote only, no results"
   },
   "SANCF": {
@@ -2100,10 +2100,10 @@
    "note": "no statement source answered"
   },
   "FOODLINK": {
-   "count": 3,
-   "last_on": "2026-12-05",
-   "retry_after": "2026-12-06",
-   "note": "no statement source answered"
+   "count": 0,
+   "last_on": "2026-12-06",
+   "retry_after": "2026-12-13",
+   "note": "quote only, no results"
   },
   "RAIDEEPIND": {
    "count": 0,
@@ -2130,10 +2130,10 @@
    "note": "quote only, no results"
   },
   "ABCAP": {
-   "count": 2,
-   "last_on": "2026-12-05",
-   "retry_after": "2026-12-06",
-   "note": "no statement source answered"
+   "count": 0,
+   "last_on": "2026-12-06",
+   "retry_after": "2026-12-13",
+   "note": "quote only, no results"
   }
  },
  "shareholding_failures": {

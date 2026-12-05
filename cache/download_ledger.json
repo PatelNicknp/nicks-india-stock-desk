@@ -1,6 +1,9 @@
 {
  "incomplete": {
   "statements": [
+   "POWERIETF",
+   "ABCAP",
+   "FOODLINK",
    "TSIFDG",
    "ITBETA",
    "HDFCLOWVOL",
@@ -197,22 +200,19 @@
    "FINIETF",
    "EVINDIA",
    "EVIETF",
-   "ESG",
-   "ESENSEX",
-   "EQUAL50ADD",
-   "EQUAL200"
+   "ESG"
   ]
  },
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-12-05T03:43Z",
-   "fails": 38,
+   "cooldown_until": "2026-12-06T02:43Z",
+   "fails": 39,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
-   "cooldown_until": "2026-12-05T18:16Z",
-   "fails": 74,
+   "cooldown_until": "2026-12-06T02:43Z",
+   "fails": 75,
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE results": {
@@ -479,12 +479,12 @@
   },
   "statements:ABCAP": {
    "kind": "statements",
-   "last_on": "2026-12-05",
-   "note": "no statement source answered",
-   "retry_after": "2026-12-06",
+   "last_on": "2026-12-06",
+   "note": "quote only, no results",
+   "retry_after": "2026-12-13",
    "since": "2026-12-04",
    "ticker": "ABCAP",
-   "tries": 2
+   "tries": 3
   },
   "statements:ABLBL": {
    "kind": "statements",
@@ -1100,12 +1100,12 @@
   },
   "statements:FOODLINK": {
    "kind": "statements",
-   "last_on": "2026-12-05",
-   "note": "no statement source answered",
-   "retry_after": "2026-12-06",
+   "last_on": "2026-12-06",
+   "note": "quote only, no results",
+   "retry_after": "2026-12-13",
    "since": "2026-12-03",
    "ticker": "FOODLINK",
-   "tries": 3
+   "tries": 4
   },
   "statements:FRATELLIPP": {
    "kind": "statements",
@@ -2324,12 +2324,12 @@
   },
   "statements:POWERIETF": {
    "kind": "statements",
-   "last_on": "2026-11-29",
+   "last_on": "2026-12-06",
    "note": "quote only, no results",
-   "retry_after": "2026-12-06",
+   "retry_after": "2026-12-13",
    "since": "2026-11-11",
    "ticker": "POWERIETF",
-   "tries": 7
+   "tries": 8
   },
   "statements:PRAXIS-RE3": {
    "kind": "statements",
