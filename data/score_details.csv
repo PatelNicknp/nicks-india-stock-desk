@@ -50767,6 +50767,22 @@ PRITIKAUTO,Sentiment,Institutional 13F trend,0,zero,,,
 PRITIKAUTO,Sentiment,Insider buys vs sells,,n/a,,,
 PRITIKAUTO,Earnings,Latest earnings vs estimate,,n/a,,,
 PRITIKAUTO,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-26.93,,
+ROML,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
+ROML,Technical,Oscillator (RSI-14),0,zero,42.5,,
+ROML,Financials,Forward P/E (lower is better),,n/a,,33.64055663850986,
+ROML,Financials,Trailing P/E (lower is better),1,plus 1,13.971119133574009,33.64055663850986,1.0
+ROML,Financials,Price / sales (lower is better),1,plus 1,0.3928570744321858,0.5809302208785335,1.0
+ROML,Financials,Debt / equity (lower is better),-1,minus 1,1.8560803094138987,,-1.0
+ROML,Financials,Price / free cash flow (lower is better),,n/a,11.498161645668414,,1.0
+ROML,Financials,Revenue growth (higher is better),-1,minus 1,16.78,-9.68,1.0
+ROML,Financials,EPS growth (higher is better),-1,minus 1,-19.24,14.13,-1.0
+ROML,Financials,Return on equity (higher is better),1,plus 1,40.73,,1.0
+ROML,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+ROML,Sentiment,Analyst rating,,n/a,,,
+ROML,Sentiment,Institutional 13F trend,0,zero,,,
+ROML,Sentiment,Insider buys vs sells,,n/a,,,
+ROML,Earnings,Latest earnings vs estimate,,n/a,,,
+ROML,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-16.9,,
 SAMINDUS,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 SAMINDUS,Technical,Oscillator (RSI-14),0,zero,47.8,,
 SAMINDUS,Financials,Forward P/E (lower is better),,n/a,,15.61761432126636,
@@ -58367,22 +58383,6 @@ RMC,Sentiment,Institutional 13F trend,-1,minus 1,,,
 RMC,Sentiment,Insider buys vs sells,,n/a,,,
 RMC,Earnings,Latest earnings vs estimate,,n/a,,,
 RMC,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-50.18,,
-ROML,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
-ROML,Technical,Oscillator (RSI-14),0,zero,42.5,,
-ROML,Financials,Forward P/E (lower is better),,n/a,,33.64055663850986,
-ROML,Financials,Trailing P/E (lower is better),1,plus 1,13.971119133574009,33.64055663850986,1.0
-ROML,Financials,Price / sales (lower is better),1,plus 1,0.3928570744321858,0.5809302208785335,1.0
-ROML,Financials,Debt / equity (lower is better),-1,minus 1,1.8560803094138987,,-1.0
-ROML,Financials,Price / free cash flow (lower is better),,n/a,11.498161645668414,,1.0
-ROML,Financials,Revenue growth (higher is better),-1,minus 1,16.78,-9.68,1.0
-ROML,Financials,EPS growth (higher is better),-1,minus 1,-19.24,14.13,-1.0
-ROML,Financials,Return on equity (higher is better),1,plus 1,40.73,,1.0
-ROML,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-ROML,Sentiment,Analyst rating,,n/a,,,
-ROML,Sentiment,Institutional 13F trend,-1,minus 1,,,
-ROML,Sentiment,Insider buys vs sells,,n/a,,,
-ROML,Earnings,Latest earnings vs estimate,,n/a,,,
-ROML,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-16.9,,
 RRIL,Technical,Trend vs 20-day and 50-day,0,zero,,,
 RRIL,Technical,Oscillator (RSI-14),0,zero,48.9,,
 RRIL,Financials,Forward P/E (lower is better),,n/a,,36.7820796460177,
