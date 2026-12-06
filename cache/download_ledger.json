@@ -1,6 +1,8 @@
 {
  "incomplete": {
   "statements": [
+   "ARTEMISMED",
+   "COFI",
    "POWERIETF",
    "ABCAP",
    "FOODLINK",
@@ -198,21 +200,19 @@
    "FMCGADD",
    "FLEXIADD",
    "FINIETF",
-   "EVINDIA",
-   "EVIETF",
-   "ESG"
+   "EVINDIA"
   ]
  },
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-12-06T02:43Z",
-   "fails": 39,
+   "cooldown_until": "2026-12-07T00:55Z",
+   "fails": 40,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
-   "cooldown_until": "2026-12-06T16:35Z",
-   "fails": 77,
+   "cooldown_until": "2026-12-07T00:55Z",
+   "fails": 78,
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE results": {
@@ -596,12 +596,12 @@
   },
   "statements:ARTEMISMED": {
    "kind": "statements",
-   "last_on": "2026-11-30",
+   "last_on": "2026-12-07",
    "note": "quote only, no results",
-   "retry_after": "2026-12-07",
+   "retry_after": "2026-12-14",
    "since": "2026-11-16",
    "ticker": "ARTEMISMED",
-   "tries": 3
+   "tries": 4
   },
   "statements:AUTOIETF": {
    "kind": "statements",
@@ -812,12 +812,12 @@
   },
   "statements:COFI": {
    "kind": "statements",
-   "last_on": "2026-12-04",
-   "note": "no statement source answered",
-   "retry_after": "2026-12-07",
+   "last_on": "2026-12-07",
+   "note": "quote only, no results",
+   "retry_after": "2026-12-14",
    "since": "2026-11-30",
    "ticker": "COFI",
-   "tries": 5
+   "tries": 6
   },
   "statements:COMMOIETF": {
    "kind": "statements",
@@ -2699,15 +2699,6 @@
    "since": "2026-11-16",
    "ticker": "SHIVAM-RE1",
    "tries": 1
-  },
-  "statements:SHRADDHAPP": {
-   "kind": "statements",
-   "last_on": "2026-12-04",
-   "note": "no statement source answered",
-   "retry_after": "2026-12-07",
-   "since": "2026-11-30",
-   "ticker": "SHRADDHAPP",
-   "tries": 5
   },
   "statements:SICAPIT": {
    "kind": "statements",
