@@ -1535,22 +1535,6 @@ SAATVIKGL,Sentiment,Institutional 13F trend,0,zero,,,
 SAATVIKGL,Sentiment,Insider buys vs sells,,n/a,,,
 SAATVIKGL,Earnings,Latest earnings vs estimate,,n/a,,,
 SAATVIKGL,Sector,"Sector vs S&P 500, 3 months",0,zero,-8.17,,
-SBIFUNDS,Technical,Trend vs 20-day and 50-day,0,zero,,,
-SBIFUNDS,Technical,Oscillator (RSI-14),0,zero,49.8,,
-SBIFUNDS,Financials,Forward P/E (lower is better),1,plus 1,27.725685,54.40508597033086,-1.0
-SBIFUNDS,Financials,Trailing P/E (lower is better),1,plus 1,33.945178801846744,54.40508597033086,-1.0
-SBIFUNDS,Financials,Price / sales (lower is better),1,plus 1,22.728134005608112,40.34002754510329,-1.0
-SBIFUNDS,Financials,Debt / equity (lower is better),,n/a,,,
-SBIFUNDS,Financials,Price / free cash flow (lower is better),1,plus 1,42.33458338585991,76.69339892628477,-1.0
-SBIFUNDS,Financials,Revenue growth (higher is better),-1,minus 1,22.01,29.09,1.0
-SBIFUNDS,Financials,EPS growth (higher is better),,n/a,20.76,,1.0
-SBIFUNDS,Financials,Return on equity (higher is better),1,plus 1,38.63,29.84,1.0
-SBIFUNDS,Financials,Dividend yield (higher is better),1,plus 1,5.3,0.35,1.0
-SBIFUNDS,Sentiment,Analyst rating,2,plus 2,1.2,,
-SBIFUNDS,Sentiment,Institutional 13F trend,0,zero,,,
-SBIFUNDS,Sentiment,Insider buys vs sells,,n/a,,,
-SBIFUNDS,Earnings,Latest earnings vs estimate,,n/a,,,
-SBIFUNDS,Sector,"Sector vs S&P 500, 3 months",0,zero,-16.82,,
 SEKURITIND,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 SEKURITIND,Technical,Oscillator (RSI-14),1,plus 1,58.4,,
 SEKURITIND,Financials,Forward P/E (lower is better),,n/a,,31.797512670820378,
@@ -1679,22 +1663,6 @@ SHILPAMED,Sentiment,Institutional 13F trend,1,plus 1,,,
 SHILPAMED,Sentiment,Insider buys vs sells,,n/a,,,
 SHILPAMED,Earnings,Latest earnings vs estimate,1,plus 1,,,
 SHILPAMED,Sector,"Sector vs S&P 500, 3 months",1,plus 1,17.26,,
-SOLEX,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
-SOLEX,Technical,Oscillator (RSI-14),1,plus 1,62.3,,
-SOLEX,Financials,Forward P/E (lower is better),,n/a,,99.99426796731699,
-SOLEX,Financials,Trailing P/E (lower is better),1,plus 1,9.30717185385656,99.99426796731699,1.0
-SOLEX,Financials,Price / sales (lower is better),1,plus 1,0.4588422174225421,6.031097038852074,1.0
-SOLEX,Financials,Debt / equity (lower is better),1,plus 1,1.3385296442687746,1.644494030054565,-1.0
-SOLEX,Financials,Price / free cash flow (lower is better),,n/a,103.6684174801172,,-1.0
-SOLEX,Financials,Revenue growth (higher is better),1,plus 1,144.34,103.63,1.0
-SOLEX,Financials,EPS growth (higher is better),-1,minus 1,122.31,284.39,1.0
-SOLEX,Financials,Return on equity (higher is better),1,plus 1,31.55,17.47,1.0
-SOLEX,Financials,Dividend yield (higher is better),1,plus 1,0.08,0.01,1.0
-SOLEX,Sentiment,Analyst rating,,n/a,,,
-SOLEX,Sentiment,Institutional 13F trend,0,zero,,,
-SOLEX,Sentiment,Insider buys vs sells,,n/a,,,
-SOLEX,Earnings,Latest earnings vs estimate,,n/a,,,
-SOLEX,Sector,"Sector vs S&P 500, 3 months",0,zero,-43.16,,
 NBIFIN,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 NBIFIN,Technical,Oscillator (RSI-14),1,plus 1,58.8,,
 NBIFIN,Financials,Forward P/E (lower is better),,n/a,,74.89042829075676,
@@ -1713,13 +1681,13 @@ NBIFIN,Earnings,Latest earnings vs estimate,,n/a,,,
 NBIFIN,Sector,"Sector vs S&P 500, 3 months",0,zero,-16.38,,
 DPSCLTD,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 DPSCLTD,Technical,Oscillator (RSI-14),0,zero,67.2,,
-DPSCLTD,Financials,Forward P/E (lower is better),,n/a,,213.45454545454547,
-DPSCLTD,Financials,Trailing P/E (lower is better),,n/a,,213.45454545454547,
+DPSCLTD,Financials,Forward P/E (lower is better),,n/a,,,
+DPSCLTD,Financials,Trailing P/E (lower is better),,n/a,,,
 DPSCLTD,Financials,Price / sales (lower is better),1,plus 1,1.140581423949888,2.3716613373446847,1.0
 DPSCLTD,Financials,Debt / equity (lower is better),1,plus 1,0.14228910011625379,0.22253938076496796,1.0
 DPSCLTD,Financials,Price / free cash flow (lower is better),1,plus 1,14.814798068639737,22.93955650753436,1.0
 DPSCLTD,Financials,Revenue growth (higher is better),1,plus 1,10.1,0.71,1.0
-DPSCLTD,Financials,EPS growth (higher is better),,n/a,,-17.88,
+DPSCLTD,Financials,EPS growth (higher is better),,n/a,,,
 DPSCLTD,Financials,Return on equity (higher is better),1,plus 1,1.44,1.35,-1.0
 DPSCLTD,Financials,Dividend yield (higher is better),1,plus 1,0.29,0.16,1.0
 DPSCLTD,Sentiment,Analyst rating,,n/a,,,
@@ -1743,6 +1711,22 @@ GROWW,Sentiment,Institutional 13F trend,1,plus 1,,,
 GROWW,Sentiment,Insider buys vs sells,,n/a,,,
 GROWW,Earnings,Latest earnings vs estimate,1,plus 1,,,
 GROWW,Sector,"Sector vs S&P 500, 3 months",0,zero,10.72,,
+SOLEX,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
+SOLEX,Technical,Oscillator (RSI-14),1,plus 1,62.3,,
+SOLEX,Financials,Forward P/E (lower is better),,n/a,,,
+SOLEX,Financials,Trailing P/E (lower is better),,n/a,,,
+SOLEX,Financials,Price / sales (lower is better),1,plus 1,0.4588444686404641,6.031097038852074,1.0
+SOLEX,Financials,Debt / equity (lower is better),1,plus 1,1.3385296442687746,1.644494030054565,-1.0
+SOLEX,Financials,Price / free cash flow (lower is better),,n/a,103.6689261085531,,-1.0
+SOLEX,Financials,Revenue growth (higher is better),1,plus 1,144.34,103.63,1.0
+SOLEX,Financials,EPS growth (higher is better),,n/a,,,
+SOLEX,Financials,Return on equity (higher is better),1,plus 1,31.55,17.47,1.0
+SOLEX,Financials,Dividend yield (higher is better),1,plus 1,0.08,0.01,1.0
+SOLEX,Sentiment,Analyst rating,,n/a,,,
+SOLEX,Sentiment,Institutional 13F trend,0,zero,,,
+SOLEX,Sentiment,Insider buys vs sells,,n/a,,,
+SOLEX,Earnings,Latest earnings vs estimate,,n/a,,,
+SOLEX,Sector,"Sector vs S&P 500, 3 months",0,zero,-43.16,,
 ECLERX,Technical,Trend vs 20-day and 50-day,0,zero,,,
 ECLERX,Technical,Oscillator (RSI-14),1,plus 1,49.4,,
 ECLERX,Financials,Forward P/E (lower is better),1,plus 1,19.40386,48.01751299832591,-1.0
@@ -1842,7 +1826,7 @@ NH,Sector,"Sector vs S&P 500, 3 months",1,plus 1,-1.06,,
 OFSS,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 OFSS,Technical,Oscillator (RSI-14),0,zero,40.3,,
 OFSS,Financials,Forward P/E (lower is better),1,plus 1,21.345966,26.580184520709974,-1.0
-OFSS,Financials,Trailing P/E (lower is better),1,plus 1,23.1090793526622,26.580184520709974,0.0
+OFSS,Financials,Trailing P/E (lower is better),1,plus 1,23.1090793526622,26.580184520709974,1.0
 OFSS,Financials,Price / sales (lower is better),0,zero,9.085120289322402,9.028847827394078,-1.0
 OFSS,Financials,Debt / equity (lower is better),1,plus 1,0.004682135053584434,0.006743044563443424,1.0
 OFSS,Financials,Price / free cash flow (lower is better),0,zero,31.83234232973788,30.46256352648898,-1.0
@@ -2295,7 +2279,7 @@ RAINBOW,Financials,Price / sales (lower is better),1,plus 1,7.458484204505934,9.
 RAINBOW,Financials,Debt / equity (lower is better),0,zero,0.5406213555944697,0.5553567974630307,-1.0
 RAINBOW,Financials,Price / free cash flow (lower is better),-1,minus 1,66.80823440255905,58.44978874496782,-1.0
 RAINBOW,Financials,Revenue growth (higher is better),-1,minus 1,12.22,13.52,-1.0
-RAINBOW,Financials,EPS growth (higher is better),1,plus 1,14.97,6.93,0.0
+RAINBOW,Financials,EPS growth (higher is better),1,plus 1,14.97,6.93,-1.0
 RAINBOW,Financials,Return on equity (higher is better),0,zero,17.32,17.9,1.0
 RAINBOW,Financials,Dividend yield (higher is better),1,plus 1,0.22,0.21,1.0
 RAINBOW,Sentiment,Analyst rating,,n/a,,,
@@ -2311,7 +2295,7 @@ SAFARI,Financials,Price / sales (lower is better),1,plus 1,3.470723496733087,9.3
 SAFARI,Financials,Debt / equity (lower is better),1,plus 1,0.12738959985957052,0.2119936900591177,1.0
 SAFARI,Financials,Price / free cash flow (lower is better),,n/a,72.72163912747766,,-1.0
 SAFARI,Financials,Revenue growth (higher is better),-1,minus 1,15.4,21.15,1.0
-SAFARI,Financials,EPS growth (higher is better),1,plus 1,17.42,9.76,0.0
+SAFARI,Financials,EPS growth (higher is better),1,plus 1,17.42,9.76,1.0
 SAFARI,Financials,Return on equity (higher is better),-1,minus 1,12.96,21.9,1.0
 SAFARI,Financials,Dividend yield (higher is better),1,plus 1,0.23,0.09,1.0
 SAFARI,Sentiment,Analyst rating,2,plus 2,1.0,,
@@ -3287,7 +3271,7 @@ HEXT,Financials,Price / sales (lower is better),1,plus 1,1.957270667387269,4.459
 HEXT,Financials,Debt / equity (lower is better),1,plus 1,0.09039892474608212,0.10094154608115043,1.0
 HEXT,Financials,Price / free cash flow (lower is better),1,plus 1,21.160125191736945,43.6153784715734,0.0
 HEXT,Financials,Revenue growth (higher is better),-1,minus 1,12.16,14.1,-1.0
-HEXT,Financials,EPS growth (higher is better),1,plus 1,16.21,15.0,-1.0
+HEXT,Financials,EPS growth (higher is better),1,plus 1,16.21,15.0,0.0
 HEXT,Financials,Return on equity (higher is better),-1,minus 1,19.46,21.64,1.0
 HEXT,Financials,Dividend yield (higher is better),1,plus 1,2.4,1.24,1.0
 HEXT,Sentiment,Analyst rating,0,zero,2.83333,,
@@ -5071,22 +5055,6 @@ LGEINDIA,Sentiment,Institutional 13F trend,-1,minus 1,,,
 LGEINDIA,Sentiment,Insider buys vs sells,,n/a,,,
 LGEINDIA,Earnings,Latest earnings vs estimate,1,plus 1,,,
 LGEINDIA,Sector,"Sector vs S&P 500, 3 months",0,zero,5.33,,
-RUNWALENTR,Technical,Trend vs 20-day and 50-day,,n/a,,,
-RUNWALENTR,Technical,Oscillator (RSI-14),1,plus 1,57.8,,
-RUNWALENTR,Financials,Forward P/E (lower is better),,n/a,,53.93298849989658,
-RUNWALENTR,Financials,Trailing P/E (lower is better),1,plus 1,15.629290856587819,53.93298849989658,1.0
-RUNWALENTR,Financials,Price / sales (lower is better),1,plus 1,2.184585629629299,8.740136998598874,1.0
-RUNWALENTR,Financials,Debt / equity (lower is better),1,plus 1,3.516728111649513,4.414404094569717,-1.0
-RUNWALENTR,Financials,Price / free cash flow (lower is better),,n/a,,,
-RUNWALENTR,Financials,Revenue growth (higher is better),-1,minus 1,78.76,456.86,1.0
-RUNWALENTR,Financials,EPS growth (higher is better),,n/a,174.92,,1.0
-RUNWALENTR,Financials,Return on equity (higher is better),1,plus 1,25.11,10.57,1.0
-RUNWALENTR,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-RUNWALENTR,Sentiment,Analyst rating,,n/a,,,
-RUNWALENTR,Sentiment,Institutional 13F trend,,n/a,,,
-RUNWALENTR,Sentiment,Insider buys vs sells,,n/a,,,
-RUNWALENTR,Earnings,Latest earnings vs estimate,,n/a,,,
-RUNWALENTR,Sector,"Sector vs S&P 500, 3 months",1,plus 1,,,
 FILME,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 FILME,Technical,Oscillator (RSI-14),1,plus 1,58.8,,
 FILME,Financials,Forward P/E (lower is better),,n/a,,,
@@ -5223,7 +5191,7 @@ DBCORP,Financials,Price / sales (lower is better),1,plus 1,1.0716427489030984,2.
 DBCORP,Financials,Debt / equity (lower is better),1,plus 1,0.0896622117316832,0.11680268063988823,1.0
 DBCORP,Financials,Price / free cash flow (lower is better),1,plus 1,13.140344964746365,15.12990646870457,0.0
 DBCORP,Financials,Revenue growth (higher is better),-1,minus 1,0.28,5.17,-1.0
-DBCORP,Financials,EPS growth (higher is better),-1,minus 1,-10.52,68.96,1.0
+DBCORP,Financials,EPS growth (higher is better),-1,minus 1,-10.52,68.96,0.0
 DBCORP,Financials,Return on equity (higher is better),-1,minus 1,13.04,14.84,1.0
 DBCORP,Financials,Dividend yield (higher is better),1,plus 1,4.92,4.46,1.0
 DBCORP,Sentiment,Analyst rating,1,plus 1,2.0,,
@@ -6375,7 +6343,7 @@ GPTHEALTH,Financials,Price / sales (lower is better),1,plus 1,2.1973015496588615
 GPTHEALTH,Financials,Debt / equity (lower is better),-1,minus 1,0.32140694390142555,0.2600801185124165,-1.0
 GPTHEALTH,Financials,Price / free cash flow (lower is better),1,plus 1,28.392145489689213,43.27860600026137,1.0
 GPTHEALTH,Financials,Revenue growth (higher is better),1,plus 1,17.16,6.5,1.0
-GPTHEALTH,Financials,EPS growth (higher is better),1,plus 1,14.83,13.69,0.0
+GPTHEALTH,Financials,EPS growth (higher is better),1,plus 1,14.83,13.69,-1.0
 GPTHEALTH,Financials,Return on equity (higher is better),-1,minus 1,18.26,21.86,1.0
 GPTHEALTH,Financials,Dividend yield (higher is better),-1,minus 1,1.84,2.01,1.0
 GPTHEALTH,Sentiment,Analyst rating,,n/a,,,
@@ -6911,22 +6879,6 @@ SANGHVIMOV,Sentiment,Institutional 13F trend,1,plus 1,,,
 SANGHVIMOV,Sentiment,Insider buys vs sells,,n/a,,,
 SANGHVIMOV,Earnings,Latest earnings vs estimate,1,plus 1,,,
 SANGHVIMOV,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-23.9,,
-TECHNOCRAF,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
-TECHNOCRAF,Technical,Oscillator (RSI-14),1,plus 1,67.5,,
-TECHNOCRAF,Financials,Forward P/E (lower is better),,n/a,,74.13780708583694,
-TECHNOCRAF,Financials,Trailing P/E (lower is better),1,plus 1,50.871313544223206,74.13780708583694,-1.0
-TECHNOCRAF,Financials,Price / sales (lower is better),-1,minus 1,1.5330600716650529,1.3882097481753537,1.0
-TECHNOCRAF,Financials,Debt / equity (lower is better),1,plus 1,0.5494319851140926,0.7666813631612578,-1.0
-TECHNOCRAF,Financials,Price / free cash flow (lower is better),1,plus 1,19.54937800369686,25.407644745858875,1.0
-TECHNOCRAF,Financials,Revenue growth (higher is better),1,plus 1,25.61,24.37,1.0
-TECHNOCRAF,Financials,EPS growth (higher is better),-1,minus 1,53.58,62.17,1.0
-TECHNOCRAF,Financials,Return on equity (higher is better),1,plus 1,26.51,19.71,1.0
-TECHNOCRAF,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-TECHNOCRAF,Sentiment,Analyst rating,,n/a,,,
-TECHNOCRAF,Sentiment,Institutional 13F trend,0,zero,,,
-TECHNOCRAF,Sentiment,Insider buys vs sells,,n/a,,,
-TECHNOCRAF,Earnings,Latest earnings vs estimate,,n/a,,,
-TECHNOCRAF,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 UNIDT,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 UNIDT,Technical,Oscillator (RSI-14),0,zero,32.6,,
 UNIDT,Financials,Forward P/E (lower is better),,n/a,,40.730250850164246,
@@ -7887,6 +7839,22 @@ SHARPLINE,Sentiment,Institutional 13F trend,0,zero,,,
 SHARPLINE,Sentiment,Insider buys vs sells,,n/a,,,
 SHARPLINE,Earnings,Latest earnings vs estimate,,n/a,,,
 SHARPLINE,Sector,"Sector vs S&P 500, 3 months",0,zero,-30.81,,
+TECHNOCRAF,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
+TECHNOCRAF,Technical,Oscillator (RSI-14),1,plus 1,67.5,,
+TECHNOCRAF,Financials,Forward P/E (lower is better),,n/a,,,
+TECHNOCRAF,Financials,Trailing P/E (lower is better),,n/a,,,
+TECHNOCRAF,Financials,Price / sales (lower is better),-1,minus 1,1.5330600716650529,1.3882097481753537,0.0
+TECHNOCRAF,Financials,Debt / equity (lower is better),1,plus 1,0.5494319851140926,0.7666813631612578,-1.0
+TECHNOCRAF,Financials,Price / free cash flow (lower is better),1,plus 1,19.54937800369686,25.407644745858875,1.0
+TECHNOCRAF,Financials,Revenue growth (higher is better),1,plus 1,25.61,24.37,1.0
+TECHNOCRAF,Financials,EPS growth (higher is better),,n/a,,,
+TECHNOCRAF,Financials,Return on equity (higher is better),1,plus 1,26.51,19.71,1.0
+TECHNOCRAF,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+TECHNOCRAF,Sentiment,Analyst rating,,n/a,,,
+TECHNOCRAF,Sentiment,Institutional 13F trend,0,zero,,,
+TECHNOCRAF,Sentiment,Insider buys vs sells,,n/a,,,
+TECHNOCRAF,Earnings,Latest earnings vs estimate,,n/a,,,
+TECHNOCRAF,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 TYCHE,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 TYCHE,Technical,Oscillator (RSI-14),1,plus 1,52.4,,
 TYCHE,Financials,Forward P/E (lower is better),,n/a,18.49481,,1.0
@@ -8303,6 +8271,22 @@ TATAINVEST,Sentiment,Institutional 13F trend,0,zero,,,
 TATAINVEST,Sentiment,Insider buys vs sells,,n/a,,,
 TATAINVEST,Earnings,Latest earnings vs estimate,,n/a,,,
 TATAINVEST,Sector,"Sector vs S&P 500, 3 months",0,zero,-17.63,,
+VARMORA,Technical,Trend vs 20-day and 50-day,,n/a,,,
+VARMORA,Technical,Oscillator (RSI-14),0,zero,44.8,,
+VARMORA,Financials,Forward P/E (lower is better),,n/a,17.905405,,-1.0
+VARMORA,Financials,Trailing P/E (lower is better),,n/a,,,
+VARMORA,Financials,Price / sales (lower is better),1,plus 1,1.807143266313516,2.2355979687656267,-1.0
+VARMORA,Financials,Debt / equity (lower is better),1,plus 1,0.46778457793597483,0.5867822632877749,-1.0
+VARMORA,Financials,Price / free cash flow (lower is better),,n/a,13.551526564040737,,1.0
+VARMORA,Financials,Revenue growth (higher is better),1,plus 1,4.73,4.13,-1.0
+VARMORA,Financials,EPS growth (higher is better),,n/a,,,
+VARMORA,Financials,Return on equity (higher is better),1,plus 1,7.7,6.35,-1.0
+VARMORA,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+VARMORA,Sentiment,Analyst rating,1,plus 1,1.66667,,
+VARMORA,Sentiment,Institutional 13F trend,,n/a,,,
+VARMORA,Sentiment,Insider buys vs sells,,n/a,,,
+VARMORA,Earnings,Latest earnings vs estimate,,n/a,,,
+VARMORA,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 VELLORA,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 VELLORA,Technical,Oscillator (RSI-14),1,plus 1,56.7,,
 VELLORA,Financials,Forward P/E (lower is better),,n/a,,97.4375,
@@ -8431,6 +8415,22 @@ RUBICON,Sentiment,Institutional 13F trend,1,plus 1,,,
 RUBICON,Sentiment,Insider buys vs sells,,n/a,,,
 RUBICON,Earnings,Latest earnings vs estimate,1,plus 1,,,
 RUBICON,Sector,"Sector vs S&P 500, 3 months",1,plus 1,12.36,,
+RUNWALENTR,Technical,Trend vs 20-day and 50-day,,n/a,,,
+RUNWALENTR,Technical,Oscillator (RSI-14),1,plus 1,57.8,,
+RUNWALENTR,Financials,Forward P/E (lower is better),,n/a,,,
+RUNWALENTR,Financials,Trailing P/E (lower is better),,n/a,,,
+RUNWALENTR,Financials,Price / sales (lower is better),1,plus 1,2.184585629629299,8.740136998598874,1.0
+RUNWALENTR,Financials,Debt / equity (lower is better),1,plus 1,3.516728111649513,4.414404094569717,-1.0
+RUNWALENTR,Financials,Price / free cash flow (lower is better),,n/a,,,
+RUNWALENTR,Financials,Revenue growth (higher is better),-1,minus 1,78.76,456.86,1.0
+RUNWALENTR,Financials,EPS growth (higher is better),,n/a,,,
+RUNWALENTR,Financials,Return on equity (higher is better),1,plus 1,25.11,10.57,1.0
+RUNWALENTR,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+RUNWALENTR,Sentiment,Analyst rating,,n/a,,,
+RUNWALENTR,Sentiment,Institutional 13F trend,,n/a,,,
+RUNWALENTR,Sentiment,Insider buys vs sells,,n/a,,,
+RUNWALENTR,Earnings,Latest earnings vs estimate,,n/a,,,
+RUNWALENTR,Sector,"Sector vs S&P 500, 3 months",1,plus 1,,,
 ARTEMISMED,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 ARTEMISMED,Technical,Oscillator (RSI-14),1,plus 1,54.8,,
 ARTEMISMED,Financials,Forward P/E (lower is better),,n/a,27.918783,,
@@ -11911,7 +11911,7 @@ NEOINFRA,Financials,Price / sales (lower is better),-1,minus 1,3.313988343047460
 NEOINFRA,Financials,Debt / equity (lower is better),1,plus 1,2.0855202640549755,2.4378291424448864,-1.0
 NEOINFRA,Financials,Price / free cash flow (lower is better),-1,minus 1,17.725384963768114,5.946210868074681,-1.0
 NEOINFRA,Financials,Revenue growth (higher is better),-1,minus 1,-21.95,63.54,-1.0
-NEOINFRA,Financials,EPS growth (higher is better),,n/a,14.86,,-1.0
+NEOINFRA,Financials,EPS growth (higher is better),,n/a,14.86,,1.0
 NEOINFRA,Financials,Return on equity (higher is better),1,plus 1,11.54,2.28,1.0
 NEOINFRA,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
 NEOINFRA,Sentiment,Analyst rating,,n/a,,,
@@ -12111,22 +12111,6 @@ TRANSCOR,Sentiment,Institutional 13F trend,0,zero,,,
 TRANSCOR,Sentiment,Insider buys vs sells,,n/a,,,
 TRANSCOR,Earnings,Latest earnings vs estimate,,n/a,,,
 TRANSCOR,Sector,"Sector vs S&P 500, 3 months",0,zero,-17.88,,
-VARMORA,Technical,Trend vs 20-day and 50-day,,n/a,,,
-VARMORA,Technical,Oscillator (RSI-14),0,zero,44.8,,
-VARMORA,Financials,Forward P/E (lower is better),,n/a,,80.98802259812946,
-VARMORA,Financials,Trailing P/E (lower is better),1,plus 1,48.36945655107309,80.98802259812946,-1.0
-VARMORA,Financials,Price / sales (lower is better),1,plus 1,1.807143266313516,2.2355979687656267,-1.0
-VARMORA,Financials,Debt / equity (lower is better),1,plus 1,0.46778457793597483,0.5867822632877749,-1.0
-VARMORA,Financials,Price / free cash flow (lower is better),,n/a,13.551526564040737,,1.0
-VARMORA,Financials,Revenue growth (higher is better),1,plus 1,4.73,4.13,-1.0
-VARMORA,Financials,EPS growth (higher is better),-1,minus 1,76.06,-16.76,1.0
-VARMORA,Financials,Return on equity (higher is better),1,plus 1,7.7,6.35,-1.0
-VARMORA,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-VARMORA,Sentiment,Analyst rating,0,zero,3.0,,
-VARMORA,Sentiment,Institutional 13F trend,,n/a,,,
-VARMORA,Sentiment,Insider buys vs sells,,n/a,,,
-VARMORA,Earnings,Latest earnings vs estimate,,n/a,,,
-VARMORA,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 5PAISA,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 5PAISA,Technical,Oscillator (RSI-14),1,plus 1,52.8,,
 5PAISA,Financials,Forward P/E (lower is better),,n/a,22.183872,,-1.0
@@ -12145,13 +12129,13 @@ VARMORA,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 5PAISA,Sector,"Sector vs S&P 500, 3 months",0,zero,-13.11,,
 AARON,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 AARON,Technical,Oscillator (RSI-14),1,plus 1,57.6,,
-AARON,Financials,Forward P/E (lower is better),,n/a,,96.07200350306152,
-AARON,Financials,Trailing P/E (lower is better),,n/a,,96.07200350306152,
+AARON,Financials,Forward P/E (lower is better),,n/a,,,
+AARON,Financials,Trailing P/E (lower is better),,n/a,,,
 AARON,Financials,Price / sales (lower is better),1,plus 1,3.145137326820807,9.652859242110289,-1.0
 AARON,Financials,Debt / equity (lower is better),1,plus 1,0.5707949856208935,0.725430677765292,-1.0
 AARON,Financials,Price / free cash flow (lower is better),,n/a,50.209180964361316,,-1.0
 AARON,Financials,Revenue growth (higher is better),0,zero,18.16,18.23,1.0
-AARON,Financials,EPS growth (higher is better),,n/a,,29.35,
+AARON,Financials,EPS growth (higher is better),,n/a,,,
 AARON,Financials,Return on equity (higher is better),-1,minus 1,13.98,21.07,1.0
 AARON,Financials,Dividend yield (higher is better),1,plus 1,0.43,0.15,1.0
 AARON,Sentiment,Analyst rating,,n/a,,,
@@ -12193,13 +12177,13 @@ AFIL,Earnings,Latest earnings vs estimate,,n/a,,,
 AFIL,Sector,"Sector vs S&P 500, 3 months",0,zero,-10.77,,
 AIROLAM,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 AIROLAM,Technical,Oscillator (RSI-14),1,plus 1,58.3,,
-AIROLAM,Financials,Forward P/E (lower is better),,n/a,,32.591435618292344,
-AIROLAM,Financials,Trailing P/E (lower is better),,n/a,,32.591435618292344,
+AIROLAM,Financials,Forward P/E (lower is better),,n/a,,,
+AIROLAM,Financials,Trailing P/E (lower is better),,n/a,,,
 AIROLAM,Financials,Price / sales (lower is better),1,plus 1,0.6434218459169183,0.8582800283406206,1.0
 AIROLAM,Financials,Debt / equity (lower is better),1,plus 1,1.047198950314282,1.1153309847841466,-1.0
 AIROLAM,Financials,Price / free cash flow (lower is better),,n/a,9.3674109078245,,1.0
 AIROLAM,Financials,Revenue growth (higher is better),1,plus 1,15.52,2.58,1.0
-AIROLAM,Financials,EPS growth (higher is better),,n/a,,-14.23,
+AIROLAM,Financials,EPS growth (higher is better),,n/a,,,
 AIROLAM,Financials,Return on equity (higher is better),-1,minus 1,6.68,8.88,-1.0
 AIROLAM,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
 AIROLAM,Sentiment,Analyst rating,,n/a,,,
@@ -12463,22 +12447,6 @@ SSPDL,Sentiment,Institutional 13F trend,0,zero,,,
 SSPDL,Sentiment,Insider buys vs sells,,n/a,,,
 SSPDL,Earnings,Latest earnings vs estimate,,n/a,,,
 SSPDL,Sector,"Sector vs S&P 500, 3 months",1,plus 1,-12.7,,
-SSRETAIL,Technical,Trend vs 20-day and 50-day,,n/a,,,
-SSRETAIL,Technical,Oscillator (RSI-14),0,zero,52.7,,
-SSRETAIL,Financials,Forward P/E (lower is better),,n/a,,276.8336768686375,
-SSRETAIL,Financials,Trailing P/E (lower is better),1,plus 1,81.36047139101048,276.8336768686375,-1.0
-SSRETAIL,Financials,Price / sales (lower is better),1,plus 1,2.0841614854577277,4.976248459694067,-1.0
-SSRETAIL,Financials,Debt / equity (lower is better),1,plus 1,1.0630386473215672,1.2184136252849413,-1.0
-SSRETAIL,Financials,Price / free cash flow (lower is better),,n/a,,,
-SSRETAIL,Financials,Revenue growth (higher is better),1,plus 1,47.11,38.93,1.0
-SSRETAIL,Financials,EPS growth (higher is better),-1,minus 1,50.09,90.06,1.0
-SSRETAIL,Financials,Return on equity (higher is better),1,plus 1,26.54,22.4,1.0
-SSRETAIL,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-SSRETAIL,Sentiment,Analyst rating,,n/a,,,
-SSRETAIL,Sentiment,Institutional 13F trend,,n/a,,,
-SSRETAIL,Sentiment,Insider buys vs sells,,n/a,,,
-SSRETAIL,Earnings,Latest earnings vs estimate,,n/a,,,
-SSRETAIL,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 SUJALA,Technical,Trend vs 20-day and 50-day,0,zero,,,
 SUJALA,Technical,Oscillator (RSI-14),0,zero,41.5,,
 SUJALA,Financials,Forward P/E (lower is better),,n/a,,,
@@ -13167,6 +13135,22 @@ SEATV,Sentiment,Institutional 13F trend,0,zero,,,
 SEATV,Sentiment,Insider buys vs sells,,n/a,,,
 SEATV,Earnings,Latest earnings vs estimate,,n/a,,,
 SEATV,Sector,"Sector vs S&P 500, 3 months",0,zero,-2.8,,
+SSRETAIL,Technical,Trend vs 20-day and 50-day,,n/a,,,
+SSRETAIL,Technical,Oscillator (RSI-14),0,zero,52.7,,
+SSRETAIL,Financials,Forward P/E (lower is better),,n/a,,,
+SSRETAIL,Financials,Trailing P/E (lower is better),,n/a,,,
+SSRETAIL,Financials,Price / sales (lower is better),1,plus 1,2.0841614854577277,4.976248459694067,-1.0
+SSRETAIL,Financials,Debt / equity (lower is better),1,plus 1,1.0630386473215672,1.2184136252849413,-1.0
+SSRETAIL,Financials,Price / free cash flow (lower is better),,n/a,,,
+SSRETAIL,Financials,Revenue growth (higher is better),1,plus 1,47.11,38.93,1.0
+SSRETAIL,Financials,EPS growth (higher is better),,n/a,,,
+SSRETAIL,Financials,Return on equity (higher is better),1,plus 1,26.54,22.4,1.0
+SSRETAIL,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+SSRETAIL,Sentiment,Analyst rating,,n/a,,,
+SSRETAIL,Sentiment,Institutional 13F trend,,n/a,,,
+SSRETAIL,Sentiment,Insider buys vs sells,,n/a,,,
+SSRETAIL,Earnings,Latest earnings vs estimate,,n/a,,,
+SSRETAIL,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 WAGEND,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 WAGEND,Technical,Oscillator (RSI-14),1,plus 1,60.4,,
 WAGEND,Financials,Forward P/E (lower is better),,n/a,,,
@@ -13603,7 +13587,7 @@ AUTOAXLES,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 AUTOAXLES,Technical,Oscillator (RSI-14),0,zero,54.1,,
 AUTOAXLES,Financials,Forward P/E (lower is better),1,plus 1,12.720491,18.285948134322467,1.0
 AUTOAXLES,Financials,Trailing P/E (lower is better),1,plus 1,13.249809596344251,18.285948134322467,1.0
-AUTOAXLES,Financials,Price / sales (lower is better),1,plus 1,1.09271133371627,1.3655957768736762,0.0
+AUTOAXLES,Financials,Price / sales (lower is better),1,plus 1,1.09271133371627,1.3655957768736762,1.0
 AUTOAXLES,Financials,Debt / equity (lower is better),1,plus 1,0.011495167394267291,0.02587882465501166,1.0
 AUTOAXLES,Financials,Price / free cash flow (lower is better),1,plus 1,26.4972393883228,43.27307876828448,-1.0
 AUTOAXLES,Financials,Revenue growth (higher is better),-1,minus 1,4.55,99.52,-1.0
@@ -14263,7 +14247,7 @@ ELNET,Financials,Price / sales (lower is better),1,plus 1,4.429057216269947,6.48
 ELNET,Financials,Debt / equity (lower is better),1,plus 1,0.02313096496934336,0.03088127262928993,1.0
 ELNET,Financials,Price / free cash flow (lower is better),1,plus 1,3.664219598392944,31.226977239722455,1.0
 ELNET,Financials,Revenue growth (higher is better),-1,minus 1,7.79,-4.26,-1.0
-ELNET,Financials,EPS growth (higher is better),0,zero,14.47,14.03,-1.0
+ELNET,Financials,EPS growth (higher is better),0,zero,14.47,14.03,0.0
 ELNET,Financials,Return on equity (higher is better),-1,minus 1,10.91,11.65,1.0
 ELNET,Financials,Dividend yield (higher is better),1,plus 1,0.65,0.6,1.0
 ELNET,Sentiment,Analyst rating,,n/a,,,
@@ -14623,22 +14607,6 @@ SUBROS,Sentiment,Institutional 13F trend,0,zero,,,
 SUBROS,Sentiment,Insider buys vs sells,,n/a,,,
 SUBROS,Earnings,Latest earnings vs estimate,-1,minus 1,,,
 SUBROS,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-26.85,,
-SYMBIOTEC,Technical,Trend vs 20-day and 50-day,0,zero,,,
-SYMBIOTEC,Technical,Oscillator (RSI-14),0,zero,56.5,,
-SYMBIOTEC,Financials,Forward P/E (lower is better),1,plus 1,52.604168,147.94308929125978,-1.0
-SYMBIOTEC,Financials,Trailing P/E (lower is better),1,plus 1,89.18969651995278,147.94308929125978,-1.0
-SYMBIOTEC,Financials,Price / sales (lower is better),-1,minus 1,11.27579068978967,10.71879029118233,-1.0
-SYMBIOTEC,Financials,Debt / equity (lower is better),1,plus 1,0.34007114713889347,0.4574904923997964,-1.0
-SYMBIOTEC,Financials,Price / free cash flow (lower is better),,n/a,,,
-SYMBIOTEC,Financials,Revenue growth (higher is better),-1,minus 1,15.65,18.08,1.0
-SYMBIOTEC,Financials,EPS growth (higher is better),-1,minus 1,13.53,161.73,-1.0
-SYMBIOTEC,Financials,Return on equity (higher is better),0,zero,9.56,9.89,0.0
-SYMBIOTEC,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-SYMBIOTEC,Sentiment,Analyst rating,1,plus 1,1.0,,
-SYMBIOTEC,Sentiment,Institutional 13F trend,0,zero,,,
-SYMBIOTEC,Sentiment,Insider buys vs sells,,n/a,,,
-SYMBIOTEC,Earnings,Latest earnings vs estimate,,n/a,,,
-SYMBIOTEC,Sector,"Sector vs S&P 500, 3 months",1,plus 1,,,
 TNPL,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 TNPL,Technical,Oscillator (RSI-14),0,zero,44.9,,
 TNPL,Financials,Forward P/E (lower is better),1,plus 1,3.5518818,104.15990999969627,1.0
@@ -15303,7 +15271,7 @@ VELJAN,Financials,Price / sales (lower is better),1,plus 1,5.238193562919563,7.6
 VELJAN,Financials,Debt / equity (lower is better),1,plus 1,0.0045897101009065465,0.04063097374750827,1.0
 VELJAN,Financials,Price / free cash flow (lower is better),1,plus 1,35.397928401825034,196.53603363146328,-1.0
 VELJAN,Financials,Revenue growth (higher is better),-1,minus 1,5.44,13.7,-1.0
-VELJAN,Financials,EPS growth (higher is better),-1,minus 1,8.94,22.6,0.0
+VELJAN,Financials,EPS growth (higher is better),-1,minus 1,8.94,22.6,1.0
 VELJAN,Financials,Return on equity (higher is better),0,zero,10.16,9.98,1.0
 VELJAN,Financials,Dividend yield (higher is better),0,zero,0.43,0.42,1.0
 VELJAN,Sentiment,Analyst rating,,n/a,,,
@@ -15455,26 +15423,10 @@ ASHAPURMIN,Sentiment,Institutional 13F trend,0,zero,,,
 ASHAPURMIN,Sentiment,Insider buys vs sells,,n/a,,,
 ASHAPURMIN,Earnings,Latest earnings vs estimate,,n/a,,,
 ASHAPURMIN,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-49.63,,
-ASIANTNE,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
-ASIANTNE,Technical,Oscillator (RSI-14),0,zero,50.7,,
-ASIANTNE,Financials,Forward P/E (lower is better),,n/a,,114.33509389671362,
-ASIANTNE,Financials,Trailing P/E (lower is better),1,plus 1,68.92307692307695,114.33509389671362,-1.0
-ASIANTNE,Financials,Price / sales (lower is better),1,plus 1,0.3029443595571479,0.6872706866585627,1.0
-ASIANTNE,Financials,Debt / equity (lower is better),1,plus 1,0.19142256000930696,0.365563083605786,1.0
-ASIANTNE,Financials,Price / free cash flow (lower is better),,n/a,2.213024085637824,,1.0
-ASIANTNE,Financials,Revenue growth (higher is better),1,plus 1,28.9,24.15,1.0
-ASIANTNE,Financials,EPS growth (higher is better),-1,minus 1,-4.17,143.52,-1.0
-ASIANTNE,Financials,Return on equity (higher is better),-1,minus 1,0.47,1.1,-1.0
-ASIANTNE,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-ASIANTNE,Sentiment,Analyst rating,,n/a,,,
-ASIANTNE,Sentiment,Institutional 13F trend,0,zero,,,
-ASIANTNE,Sentiment,Insider buys vs sells,,n/a,,,
-ASIANTNE,Earnings,Latest earnings vs estimate,,n/a,,,
-ASIANTNE,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-9.13,,
 AUROLAB,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 AUROLAB,Technical,Oscillator (RSI-14),1,plus 1,68.4,,
 AUROLAB,Financials,Forward P/E (lower is better),,n/a,,45.47050962757985,
-AUROLAB,Financials,Trailing P/E (lower is better),1,plus 1,34.82047872340426,45.47050962757985,0.0
+AUROLAB,Financials,Trailing P/E (lower is better),1,plus 1,34.82047872340426,45.47050962757985,-1.0
 AUROLAB,Financials,Price / sales (lower is better),-1,minus 1,4.784192306198972,4.1391121687619945,-1.0
 AUROLAB,Financials,Debt / equity (lower is better),-1,minus 1,1.365881654889692,0.6023169986636906,-1.0
 AUROLAB,Financials,Price / free cash flow (lower is better),,n/a,,,
@@ -15634,7 +15586,7 @@ DPABHUSHAN,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,17.38,,
 EIEL,Technical,Trend vs 20-day and 50-day,0,zero,,,
 EIEL,Technical,Oscillator (RSI-14),1,plus 1,50.2,,
 EIEL,Financials,Forward P/E (lower is better),1,plus 1,7.834466,39.30894679072376,1.0
-EIEL,Financials,Trailing P/E (lower is better),1,plus 1,17.160282258064516,39.30894679072376,1.0
+EIEL,Financials,Trailing P/E (lower is better),1,plus 1,17.160282258064516,39.30894679072376,0.0
 EIEL,Financials,Price / sales (lower is better),1,plus 1,2.338000474130508,6.439310827760664,-1.0
 EIEL,Financials,Debt / equity (lower is better),1,plus 1,0.34257656643848594,0.5158905437411377,1.0
 EIEL,Financials,Price / free cash flow (lower is better),,n/a,,,
@@ -15695,22 +15647,6 @@ EPACK,Sentiment,Institutional 13F trend,1,plus 1,,,
 EPACK,Sentiment,Insider buys vs sells,,n/a,,,
 EPACK,Earnings,Latest earnings vs estimate,,n/a,,,
 EPACK,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-44.32,,
-EUROBOND,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
-EUROBOND,Technical,Oscillator (RSI-14),0,zero,38.4,,
-EUROBOND,Financials,Forward P/E (lower is better),,n/a,,37.04774147309593,
-EUROBOND,Financials,Trailing P/E (lower is better),1,plus 1,11.84130019120459,37.04774147309593,1.0
-EUROBOND,Financials,Price / sales (lower is better),1,plus 1,0.5861350816327515,1.3229099846884873,1.0
-EUROBOND,Financials,Debt / equity (lower is better),-1,minus 1,1.0085851468151936,0.7389884070665853,-1.0
-EUROBOND,Financials,Price / free cash flow (lower is better),,n/a,,,
-EUROBOND,Financials,Revenue growth (higher is better),1,plus 1,18.9,13.52,1.0
-EUROBOND,Financials,EPS growth (higher is better),1,plus 1,44.15,35.59,1.0
-EUROBOND,Financials,Return on equity (higher is better),1,plus 1,16.01,12.2,1.0
-EUROBOND,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-EUROBOND,Sentiment,Analyst rating,,n/a,,,
-EUROBOND,Sentiment,Institutional 13F trend,0,zero,,,
-EUROBOND,Sentiment,Insider buys vs sells,,n/a,,,
-EUROBOND,Earnings,Latest earnings vs estimate,,n/a,,,
-EUROBOND,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-25.23,,
 FRONTSP,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 FRONTSP,Technical,Oscillator (RSI-14),1,plus 1,61.9,,
 FRONTSP,Financials,Forward P/E (lower is better),,n/a,,115.01213780429872,
@@ -16143,22 +16079,6 @@ MANAKCOAT,Sentiment,Institutional 13F trend,1,plus 1,,,
 MANAKCOAT,Sentiment,Insider buys vs sells,,n/a,,,
 MANAKCOAT,Earnings,Latest earnings vs estimate,,n/a,,,
 MANAKCOAT,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,35.13,,
-MANIKA,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
-MANIKA,Technical,Oscillator (RSI-14),1,plus 1,47.2,,
-MANIKA,Financials,Forward P/E (lower is better),,n/a,,37.996425192215646,
-MANIKA,Financials,Trailing P/E (lower is better),1,plus 1,24.101185451704794,37.996425192215646,0.0
-MANIKA,Financials,Price / sales (lower is better),0,zero,1.239710228344703,1.3006944417092237,-1.0
-MANIKA,Financials,Debt / equity (lower is better),1,plus 1,0.6569229831252498,0.821404276758555,-1.0
-MANIKA,Financials,Price / free cash flow (lower is better),1,plus 1,21.298417337988166,34.09629306031212,-1.0
-MANIKA,Financials,Revenue growth (higher is better),1,plus 1,7.28,1.83,-1.0
-MANIKA,Financials,EPS growth (higher is better),-1,minus 1,15.89,27.69,-1.0
-MANIKA,Financials,Return on equity (higher is better),1,plus 1,15.18,12.55,1.0
-MANIKA,Financials,Dividend yield (higher is better),-1,minus 1,0.0,0.45,0.0
-MANIKA,Sentiment,Analyst rating,,n/a,,,
-MANIKA,Sentiment,Institutional 13F trend,,n/a,,,
-MANIKA,Sentiment,Insider buys vs sells,,n/a,,,
-MANIKA,Earnings,Latest earnings vs estimate,,n/a,,,
-MANIKA,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 MEGRISOFT,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 MEGRISOFT,Technical,Oscillator (RSI-14),0,zero,42.7,,
 MEGRISOFT,Financials,Forward P/E (lower is better),,n/a,,61.61272642738925,
@@ -16799,22 +16719,6 @@ AMANTA,Sentiment,Institutional 13F trend,-1,minus 1,,,
 AMANTA,Sentiment,Insider buys vs sells,,n/a,,,
 AMANTA,Earnings,Latest earnings vs estimate,,n/a,,,
 AMANTA,Sector,"Sector vs S&P 500, 3 months",1,plus 1,11.17,,
-ANNU,Technical,Trend vs 20-day and 50-day,0,zero,,,
-ANNU,Technical,Oscillator (RSI-14),1,plus 1,46.9,,
-ANNU,Financials,Forward P/E (lower is better),,n/a,,40.196598907418995,
-ANNU,Financials,Trailing P/E (lower is better),1,plus 1,7.970457756078218,40.196598907418995,1.0
-ANNU,Financials,Price / sales (lower is better),1,plus 1,1.0911606869279746,3.2593151047511726,1.0
-ANNU,Financials,Debt / equity (lower is better),-1,minus 1,0.33838494435284416,0.292469490930737,-1.0
-ANNU,Financials,Price / free cash flow (lower is better),,n/a,,,
-ANNU,Financials,Revenue growth (higher is better),1,plus 1,33.98,17.78,1.0
-ANNU,Financials,EPS growth (higher is better),-1,minus 1,56.5,82.32,1.0
-ANNU,Financials,Return on equity (higher is better),1,plus 1,21.27,18.89,1.0
-ANNU,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-ANNU,Sentiment,Analyst rating,,n/a,,,
-ANNU,Sentiment,Institutional 13F trend,,n/a,,,
-ANNU,Sentiment,Insider buys vs sells,,n/a,,,
-ANNU,Earnings,Latest earnings vs estimate,,n/a,,,
-ANNU,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 ASTEC,Technical,Trend vs 20-day and 50-day,0,zero,,,
 ASTEC,Technical,Oscillator (RSI-14),1,plus 1,49.4,,
 ASTEC,Financials,Forward P/E (lower is better),,n/a,50.454544,,-1.0
@@ -17391,22 +17295,6 @@ TIL,Sentiment,Institutional 13F trend,0,zero,,,
 TIL,Sentiment,Insider buys vs sells,,n/a,,,
 TIL,Earnings,Latest earnings vs estimate,1,plus 1,,,
 TIL,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-20.16,,
-VEEGALAND,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
-VEEGALAND,Technical,Oscillator (RSI-14),0,zero,70.3,,
-VEEGALAND,Financials,Forward P/E (lower is better),,n/a,,58.21285601099817,
-VEEGALAND,Financials,Trailing P/E (lower is better),1,plus 1,30.239559072829366,58.21285601099817,-1.0
-VEEGALAND,Financials,Price / sales (lower is better),1,plus 1,3.206733347624197,5.564921750954781,1.0
-VEEGALAND,Financials,Debt / equity (lower is better),1,plus 1,0.3206779163147873,2.88389168703714,1.0
-VEEGALAND,Financials,Price / free cash flow (lower is better),,n/a,,50.99808569399568,
-VEEGALAND,Financials,Revenue growth (higher is better),-1,minus 1,30.46,37.69,1.0
-VEEGALAND,Financials,EPS growth (higher is better),-1,minus 1,30.3,56.87,1.0
-VEEGALAND,Financials,Return on equity (higher is better),-1,minus 1,9.97,29.23,1.0
-VEEGALAND,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-VEEGALAND,Sentiment,Analyst rating,,n/a,,,
-VEEGALAND,Sentiment,Institutional 13F trend,,n/a,,,
-VEEGALAND,Sentiment,Insider buys vs sells,,n/a,,,
-VEEGALAND,Earnings,Latest earnings vs estimate,,n/a,,,
-VEEGALAND,Sector,"Sector vs S&P 500, 3 months",1,plus 1,,,
 VIRINCHI,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 VIRINCHI,Technical,Oscillator (RSI-14),0,zero,39.7,,
 VIRINCHI,Financials,Forward P/E (lower is better),,n/a,,123.3447039072039,
@@ -17487,6 +17375,22 @@ ARKADE,Sentiment,Institutional 13F trend,0,zero,,,
 ARKADE,Sentiment,Insider buys vs sells,,n/a,,,
 ARKADE,Earnings,Latest earnings vs estimate,,n/a,,,
 ARKADE,Sector,"Sector vs S&P 500, 3 months",1,plus 1,-24.34,,
+ASIANTNE,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
+ASIANTNE,Technical,Oscillator (RSI-14),0,zero,50.7,,
+ASIANTNE,Financials,Forward P/E (lower is better),,n/a,,,
+ASIANTNE,Financials,Trailing P/E (lower is better),,n/a,,,
+ASIANTNE,Financials,Price / sales (lower is better),1,plus 1,0.34112765811297835,0.6872706866585627,1.0
+ASIANTNE,Financials,Debt / equity (lower is better),1,plus 1,0.19142256000930696,0.365563083605786,1.0
+ASIANTNE,Financials,Price / free cash flow (lower is better),,n/a,2.49195504014273,,1.0
+ASIANTNE,Financials,Revenue growth (higher is better),1,plus 1,28.9,24.15,1.0
+ASIANTNE,Financials,EPS growth (higher is better),,n/a,,,
+ASIANTNE,Financials,Return on equity (higher is better),-1,minus 1,0.47,1.1,-1.0
+ASIANTNE,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+ASIANTNE,Sentiment,Analyst rating,,n/a,,,
+ASIANTNE,Sentiment,Institutional 13F trend,0,zero,,,
+ASIANTNE,Sentiment,Insider buys vs sells,,n/a,,,
+ASIANTNE,Earnings,Latest earnings vs estimate,,n/a,,,
+ASIANTNE,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-9.13,,
 BAROEXT,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 BAROEXT,Technical,Oscillator (RSI-14),0,zero,51.5,,
 BAROEXT,Financials,Forward P/E (lower is better),,n/a,,,
@@ -17791,6 +17695,22 @@ LUMINO,Sentiment,Institutional 13F trend,,n/a,,,
 LUMINO,Sentiment,Insider buys vs sells,,n/a,,,
 LUMINO,Earnings,Latest earnings vs estimate,,n/a,,,
 LUMINO,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
+MANIKA,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
+MANIKA,Technical,Oscillator (RSI-14),1,plus 1,47.2,,
+MANIKA,Financials,Forward P/E (lower is better),,n/a,,,
+MANIKA,Financials,Trailing P/E (lower is better),,n/a,,,
+MANIKA,Financials,Price / sales (lower is better),0,zero,1.239710228344703,1.3006944417092237,-1.0
+MANIKA,Financials,Debt / equity (lower is better),1,plus 1,0.6569229831252498,0.821404276758555,-1.0
+MANIKA,Financials,Price / free cash flow (lower is better),1,plus 1,21.298417337988166,34.09629306031212,-1.0
+MANIKA,Financials,Revenue growth (higher is better),1,plus 1,7.28,1.83,-1.0
+MANIKA,Financials,EPS growth (higher is better),,n/a,,,
+MANIKA,Financials,Return on equity (higher is better),1,plus 1,15.18,12.55,1.0
+MANIKA,Financials,Dividend yield (higher is better),-1,minus 1,0.0,0.45,0.0
+MANIKA,Sentiment,Analyst rating,,n/a,,,
+MANIKA,Sentiment,Institutional 13F trend,,n/a,,,
+MANIKA,Sentiment,Insider buys vs sells,,n/a,,,
+MANIKA,Earnings,Latest earnings vs estimate,,n/a,,,
+MANIKA,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 MAXIND,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 MAXIND,Technical,Oscillator (RSI-14),0,zero,57.7,,
 MAXIND,Financials,Forward P/E (lower is better),,n/a,,,
@@ -18274,7 +18194,7 @@ VEERHEALTH,Sector,"Sector vs S&P 500, 3 months",1,plus 1,21.36,,
 XTRANET,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 XTRANET,Technical,Oscillator (RSI-14),1,plus 1,46.0,,
 XTRANET,Financials,Forward P/E (lower is better),,n/a,,,
-XTRANET,Financials,Trailing P/E (lower is better),,n/a,33.31565157621348,,-1.0
+XTRANET,Financials,Trailing P/E (lower is better),,n/a,,,
 XTRANET,Financials,Price / sales (lower is better),-1,minus 1,3.6714329730508086,2.7940524961613753,-1.0
 XTRANET,Financials,Debt / equity (lower is better),1,plus 1,0.6294314169799973,0.7387529699263596,-1.0
 XTRANET,Financials,Price / free cash flow (lower is better),,n/a,,,
@@ -18335,6 +18255,22 @@ AEIM,Sentiment,Institutional 13F trend,0,zero,,,
 AEIM,Sentiment,Insider buys vs sells,,n/a,,,
 AEIM,Earnings,Latest earnings vs estimate,,n/a,,,
 AEIM,Sector,"Sector vs S&P 500, 3 months",0,zero,-70.49,,
+ANNU,Technical,Trend vs 20-day and 50-day,0,zero,,,
+ANNU,Technical,Oscillator (RSI-14),1,plus 1,46.9,,
+ANNU,Financials,Forward P/E (lower is better),,n/a,,,
+ANNU,Financials,Trailing P/E (lower is better),,n/a,,,
+ANNU,Financials,Price / sales (lower is better),1,plus 1,1.0911606869279746,3.2593151047511726,1.0
+ANNU,Financials,Debt / equity (lower is better),-1,minus 1,0.33838494435284416,0.292469490930737,-1.0
+ANNU,Financials,Price / free cash flow (lower is better),,n/a,,,
+ANNU,Financials,Revenue growth (higher is better),1,plus 1,33.98,17.78,1.0
+ANNU,Financials,EPS growth (higher is better),,n/a,,,
+ANNU,Financials,Return on equity (higher is better),1,plus 1,21.27,18.89,1.0
+ANNU,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+ANNU,Sentiment,Analyst rating,,n/a,,,
+ANNU,Sentiment,Institutional 13F trend,,n/a,,,
+ANNU,Sentiment,Insider buys vs sells,,n/a,,,
+ANNU,Earnings,Latest earnings vs estimate,,n/a,,,
+ANNU,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 DEEPA,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 DEEPA,Technical,Oscillator (RSI-14),0,zero,39.8,,
 DEEPA,Financials,Forward P/E (lower is better),,n/a,,,
@@ -18495,6 +18431,22 @@ PRASOLCHEM,Sentiment,Institutional 13F trend,,n/a,,,
 PRASOLCHEM,Sentiment,Insider buys vs sells,,n/a,,,
 PRASOLCHEM,Earnings,Latest earnings vs estimate,,n/a,,,
 PRASOLCHEM,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
+SBIFUNDS,Technical,Trend vs 20-day and 50-day,0,zero,,,
+SBIFUNDS,Technical,Oscillator (RSI-14),0,zero,49.8,,
+SBIFUNDS,Financials,Forward P/E (lower is better),,n/a,27.039145,,-1.0
+SBIFUNDS,Financials,Trailing P/E (lower is better),,n/a,,,
+SBIFUNDS,Financials,Price / sales (lower is better),,n/a,22.728134005608112,,-1.0
+SBIFUNDS,Financials,Debt / equity (lower is better),,n/a,,,
+SBIFUNDS,Financials,Price / free cash flow (lower is better),,n/a,42.33458338585991,,-1.0
+SBIFUNDS,Financials,Revenue growth (higher is better),-1,minus 1,22.01,29.09,1.0
+SBIFUNDS,Financials,EPS growth (higher is better),,n/a,,,
+SBIFUNDS,Financials,Return on equity (higher is better),1,plus 1,38.63,29.84,1.0
+SBIFUNDS,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+SBIFUNDS,Sentiment,Analyst rating,2,plus 2,1.18182,,
+SBIFUNDS,Sentiment,Institutional 13F trend,0,zero,,,
+SBIFUNDS,Sentiment,Insider buys vs sells,,n/a,,,
+SBIFUNDS,Earnings,Latest earnings vs estimate,,n/a,,,
+SBIFUNDS,Sector,"Sector vs S&P 500, 3 months",0,zero,-16.82,,
 SRAMSET,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 SRAMSET,Technical,Oscillator (RSI-14),1,plus 1,56.1,,
 SRAMSET,Financials,Forward P/E (lower is better),,n/a,,,
@@ -18575,6 +18527,22 @@ TARC,Sentiment,Institutional 13F trend,0,zero,,,
 TARC,Sentiment,Insider buys vs sells,,n/a,,,
 TARC,Earnings,Latest earnings vs estimate,,n/a,,,
 TARC,Sector,"Sector vs S&P 500, 3 months",1,plus 1,-12.94,,
+VEEGALAND,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
+VEEGALAND,Technical,Oscillator (RSI-14),0,zero,70.3,,
+VEEGALAND,Financials,Forward P/E (lower is better),,n/a,,,
+VEEGALAND,Financials,Trailing P/E (lower is better),,n/a,,,
+VEEGALAND,Financials,Price / sales (lower is better),1,plus 1,3.206733347624197,5.564921750954781,1.0
+VEEGALAND,Financials,Debt / equity (lower is better),1,plus 1,0.3206779163147873,2.88389168703714,1.0
+VEEGALAND,Financials,Price / free cash flow (lower is better),,n/a,,50.99808569399568,
+VEEGALAND,Financials,Revenue growth (higher is better),-1,minus 1,30.46,37.69,1.0
+VEEGALAND,Financials,EPS growth (higher is better),,n/a,,,
+VEEGALAND,Financials,Return on equity (higher is better),-1,minus 1,9.97,29.23,1.0
+VEEGALAND,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+VEEGALAND,Sentiment,Analyst rating,,n/a,,,
+VEEGALAND,Sentiment,Institutional 13F trend,,n/a,,,
+VEEGALAND,Sentiment,Insider buys vs sells,,n/a,,,
+VEEGALAND,Earnings,Latest earnings vs estimate,,n/a,,,
+VEEGALAND,Sector,"Sector vs S&P 500, 3 months",1,plus 1,,,
 VERTEXPP,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 VERTEXPP,Technical,Oscillator (RSI-14),1,plus 1,60.4,,
 VERTEXPP,Financials,Forward P/E (lower is better),,n/a,,,
@@ -20095,22 +20063,6 @@ TRIDENT,Sentiment,Institutional 13F trend,0,zero,,,
 TRIDENT,Sentiment,Insider buys vs sells,,n/a,,,
 TRIDENT,Earnings,Latest earnings vs estimate,-1,minus 1,,,
 TRIDENT,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-10.89,,
-UJJIVANSFB,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
-UJJIVANSFB,Technical,Oscillator (RSI-14),0,zero,35.1,,
-UJJIVANSFB,Financials,Forward P/E (lower is better),1,plus 1,7.52204,9.684011117212158,1.0
-UJJIVANSFB,Financials,Trailing P/E (lower is better),0,zero,9.345955249569705,9.684011117212158,1.0
-UJJIVANSFB,Financials,Price / sales (lower is better),1,plus 1,1.8642338558479927,2.5415897379095433,1.0
-UJJIVANSFB,Financials,Debt / equity (lower is better),-1,minus 1,0.4016949220051753,0.3813577132092705,-1.0
-UJJIVANSFB,Financials,Price / free cash flow (lower is better),1,plus 1,6.3835426710259044,7.753177379676113,1.0
-UJJIVANSFB,Financials,Revenue growth (higher is better),-1,minus 1,12.29,15.56,1.0
-UJJIVANSFB,Financials,EPS growth (higher is better),-1,minus 1,-5.39,-15.35,-1.0
-UJJIVANSFB,Financials,Return on equity (higher is better),-1,minus 1,15.26,20.3,1.0
-UJJIVANSFB,Financials,Dividend yield (higher is better),-1,minus 1,0.0,1.85,0.0
-UJJIVANSFB,Sentiment,Analyst rating,2,plus 2,1.05556,,
-UJJIVANSFB,Sentiment,Institutional 13F trend,1,plus 1,,,
-UJJIVANSFB,Sentiment,Insider buys vs sells,,n/a,,,
-UJJIVANSFB,Earnings,Latest earnings vs estimate,1,plus 1,,,
-UJJIVANSFB,Sector,"Sector vs S&P 500, 3 months",0,zero,-25.15,,
 UTIAMC,Technical,Trend vs 20-day and 50-day,0,zero,,,
 UTIAMC,Technical,Oscillator (RSI-14),0,zero,51.1,,
 UTIAMC,Financials,Forward P/E (lower is better),1,plus 1,14.721004,18.786383971964106,-1.0
@@ -20178,7 +20130,7 @@ ASAHIINDIA,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,21.39,,
 ASHOKLEY,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 ASHOKLEY,Technical,Oscillator (RSI-14),0,zero,39.2,,
 ASHOKLEY,Financials,Forward P/E (lower is better),1,plus 1,20.29732,57.66041546081058,1.0
-ASHOKLEY,Financials,Trailing P/E (lower is better),1,plus 1,24.501650165016503,57.66041546081058,-1.0
+ASHOKLEY,Financials,Trailing P/E (lower is better),1,plus 1,24.501650165016503,57.66041546081058,0.0
 ASHOKLEY,Financials,Price / sales (lower is better),1,plus 1,1.4093177115789965,2.635628118808252,1.0
 ASHOKLEY,Financials,Debt / equity (lower is better),-1,minus 1,4.853249490183958,4.086521325061843,-1.0
 ASHOKLEY,Financials,Price / free cash flow (lower is better),,n/a,,,
@@ -20999,7 +20951,7 @@ CCAVENUE,Financials,Price / sales (lower is better),-1,minus 1,4.222535494899979
 CCAVENUE,Financials,Debt / equity (lower is better),-1,minus 1,0.09049789295525851,0.024439589291823344,1.0
 CCAVENUE,Financials,Price / free cash flow (lower is better),,n/a,,58.997879505682306,
 CCAVENUE,Financials,Revenue growth (higher is better),1,plus 1,130.97,43.64,1.0
-CCAVENUE,Financials,EPS growth (higher is better),-1,minus 1,17.44,31.0,0.0
+CCAVENUE,Financials,EPS growth (higher is better),-1,minus 1,17.44,31.0,1.0
 CCAVENUE,Financials,Return on equity (higher is better),1,plus 1,6.19,5.04,-1.0
 CCAVENUE,Financials,Dividend yield (higher is better),-1,minus 1,0.0,0.16,0.0
 CCAVENUE,Sentiment,Analyst rating,,n/a,,,
@@ -22482,7 +22434,7 @@ SWASTIKA,Sector,"Sector vs S&P 500, 3 months",0,zero,-30.68,,
 TAALTECH,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 TAALTECH,Technical,Oscillator (RSI-14),0,zero,39.9,,
 TAALTECH,Financials,Forward P/E (lower is better),,n/a,,125.88444078058806,
-TAALTECH,Financials,Trailing P/E (lower is better),1,plus 1,22.324815332401677,125.88444078058806,0.0
+TAALTECH,Financials,Trailing P/E (lower is better),1,plus 1,22.324815332401677,125.88444078058806,1.0
 TAALTECH,Financials,Price / sales (lower is better),1,plus 1,6.439597871693692,26.997434736619663,-1.0
 TAALTECH,Financials,Debt / equity (lower is better),1,plus 1,0.003721577234047761,0.04558187578879069,1.0
 TAALTECH,Financials,Price / free cash flow (lower is better),1,plus 1,74.87439408737875,175.13850296343855,-1.0
@@ -22543,6 +22495,22 @@ TRIGYN,Sentiment,Institutional 13F trend,0,zero,,,
 TRIGYN,Sentiment,Insider buys vs sells,,n/a,,,
 TRIGYN,Earnings,Latest earnings vs estimate,1,plus 1,,,
 TRIGYN,Sector,"Sector vs S&P 500, 3 months",0,zero,-2.49,,
+UJJIVANSFB,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
+UJJIVANSFB,Technical,Oscillator (RSI-14),0,zero,35.1,,
+UJJIVANSFB,Financials,Forward P/E (lower is better),,n/a,7.1195183,,1.0
+UJJIVANSFB,Financials,Trailing P/E (lower is better),,n/a,,,
+UJJIVANSFB,Financials,Price / sales (lower is better),1,plus 1,1.8642338558479927,2.5415897379095433,1.0
+UJJIVANSFB,Financials,Debt / equity (lower is better),-1,minus 1,0.4016949220051753,0.3813577132092705,-1.0
+UJJIVANSFB,Financials,Price / free cash flow (lower is better),1,plus 1,6.3835426710259044,7.753177379676113,1.0
+UJJIVANSFB,Financials,Revenue growth (higher is better),-1,minus 1,12.29,15.56,1.0
+UJJIVANSFB,Financials,EPS growth (higher is better),,n/a,,,
+UJJIVANSFB,Financials,Return on equity (higher is better),-1,minus 1,15.26,20.3,1.0
+UJJIVANSFB,Financials,Dividend yield (higher is better),-1,minus 1,0.0,1.85,0.0
+UJJIVANSFB,Sentiment,Analyst rating,2,plus 2,1.05556,,
+UJJIVANSFB,Sentiment,Institutional 13F trend,1,plus 1,,,
+UJJIVANSFB,Sentiment,Insider buys vs sells,,n/a,,,
+UJJIVANSFB,Earnings,Latest earnings vs estimate,1,plus 1,,,
+UJJIVANSFB,Sector,"Sector vs S&P 500, 3 months",0,zero,-25.15,,
 VINYLINDIA,Technical,Trend vs 20-day and 50-day,0,zero,,,
 VINYLINDIA,Technical,Oscillator (RSI-14),0,zero,49.2,,
 VINYLINDIA,Financials,Forward P/E (lower is better),,n/a,,25.53082992910471,
@@ -23295,22 +23263,6 @@ LAKSHMIEW,Sentiment,Institutional 13F trend,0,zero,,,
 LAKSHMIEW,Sentiment,Insider buys vs sells,,n/a,,,
 LAKSHMIEW,Earnings,Latest earnings vs estimate,,n/a,,,
 LAKSHMIEW,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,20.19,,
-LAXMIINDIA,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
-LAXMIINDIA,Technical,Oscillator (RSI-14),0,zero,40.4,,
-LAXMIINDIA,Financials,Forward P/E (lower is better),,n/a,,31.519012819793556,
-LAXMIINDIA,Financials,Trailing P/E (lower is better),1,plus 1,8.794732061762035,31.519012819793556,1.0
-LAXMIINDIA,Financials,Price / sales (lower is better),1,plus 1,1.5109888825674511,4.421419355120037,1.0
-LAXMIINDIA,Financials,Debt / equity (lower is better),1,plus 1,2.873013421169321,4.086789598502839,-1.0
-LAXMIINDIA,Financials,Price / free cash flow (lower is better),,n/a,,,
-LAXMIINDIA,Financials,Revenue growth (higher is better),-1,minus 1,29.6,34.97,1.0
-LAXMIINDIA,Financials,EPS growth (higher is better),0,zero,48.07,50.46,1.0
-LAXMIINDIA,Financials,Return on equity (higher is better),0,zero,12.15,11.86,1.0
-LAXMIINDIA,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-LAXMIINDIA,Sentiment,Analyst rating,,n/a,,,
-LAXMIINDIA,Sentiment,Institutional 13F trend,0,zero,,,
-LAXMIINDIA,Sentiment,Insider buys vs sells,,n/a,,,
-LAXMIINDIA,Earnings,Latest earnings vs estimate,,n/a,,,
-LAXMIINDIA,Sector,"Sector vs S&P 500, 3 months",0,zero,-31.61,,
 M&MFIN,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 M&MFIN,Technical,Oscillator (RSI-14),0,zero,39.2,,
 M&MFIN,Financials,Forward P/E (lower is better),,n/a,9.595828,,1.0
@@ -23903,22 +23855,6 @@ SACHEMT,Sentiment,Institutional 13F trend,0,zero,,,
 SACHEMT,Sentiment,Insider buys vs sells,,n/a,,,
 SACHEMT,Earnings,Latest earnings vs estimate,,n/a,,,
 SACHEMT,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-11.4,,
-SAIPARENT,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
-SAIPARENT,Technical,Oscillator (RSI-14),0,zero,42.7,,
-SAIPARENT,Financials,Forward P/E (lower is better),,n/a,,248.86174663286715,
-SAIPARENT,Financials,Trailing P/E (lower is better),1,plus 1,145.20369260131957,248.86174663286715,-1.0
-SAIPARENT,Financials,Price / sales (lower is better),1,plus 1,5.434305851513655,13.720798146749667,-1.0
-SAIPARENT,Financials,Debt / equity (lower is better),1,plus 1,0.9552971428804297,1.5912138657626915,-1.0
-SAIPARENT,Financials,Price / free cash flow (lower is better),,n/a,,,
-SAIPARENT,Financials,Revenue growth (higher is better),1,plus 1,133.59,32.46,1.0
-SAIPARENT,Financials,EPS growth (higher is better),-1,minus 1,-1.35,82.03,-1.0
-SAIPARENT,Financials,Return on equity (higher is better),-1,minus 1,2.91,13.54,-1.0
-SAIPARENT,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-SAIPARENT,Sentiment,Analyst rating,,n/a,,,
-SAIPARENT,Sentiment,Institutional 13F trend,-1,minus 1,,,
-SAIPARENT,Sentiment,Insider buys vs sells,,n/a,,,
-SAIPARENT,Earnings,Latest earnings vs estimate,,n/a,,,
-SAIPARENT,Sector,"Sector vs S&P 500, 3 months",1,plus 1,-15.43,,
 SEJALLTD,Technical,Trend vs 20-day and 50-day,0,zero,,,
 SEJALLTD,Technical,Oscillator (RSI-14),0,zero,50.3,,
 SEJALLTD,Financials,Forward P/E (lower is better),,n/a,,55.99149197817443,
@@ -23951,22 +23887,6 @@ SHANGAR,Sentiment,Institutional 13F trend,0,zero,,,
 SHANGAR,Sentiment,Insider buys vs sells,,n/a,,,
 SHANGAR,Earnings,Latest earnings vs estimate,,n/a,,,
 SHANGAR,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-13.07,,
-SHANKESH,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
-SHANKESH,Technical,Oscillator (RSI-14),-1,minus 1,27.0,,
-SHANKESH,Financials,Forward P/E (lower is better),,n/a,,92.28913206859092,
-SHANKESH,Financials,Trailing P/E (lower is better),1,plus 1,9.89296631870843,92.28913206859092,1.0
-SHANKESH,Financials,Price / sales (lower is better),1,plus 1,0.6471670014293712,1.2798442486643433,1.0
-SHANKESH,Financials,Debt / equity (lower is better),1,plus 1,0.801443939893137,1.7798437400480143,-1.0
-SHANKESH,Financials,Price / free cash flow (lower is better),,n/a,,,
-SHANKESH,Financials,Revenue growth (higher is better),-1,minus 1,16.17,24.5,1.0
-SHANKESH,Financials,EPS growth (higher is better),1,plus 1,164.64,118.63,1.0
-SHANKESH,Financials,Return on equity (higher is better),1,plus 1,50.94,27.77,1.0
-SHANKESH,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-SHANKESH,Sentiment,Analyst rating,,n/a,,,
-SHANKESH,Sentiment,Institutional 13F trend,0,zero,,,
-SHANKESH,Sentiment,Insider buys vs sells,,n/a,,,
-SHANKESH,Earnings,Latest earnings vs estimate,,n/a,,,
-SHANKESH,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 SHRAAITECH,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 SHRAAITECH,Technical,Oscillator (RSI-14),1,plus 1,49.4,,
 SHRAAITECH,Financials,Forward P/E (lower is better),,n/a,,167.18246838298208,
@@ -24055,7 +23975,7 @@ SOURCENTRL,Financials,Price / sales (lower is better),1,plus 1,0.903780919075398
 SOURCENTRL,Financials,Debt / equity (lower is better),-1,minus 1,0.30235628011352383,0.13211361032705968,-1.0
 SOURCENTRL,Financials,Price / free cash flow (lower is better),,n/a,,,
 SOURCENTRL,Financials,Revenue growth (higher is better),1,plus 1,56.67,51.31,1.0
-SOURCENTRL,Financials,EPS growth (higher is better),-1,minus 1,17.07,24.43,0.0
+SOURCENTRL,Financials,EPS growth (higher is better),-1,minus 1,17.07,24.43,-1.0
 SOURCENTRL,Financials,Return on equity (higher is better),1,plus 1,13.4,11.3,1.0
 SOURCENTRL,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
 SOURCENTRL,Sentiment,Analyst rating,,n/a,,,
@@ -24191,22 +24111,6 @@ TEMBO,Sentiment,Institutional 13F trend,0,zero,,,
 TEMBO,Sentiment,Insider buys vs sells,,n/a,,,
 TEMBO,Earnings,Latest earnings vs estimate,,n/a,,,
 TEMBO,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-34.47,,
-TEMPSENS,Technical,Trend vs 20-day and 50-day,0,zero,,,
-TEMPSENS,Technical,Oscillator (RSI-14),1,plus 1,50.5,,
-TEMPSENS,Financials,Forward P/E (lower is better),,n/a,,116.37192649483124,
-TEMPSENS,Financials,Trailing P/E (lower is better),1,plus 1,64.9271436786903,116.37192649483124,-1.0
-TEMPSENS,Financials,Price / sales (lower is better),1,plus 1,9.91311156226196,17.350641498481437,-1.0
-TEMPSENS,Financials,Debt / equity (lower is better),0,zero,0.15670333558493357,0.16095677042080694,1.0
-TEMPSENS,Financials,Price / free cash flow (lower is better),,n/a,155.91218578620837,,-1.0
-TEMPSENS,Financials,Revenue growth (higher is better),-1,minus 1,17.52,26.82,1.0
-TEMPSENS,Financials,EPS growth (higher is better),-1,minus 1,11.2,35.55,-1.0
-TEMPSENS,Financials,Return on equity (higher is better),-1,minus 1,13.54,18.43,1.0
-TEMPSENS,Financials,Dividend yield (higher is better),1,plus 1,0.06,0.0,1.0
-TEMPSENS,Sentiment,Analyst rating,,n/a,,,
-TEMPSENS,Sentiment,Institutional 13F trend,0,zero,,,
-TEMPSENS,Sentiment,Insider buys vs sells,,n/a,,,
-TEMPSENS,Earnings,Latest earnings vs estimate,,n/a,,,
-TEMPSENS,Sector,"Sector vs S&P 500, 3 months",0,zero,,,
 TRUSTEDGE,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 TRUSTEDGE,Technical,Oscillator (RSI-14),0,zero,40.3,,
 TRUSTEDGE,Financials,Forward P/E (lower is better),,n/a,,92.2120510862951,
@@ -24417,13 +24321,13 @@ AGARIND,Earnings,Latest earnings vs estimate,1,plus 1,,,
 AGARIND,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-29.24,,
 AHLADA,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 AHLADA,Technical,Oscillator (RSI-14),0,zero,54.4,,
-AHLADA,Financials,Forward P/E (lower is better),,n/a,,20.87332022961356,
-AHLADA,Financials,Trailing P/E (lower is better),,n/a,,20.87332022961356,
+AHLADA,Financials,Forward P/E (lower is better),,n/a,,,
+AHLADA,Financials,Trailing P/E (lower is better),,n/a,,,
 AHLADA,Financials,Price / sales (lower is better),1,plus 1,0.4966161438138879,0.7123582642224355,1.0
 AHLADA,Financials,Debt / equity (lower is better),0,zero,0.27946158609886707,0.27552260412390994,-1.0
 AHLADA,Financials,Price / free cash flow (lower is better),1,plus 1,11.61316506391599,21.007316411517802,1.0
 AHLADA,Financials,Revenue growth (higher is better),-1,minus 1,-23.91,5.02,-1.0
-AHLADA,Financials,EPS growth (higher is better),,n/a,,31.15,
+AHLADA,Financials,EPS growth (higher is better),,n/a,,,
 AHLADA,Financials,Return on equity (higher is better),-1,minus 1,0.13,5.55,-1.0
 AHLADA,Financials,Dividend yield (higher is better),1,plus 1,4.14,1.6,1.0
 AHLADA,Sentiment,Analyst rating,,n/a,,,
@@ -25087,6 +24991,22 @@ SPECFOOD,Sentiment,Institutional 13F trend,0,zero,,,
 SPECFOOD,Sentiment,Insider buys vs sells,,n/a,,,
 SPECFOOD,Earnings,Latest earnings vs estimate,,n/a,,,
 SPECFOOD,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,14.89,,
+SYMBIOTEC,Technical,Trend vs 20-day and 50-day,0,zero,,,
+SYMBIOTEC,Technical,Oscillator (RSI-14),0,zero,56.5,,
+SYMBIOTEC,Financials,Forward P/E (lower is better),,n/a,53.29861,,-1.0
+SYMBIOTEC,Financials,Trailing P/E (lower is better),,n/a,,,
+SYMBIOTEC,Financials,Price / sales (lower is better),-1,minus 1,11.27579068978967,10.71879029118233,-1.0
+SYMBIOTEC,Financials,Debt / equity (lower is better),1,plus 1,0.34007114713889347,0.4574904923997964,-1.0
+SYMBIOTEC,Financials,Price / free cash flow (lower is better),,n/a,,,
+SYMBIOTEC,Financials,Revenue growth (higher is better),-1,minus 1,15.65,18.08,1.0
+SYMBIOTEC,Financials,EPS growth (higher is better),,n/a,,,
+SYMBIOTEC,Financials,Return on equity (higher is better),0,zero,9.56,9.89,0.0
+SYMBIOTEC,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+SYMBIOTEC,Sentiment,Analyst rating,1,plus 1,1.0,,
+SYMBIOTEC,Sentiment,Institutional 13F trend,0,zero,,,
+SYMBIOTEC,Sentiment,Insider buys vs sells,,n/a,,,
+SYMBIOTEC,Earnings,Latest earnings vs estimate,,n/a,,,
+SYMBIOTEC,Sector,"Sector vs S&P 500, 3 months",1,plus 1,,,
 TREL,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 TREL,Technical,Oscillator (RSI-14),1,plus 1,64.3,,
 TREL,Financials,Forward P/E (lower is better),,n/a,,19.028012044508184,
@@ -25457,13 +25377,13 @@ CMLL,Earnings,Latest earnings vs estimate,,n/a,,,
 CMLL,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-12.1,,
 COMPEAU,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 COMPEAU,Technical,Oscillator (RSI-14),0,zero,52.4,,
-COMPEAU,Financials,Forward P/E (lower is better),,n/a,,11.711969733164311,
-COMPEAU,Financials,Trailing P/E (lower is better),,n/a,,11.711969733164311,
+COMPEAU,Financials,Forward P/E (lower is better),,n/a,,,
+COMPEAU,Financials,Trailing P/E (lower is better),,n/a,,,
 COMPEAU,Financials,Price / sales (lower is better),1,plus 1,0.09351803187810027,0.1466080645996448,1.0
 COMPEAU,Financials,Debt / equity (lower is better),-1,minus 1,1.0904723195065573,0.9325328537196903,-1.0
 COMPEAU,Financials,Price / free cash flow (lower is better),,n/a,3.8819315939337242,,1.0
 COMPEAU,Financials,Revenue growth (higher is better),1,plus 1,13.74,11.66,1.0
-COMPEAU,Financials,EPS growth (higher is better),,n/a,,5.71,
+COMPEAU,Financials,EPS growth (higher is better),,n/a,,,
 COMPEAU,Financials,Return on equity (higher is better),-1,minus 1,5.32,7.3,-1.0
 COMPEAU,Financials,Dividend yield (higher is better),1,plus 1,0.27,0.22,1.0
 COMPEAU,Sentiment,Analyst rating,,n/a,,,
@@ -25617,9 +25537,9 @@ EFORU,Earnings,Latest earnings vs estimate,,n/a,,,
 EFORU,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-14.77,,
 EKI,Technical,Trend vs 20-day and 50-day,0,zero,,,
 EKI,Technical,Oscillator (RSI-14),1,plus 1,52.0,,
-EKI,Financials,Forward P/E (lower is better),,n/a,,104.99099775148919,
-EKI,Financials,Trailing P/E (lower is better),,n/a,,104.99099775148919,
-EKI,Financials,Price / sales (lower is better),-1,minus 1,2.478776129279977,1.6690833326747327,-1.0
+EKI,Financials,Forward P/E (lower is better),,n/a,,,
+EKI,Financials,Trailing P/E (lower is better),,n/a,,,
+EKI,Financials,Price / sales (lower is better),-1,minus 1,2.4977100738673075,1.6690833326747327,-1.0
 EKI,Financials,Debt / equity (lower is better),1,plus 1,0.01423578487492269,0.04791457164751999,1.0
 EKI,Financials,Price / free cash flow (lower is better),,n/a,,13.02101911407695,
 EKI,Financials,Revenue growth (higher is better),1,plus 1,-78.71,-12.62,-1.0
@@ -26191,22 +26111,6 @@ PRIMIND,Sentiment,Institutional 13F trend,-1,minus 1,,,
 PRIMIND,Sentiment,Insider buys vs sells,,n/a,,,
 PRIMIND,Earnings,Latest earnings vs estimate,,n/a,,,
 PRIMIND,Sector,"Sector vs S&P 500, 3 months",1,plus 1,184.09,,
-PRIORITY,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
-PRIORITY,Technical,Oscillator (RSI-14),0,zero,42.0,,
-PRIORITY,Financials,Forward P/E (lower is better),,n/a,,69.03010052852923,
-PRIORITY,Financials,Trailing P/E (lower is better),1,plus 1,25.03030303030303,69.03010052852923,-1.0
-PRIORITY,Financials,Price / sales (lower is better),1,plus 1,0.8427042713339984,1.0035332467838562,1.0
-PRIORITY,Financials,Debt / equity (lower is better),1,plus 1,0.7524768895747105,1.3005363447441673,-1.0
-PRIORITY,Financials,Price / free cash flow (lower is better),,n/a,31.16110101998044,,-1.0
-PRIORITY,Financials,Revenue growth (higher is better),-1,minus 1,22.4,-2.98,1.0
-PRIORITY,Financials,EPS growth (higher is better),,n/a,69.52,,1.0
-PRIORITY,Financials,Return on equity (higher is better),1,plus 1,12.85,7.36,1.0
-PRIORITY,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-PRIORITY,Sentiment,Analyst rating,,n/a,,,
-PRIORITY,Sentiment,Institutional 13F trend,,n/a,,,
-PRIORITY,Sentiment,Insider buys vs sells,,n/a,,,
-PRIORITY,Earnings,Latest earnings vs estimate,,n/a,,,
-PRIORITY,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 PUNJCOMMU,Technical,Trend vs 20-day and 50-day,0,zero,,,
 PUNJCOMMU,Technical,Oscillator (RSI-14),1,plus 1,52.0,,
 PUNJCOMMU,Financials,Forward P/E (lower is better),,n/a,,,
@@ -26303,6 +26207,22 @@ RRFIN,Sentiment,Institutional 13F trend,0,zero,,,
 RRFIN,Sentiment,Insider buys vs sells,,n/a,,,
 RRFIN,Earnings,Latest earnings vs estimate,,n/a,,,
 RRFIN,Sector,"Sector vs S&P 500, 3 months",0,zero,-12.52,,
+SAIPARENT,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
+SAIPARENT,Technical,Oscillator (RSI-14),0,zero,42.7,,
+SAIPARENT,Financials,Forward P/E (lower is better),,n/a,,,
+SAIPARENT,Financials,Trailing P/E (lower is better),,n/a,,,
+SAIPARENT,Financials,Price / sales (lower is better),1,plus 1,5.434305851513655,13.720798146749667,-1.0
+SAIPARENT,Financials,Debt / equity (lower is better),1,plus 1,0.9552971428804297,1.5912138657626915,-1.0
+SAIPARENT,Financials,Price / free cash flow (lower is better),,n/a,,,
+SAIPARENT,Financials,Revenue growth (higher is better),1,plus 1,133.59,32.46,1.0
+SAIPARENT,Financials,EPS growth (higher is better),,n/a,,,
+SAIPARENT,Financials,Return on equity (higher is better),-1,minus 1,2.91,13.54,-1.0
+SAIPARENT,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+SAIPARENT,Sentiment,Analyst rating,,n/a,,,
+SAIPARENT,Sentiment,Institutional 13F trend,-1,minus 1,,,
+SAIPARENT,Sentiment,Insider buys vs sells,,n/a,,,
+SAIPARENT,Earnings,Latest earnings vs estimate,,n/a,,,
+SAIPARENT,Sector,"Sector vs S&P 500, 3 months",1,plus 1,-15.43,,
 SAMPANN,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 SAMPANN,Technical,Oscillator (RSI-14),0,zero,45.0,,
 SAMPANN,Financials,Forward P/E (lower is better),,n/a,,,
@@ -26337,7 +26257,7 @@ SHANTI,Earnings,Latest earnings vs estimate,,n/a,,,
 SHANTI,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-25.53,,
 SHIPROCKET,Technical,Trend vs 20-day and 50-day,0,zero,,,
 SHIPROCKET,Technical,Oscillator (RSI-14),1,plus 1,49.8,,
-SHIPROCKET,Financials,Forward P/E (lower is better),,n/a,38.814384,,-1.0
+SHIPROCKET,Financials,Forward P/E (lower is better),,n/a,42.191856,,-1.0
 SHIPROCKET,Financials,Trailing P/E (lower is better),,n/a,,,
 SHIPROCKET,Financials,Price / sales (lower is better),,n/a,,,
 SHIPROCKET,Financials,Debt / equity (lower is better),-1,minus 1,0.2261907182983,0.2098054812012841,-1.0
@@ -26447,6 +26367,22 @@ TATIAGLOB,Sentiment,Institutional 13F trend,0,zero,,,
 TATIAGLOB,Sentiment,Insider buys vs sells,,n/a,,,
 TATIAGLOB,Earnings,Latest earnings vs estimate,,n/a,,,
 TATIAGLOB,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-8.46,,
+TEMPSENS,Technical,Trend vs 20-day and 50-day,0,zero,,,
+TEMPSENS,Technical,Oscillator (RSI-14),1,plus 1,50.5,,
+TEMPSENS,Financials,Forward P/E (lower is better),,n/a,,,
+TEMPSENS,Financials,Trailing P/E (lower is better),,n/a,,,
+TEMPSENS,Financials,Price / sales (lower is better),1,plus 1,9.91311156226196,17.350641498481437,-1.0
+TEMPSENS,Financials,Debt / equity (lower is better),0,zero,0.15670333558493357,0.16095677042080694,1.0
+TEMPSENS,Financials,Price / free cash flow (lower is better),,n/a,155.91218578620837,,-1.0
+TEMPSENS,Financials,Revenue growth (higher is better),-1,minus 1,17.52,26.82,1.0
+TEMPSENS,Financials,EPS growth (higher is better),,n/a,,,
+TEMPSENS,Financials,Return on equity (higher is better),-1,minus 1,13.54,18.43,1.0
+TEMPSENS,Financials,Dividend yield (higher is better),1,plus 1,0.06,0.0,1.0
+TEMPSENS,Sentiment,Analyst rating,,n/a,,,
+TEMPSENS,Sentiment,Institutional 13F trend,0,zero,,,
+TEMPSENS,Sentiment,Insider buys vs sells,,n/a,,,
+TEMPSENS,Earnings,Latest earnings vs estimate,,n/a,,,
+TEMPSENS,Sector,"Sector vs S&P 500, 3 months",0,zero,,,
 UEL,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 UEL,Technical,Oscillator (RSI-14),0,zero,36.0,,
 UEL,Financials,Forward P/E (lower is better),,n/a,,,
@@ -26559,22 +26495,6 @@ VLEGOV,Sentiment,Institutional 13F trend,0,zero,,,
 VLEGOV,Sentiment,Insider buys vs sells,,n/a,,,
 VLEGOV,Earnings,Latest earnings vs estimate,,n/a,,,
 VLEGOV,Sector,"Sector vs S&P 500, 3 months",0,zero,-31.85,,
-VNL,Technical,Trend vs 20-day and 50-day,,n/a,,,
-VNL,Technical,Oscillator (RSI-14),0,zero,37.9,,
-VNL,Financials,Forward P/E (lower is better),,n/a,,119.37935400090413,
-VNL,Financials,Trailing P/E (lower is better),1,plus 1,12.563023815959575,119.37935400090413,1.0
-VNL,Financials,Price / sales (lower is better),1,plus 1,0.931028987694845,1.9867568718757491,1.0
-VNL,Financials,Debt / equity (lower is better),1,plus 1,1.0551199248705112,2.009400530738178,-1.0
-VNL,Financials,Price / free cash flow (lower is better),,n/a,,49.55007076491291,
-VNL,Financials,Revenue growth (higher is better),-1,minus 1,6.17,11.22,-1.0
-VNL,Financials,EPS growth (higher is better),-1,minus 1,5.67,300.16,-1.0
-VNL,Financials,Return on equity (higher is better),1,plus 1,28.78,18.65,1.0
-VNL,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-VNL,Sentiment,Analyst rating,,n/a,,,
-VNL,Sentiment,Institutional 13F trend,,n/a,,,
-VNL,Sentiment,Insider buys vs sells,,n/a,,,
-VNL,Earnings,Latest earnings vs estimate,,n/a,,,
-VNL,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 WEWORK,Technical,Trend vs 20-day and 50-day,0,zero,,,
 WEWORK,Technical,Oscillator (RSI-14),0,zero,49.8,,
 WEWORK,Financials,Forward P/E (lower is better),,n/a,32.20596,,-1.0
@@ -26658,8 +26578,8 @@ AHMDSTE,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-26.74,,
 ALPINETEX,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 ALPINETEX,Technical,Oscillator (RSI-14),0,zero,36.1,,
 ALPINETEX,Financials,Forward P/E (lower is better),,n/a,,,
-ALPINETEX,Financials,Trailing P/E (lower is better),,n/a,6.9766865658499215,,1.0
-ALPINETEX,Financials,Price / sales (lower is better),,n/a,0.4420104051943297,,1.0
+ALPINETEX,Financials,Trailing P/E (lower is better),,n/a,,,
+ALPINETEX,Financials,Price / sales (lower is better),,n/a,,,
 ALPINETEX,Financials,Debt / equity (lower is better),0,zero,2.456753196860765,2.4874155046752198,-1.0
 ALPINETEX,Financials,Price / free cash flow (lower is better),,n/a,,,
 ALPINETEX,Financials,Revenue growth (higher is better),1,plus 1,44.9,3.79,1.0
@@ -27567,6 +27487,22 @@ SKYLMILAR,Sentiment,Institutional 13F trend,0,zero,,,
 SKYLMILAR,Sentiment,Insider buys vs sells,,n/a,,,
 SKYLMILAR,Earnings,Latest earnings vs estimate,,n/a,,,
 SKYLMILAR,Sector,"Sector vs S&P 500, 3 months",1,plus 1,-6.83,,
+STEAMHOUSE,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
+STEAMHOUSE,Technical,Oscillator (RSI-14),0,zero,62.9,,
+STEAMHOUSE,Financials,Forward P/E (lower is better),,n/a,,,
+STEAMHOUSE,Financials,Trailing P/E (lower is better),,n/a,,,
+STEAMHOUSE,Financials,Price / sales (lower is better),-1,minus 1,9.732208675219884,8.624778144862367,-1.0
+STEAMHOUSE,Financials,Debt / equity (lower is better),1,plus 1,1.9409034080385257,2.1601049885852337,-1.0
+STEAMHOUSE,Financials,Price / free cash flow (lower is better),,n/a,,,
+STEAMHOUSE,Financials,Revenue growth (higher is better),1,plus 1,24.4,13.95,1.0
+STEAMHOUSE,Financials,EPS growth (higher is better),,n/a,,,
+STEAMHOUSE,Financials,Return on equity (higher is better),-1,minus 1,22.36,36.18,1.0
+STEAMHOUSE,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+STEAMHOUSE,Sentiment,Analyst rating,,n/a,,,
+STEAMHOUSE,Sentiment,Institutional 13F trend,,n/a,,,
+STEAMHOUSE,Sentiment,Insider buys vs sells,,n/a,,,
+STEAMHOUSE,Earnings,Latest earnings vs estimate,,n/a,,,
+STEAMHOUSE,Sector,"Sector vs S&P 500, 3 months",,n/a,,,
 SUMERUIND,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 SUMERUIND,Technical,Oscillator (RSI-14),1,plus 1,46.5,,
 SUMERUIND,Financials,Forward P/E (lower is better),,n/a,,,
@@ -27585,7 +27521,7 @@ SUMERUIND,Earnings,Latest earnings vs estimate,,n/a,,,
 SUMERUIND,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-13.02,,
 VAML,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 VAML,Technical,Oscillator (RSI-14),1,plus 1,60.5,,
-VAML,Financials,Forward P/E (lower is better),,n/a,6.501344,,1.0
+VAML,Financials,Forward P/E (lower is better),,n/a,7.093335,,1.0
 VAML,Financials,Trailing P/E (lower is better),,n/a,,,
 VAML,Financials,Price / sales (lower is better),,n/a,,,
 VAML,Financials,Debt / equity (lower is better),,n/a,,,
@@ -27599,6 +27535,22 @@ VAML,Sentiment,Institutional 13F trend,-1,minus 1,,,
 VAML,Sentiment,Insider buys vs sells,,n/a,,,
 VAML,Earnings,Latest earnings vs estimate,-1,minus 1,,,
 VAML,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-24.18,,
+VNL,Technical,Trend vs 20-day and 50-day,,n/a,,,
+VNL,Technical,Oscillator (RSI-14),0,zero,37.9,,
+VNL,Financials,Forward P/E (lower is better),,n/a,,,
+VNL,Financials,Trailing P/E (lower is better),,n/a,,,
+VNL,Financials,Price / sales (lower is better),1,plus 1,0.931028987694845,1.9867568718757491,1.0
+VNL,Financials,Debt / equity (lower is better),1,plus 1,1.0551199248705112,2.009400530738178,-1.0
+VNL,Financials,Price / free cash flow (lower is better),,n/a,,49.55007076491291,
+VNL,Financials,Revenue growth (higher is better),-1,minus 1,6.17,11.22,-1.0
+VNL,Financials,EPS growth (higher is better),,n/a,,,
+VNL,Financials,Return on equity (higher is better),1,plus 1,28.78,18.65,1.0
+VNL,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+VNL,Sentiment,Analyst rating,,n/a,,,
+VNL,Sentiment,Institutional 13F trend,,n/a,,,
+VNL,Sentiment,Insider buys vs sells,,n/a,,,
+VNL,Earnings,Latest earnings vs estimate,,n/a,,,
+VNL,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 VSFPROJ,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 VSFPROJ,Technical,Oscillator (RSI-14),1,plus 1,51.6,,
 VSFPROJ,Financials,Forward P/E (lower is better),,n/a,,,
@@ -29906,7 +29858,7 @@ OBEROIRLTY,Sector,"Sector vs S&P 500, 3 months",1,plus 1,3.21,,
 RAILTEL,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 RAILTEL,Technical,Oscillator (RSI-14),0,zero,44.8,,
 RAILTEL,Financials,Forward P/E (lower is better),1,plus 1,17.331972,43.511197396384354,-1.0
-RAILTEL,Financials,Trailing P/E (lower is better),1,plus 1,22.8218009478673,43.511197396384354,1.0
+RAILTEL,Financials,Trailing P/E (lower is better),1,plus 1,22.8218009478673,43.511197396384354,0.0
 RAILTEL,Financials,Price / sales (lower is better),1,plus 1,1.6719390238567027,4.053806832375826,1.0
 RAILTEL,Financials,Debt / equity (lower is better),-1,minus 1,0.02547681613969653,0.024195108224050594,1.0
 RAILTEL,Financials,Price / free cash flow (lower is better),-1,minus 1,175.2604678008392,51.12879823056575,-1.0
@@ -30263,7 +30215,7 @@ POWERGRID,Financials,Price / sales (lower is better),1,plus 1,5.134865990579255,
 POWERGRID,Financials,Debt / equity (lower is better),0,zero,1.4170635657421686,1.4859281026039615,-1.0
 POWERGRID,Financials,Price / free cash flow (lower is better),-1,minus 1,66.619003548145,13.177279354194285,-1.0
 POWERGRID,Financials,Revenue growth (higher is better),1,plus 1,1.57,0.08,-1.0
-POWERGRID,Financials,EPS growth (higher is better),1,plus 1,2.64,0.33,-1.0
+POWERGRID,Financials,EPS growth (higher is better),1,plus 1,2.64,0.33,1.0
 POWERGRID,Financials,Return on equity (higher is better),-1,minus 1,15.17,17.73,1.0
 POWERGRID,Financials,Dividend yield (higher is better),-1,minus 1,3.44,4.17,1.0
 POWERGRID,Sentiment,Analyst rating,1,plus 1,1.88,,
@@ -30727,7 +30679,7 @@ JKTYRE,Financials,Price / sales (lower is better),-1,minus 1,0.6617676195671023,
 JKTYRE,Financials,Debt / equity (lower is better),1,plus 1,0.8054256684739028,1.1501085172594074,-1.0
 JKTYRE,Financials,Price / free cash flow (lower is better),,n/a,,48.94871456395046,
 JKTYRE,Financials,Revenue growth (higher is better),1,plus 1,10.68,0.11,1.0
-JKTYRE,Financials,EPS growth (higher is better),-1,minus 1,15.98,69.78,-1.0
+JKTYRE,Financials,EPS growth (higher is better),-1,minus 1,15.98,69.78,0.0
 JKTYRE,Financials,Return on equity (higher is better),-1,minus 1,9.79,11.82,1.0
 JKTYRE,Financials,Dividend yield (higher is better),0,zero,0.75,0.73,1.0
 JKTYRE,Sentiment,Analyst rating,,n/a,,,
@@ -31538,7 +31490,7 @@ SATIN,Sector,"Sector vs S&P 500, 3 months",0,zero,-2.0,,
 SOLIDSTON,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 SOLIDSTON,Technical,Oscillator (RSI-14),-1,minus 1,29.7,,
 SOLIDSTON,Financials,Forward P/E (lower is better),,n/a,,24.270501345769393,
-SOLIDSTON,Financials,Trailing P/E (lower is better),1,plus 1,20.903225806451612,24.270501345769393,0.0
+SOLIDSTON,Financials,Trailing P/E (lower is better),1,plus 1,20.903225806451612,24.270501345769393,-1.0
 SOLIDSTON,Financials,Price / sales (lower is better),1,plus 1,0.3951518726509659,0.6709701783127148,1.0
 SOLIDSTON,Financials,Debt / equity (lower is better),1,plus 1,0.7802966322613456,0.8871999174053361,-1.0
 SOLIDSTON,Financials,Price / free cash flow (lower is better),1,plus 1,2.326850380450739,5.497287825218336,1.0
@@ -33167,22 +33119,6 @@ SIZEMASTER,Sentiment,Institutional 13F trend,0,zero,,,
 SIZEMASTER,Sentiment,Insider buys vs sells,,n/a,,,
 SIZEMASTER,Earnings,Latest earnings vs estimate,,n/a,,,
 SIZEMASTER,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,11.94,,
-SKYWAYS,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
-SKYWAYS,Technical,Oscillator (RSI-14),1,plus 1,59.2,,
-SKYWAYS,Financials,Forward P/E (lower is better),,n/a,,48.90792690797144,
-SKYWAYS,Financials,Trailing P/E (lower is better),1,plus 1,43.00182739159343,48.90792690797144,-1.0
-SKYWAYS,Financials,Price / sales (lower is better),1,plus 1,0.5022683699908305,0.923259850783142,1.0
-SKYWAYS,Financials,Debt / equity (lower is better),1,plus 1,1.8834434967792713,2.0330657290531797,-1.0
-SKYWAYS,Financials,Price / free cash flow (lower is better),,n/a,25.64771712326181,,-1.0
-SKYWAYS,Financials,Revenue growth (higher is better),-1,minus 1,25.14,30.62,1.0
-SKYWAYS,Financials,EPS growth (higher is better),-1,minus 1,4.7,-1.6,-1.0
-SKYWAYS,Financials,Return on equity (higher is better),-1,minus 1,12.33,21.36,1.0
-SKYWAYS,Financials,Dividend yield (higher is better),-1,minus 1,0.16,0.39,1.0
-SKYWAYS,Sentiment,Analyst rating,,n/a,,,
-SKYWAYS,Sentiment,Institutional 13F trend,0,zero,,,
-SKYWAYS,Sentiment,Insider buys vs sells,,n/a,,,
-SKYWAYS,Earnings,Latest earnings vs estimate,,n/a,,,
-SKYWAYS,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 SMLMAH,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 SMLMAH,Technical,Oscillator (RSI-14),0,zero,36.0,,
 SMLMAH,Financials,Forward P/E (lower is better),,n/a,,100.9110454927362,
@@ -33471,22 +33407,6 @@ VINCOFE,Sentiment,Institutional 13F trend,-1,minus 1,,,
 VINCOFE,Sentiment,Insider buys vs sells,,n/a,,,
 VINCOFE,Earnings,Latest earnings vs estimate,,n/a,,,
 VINCOFE,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-9.7,,
-VIVIANA,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
-VIVIANA,Technical,Oscillator (RSI-14),0,zero,44.5,,
-VIVIANA,Financials,Forward P/E (lower is better),,n/a,,143.75670241217782,
-VIVIANA,Financials,Trailing P/E (lower is better),1,plus 1,12.967704949359833,143.75670241217782,1.0
-VIVIANA,Financials,Price / sales (lower is better),1,plus 1,1.2620546791681684,15.153582658901202,1.0
-VIVIANA,Financials,Debt / equity (lower is better),-1,minus 1,0.8604722018528655,0.6966489105111284,-1.0
-VIVIANA,Financials,Price / free cash flow (lower is better),,n/a,,,
-VIVIANA,Financials,Revenue growth (higher is better),-1,minus 1,142.94,172.67,1.0
-VIVIANA,Financials,EPS growth (higher is better),1,plus 1,162.14,141.02,1.0
-VIVIANA,Financials,Return on equity (higher is better),1,plus 1,45.77,25.41,1.0
-VIVIANA,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-VIVIANA,Sentiment,Analyst rating,,n/a,,,
-VIVIANA,Sentiment,Institutional 13F trend,0,zero,,,
-VIVIANA,Sentiment,Insider buys vs sells,,n/a,,,
-VIVIANA,Earnings,Latest earnings vs estimate,,n/a,,,
-VIVIANA,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-11.57,,
 VOITHPAPR,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 VOITHPAPR,Technical,Oscillator (RSI-14),0,zero,43.7,,
 VOITHPAPR,Financials,Forward P/E (lower is better),,n/a,,22.52238258983458,
@@ -33585,7 +33505,7 @@ YSL,Earnings,Latest earnings vs estimate,,n/a,,,
 YSL,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-20.14,,
 ACI,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 ACI,Technical,Oscillator (RSI-14),1,plus 1,64.8,,
-ACI,Financials,Forward P/E (lower is better),,n/a,15.039143,,0.0
+ACI,Financials,Forward P/E (lower is better),,n/a,15.039143,,1.0
 ACI,Financials,Trailing P/E (lower is better),,n/a,,,
 ACI,Financials,Price / sales (lower is better),1,plus 1,5.023328192298188,6.026856714302607,-1.0
 ACI,Financials,Debt / equity (lower is better),-1,minus 1,0.280849495678793,0.07727366551565758,0.0
@@ -34006,7 +33926,7 @@ LGBFORGE,Financials,Trailing P/E (lower is better),,n/a,16.366666666666667,,1.0
 LGBFORGE,Financials,Price / sales (lower is better),1,plus 1,1.135451014943984,2.763631157560942,1.0
 LGBFORGE,Financials,Debt / equity (lower is better),-1,minus 1,1.6971212940655882,1.2736100286338128,-1.0
 LGBFORGE,Financials,Price / free cash flow (lower is better),1,plus 1,108.50149154477542,183.00630359224132,-1.0
-LGBFORGE,Financials,Revenue growth (higher is better),1,plus 1,10.79,1.21,0.0
+LGBFORGE,Financials,Revenue growth (higher is better),1,plus 1,10.79,1.21,-1.0
 LGBFORGE,Financials,EPS growth (higher is better),,n/a,,,
 LGBFORGE,Financials,Return on equity (higher is better),-1,minus 1,44.28,-28.82,1.0
 LGBFORGE,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
@@ -34370,7 +34290,7 @@ SIBARAUT,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-6.71,,
 SOMATEX,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 SOMATEX,Technical,Oscillator (RSI-14),1,plus 1,67.0,,
 SOMATEX,Financials,Forward P/E (lower is better),,n/a,,3.767773623689228,
-SOMATEX,Financials,Trailing P/E (lower is better),-1,minus 1,22.22857142857143,3.767773623689228,0.0
+SOMATEX,Financials,Trailing P/E (lower is better),-1,minus 1,22.22857142857143,3.767773623689228,1.0
 SOMATEX,Financials,Price / sales (lower is better),1,plus 1,1.8363468381564845,16.373016413331587,-1.0
 SOMATEX,Financials,Debt / equity (lower is better),1,plus 1,0.0015229615745079663,0.03333266890946659,1.0
 SOMATEX,Financials,Price / free cash flow (lower is better),,n/a,,2.5874759735136896,
@@ -34609,9 +34529,9 @@ AGOL,Earnings,Latest earnings vs estimate,,n/a,,,
 AGOL,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,24.71,,
 AGROPHOS,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 AGROPHOS,Technical,Oscillator (RSI-14),0,zero,44.1,,
-AGROPHOS,Financials,Forward P/E (lower is better),,n/a,,13.372938583464899,
-AGROPHOS,Financials,Trailing P/E (lower is better),,n/a,,13.372938583464899,
-AGROPHOS,Financials,Price / sales (lower is better),1,plus 1,0.562030318260529,1.0907707889554634,1.0
+AGROPHOS,Financials,Forward P/E (lower is better),,n/a,,,
+AGROPHOS,Financials,Trailing P/E (lower is better),,n/a,,,
+AGROPHOS,Financials,Price / sales (lower is better),1,plus 1,0.562030318260529,1.159613119855038,1.0
 AGROPHOS,Financials,Debt / equity (lower is better),0,zero,0.4856192761657451,0.4984960875840839,-1.0
 AGROPHOS,Financials,Price / free cash flow (lower is better),,n/a,12.695866631009858,,1.0
 AGROPHOS,Financials,Revenue growth (higher is better),1,plus 1,9.25,0.19,0.0
@@ -34657,13 +34577,13 @@ AJANTSOY,Earnings,Latest earnings vs estimate,,n/a,,,
 AJANTSOY,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-21.38,,
 AJOONI,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 AJOONI,Technical,Oscillator (RSI-14),0,zero,45.9,,
-AJOONI,Financials,Forward P/E (lower is better),,n/a,,20.415774308097046,
-AJOONI,Financials,Trailing P/E (lower is better),,n/a,,20.415774308097046,
+AJOONI,Financials,Forward P/E (lower is better),,n/a,,,
+AJOONI,Financials,Trailing P/E (lower is better),,n/a,,,
 AJOONI,Financials,Price / sales (lower is better),1,plus 1,0.2786071000262093,0.7457969010593161,1.0
 AJOONI,Financials,Debt / equity (lower is better),-1,minus 1,0.194788105018675,0.0656715475528072,1.0
 AJOONI,Financials,Price / free cash flow (lower is better),,n/a,,,
 AJOONI,Financials,Revenue growth (higher is better),1,plus 1,59.02,25.36,1.0
-AJOONI,Financials,EPS growth (higher is better),,n/a,,243.05,
+AJOONI,Financials,EPS growth (higher is better),,n/a,,,
 AJOONI,Financials,Return on equity (higher is better),1,plus 1,4.74,3.86,-1.0
 AJOONI,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
 AJOONI,Sentiment,Analyst rating,,n/a,,,
@@ -34735,22 +34655,6 @@ ARIS,Sentiment,Institutional 13F trend,1,plus 1,,,
 ARIS,Sentiment,Insider buys vs sells,,n/a,,,
 ARIS,Earnings,Latest earnings vs estimate,,n/a,,,
 ARIS,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,39.68,,
-ARTNIRMAN,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
-ARTNIRMAN,Technical,Oscillator (RSI-14),1,plus 1,57.9,,
-ARTNIRMAN,Financials,Forward P/E (lower is better),,n/a,,,
-ARTNIRMAN,Financials,Trailing P/E (lower is better),,n/a,49.9875,,-1.0
-ARTNIRMAN,Financials,Price / sales (lower is better),0,zero,4.660436449272049,4.509482272864236,-1.0
-ARTNIRMAN,Financials,Debt / equity (lower is better),-1,minus 1,0.48424350027624163,0.054510001740164925,-1.0
-ARTNIRMAN,Financials,Price / free cash flow (lower is better),,n/a,,48.74830796957299,
-ARTNIRMAN,Financials,Revenue growth (higher is better),-1,minus 1,-20.14,13.85,-1.0
-ARTNIRMAN,Financials,EPS growth (higher is better),,n/a,70.21,,1.0
-ARTNIRMAN,Financials,Return on equity (higher is better),-1,minus 1,3.23,-9.56,-1.0
-ARTNIRMAN,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-ARTNIRMAN,Sentiment,Analyst rating,,n/a,,,
-ARTNIRMAN,Sentiment,Institutional 13F trend,0,zero,,,
-ARTNIRMAN,Sentiment,Insider buys vs sells,,n/a,,,
-ARTNIRMAN,Earnings,Latest earnings vs estimate,,n/a,,,
-ARTNIRMAN,Sector,"Sector vs S&P 500, 3 months",1,plus 1,-3.82,,
 ASHRAM,Technical,Trend vs 20-day and 50-day,0,zero,,,
 ASHRAM,Technical,Oscillator (RSI-14),1,plus 1,45.6,,
 ASHRAM,Financials,Forward P/E (lower is better),,n/a,,,
@@ -35007,6 +34911,22 @@ ESFL,Sentiment,Institutional 13F trend,0,zero,,,
 ESFL,Sentiment,Insider buys vs sells,,n/a,,,
 ESFL,Earnings,Latest earnings vs estimate,,n/a,,,
 ESFL,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-4.58,,
+EUROBOND,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
+EUROBOND,Technical,Oscillator (RSI-14),0,zero,38.4,,
+EUROBOND,Financials,Forward P/E (lower is better),,n/a,,,
+EUROBOND,Financials,Trailing P/E (lower is better),,n/a,,,
+EUROBOND,Financials,Price / sales (lower is better),1,plus 1,0.5856202616655779,1.3229099846884873,1.0
+EUROBOND,Financials,Debt / equity (lower is better),-1,minus 1,1.0085851468151936,0.7389884070665853,-1.0
+EUROBOND,Financials,Price / free cash flow (lower is better),,n/a,,,
+EUROBOND,Financials,Revenue growth (higher is better),1,plus 1,18.9,13.52,1.0
+EUROBOND,Financials,EPS growth (higher is better),,n/a,,,
+EUROBOND,Financials,Return on equity (higher is better),1,plus 1,16.01,12.2,1.0
+EUROBOND,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+EUROBOND,Sentiment,Analyst rating,,n/a,,,
+EUROBOND,Sentiment,Institutional 13F trend,0,zero,,,
+EUROBOND,Sentiment,Insider buys vs sells,,n/a,,,
+EUROBOND,Earnings,Latest earnings vs estimate,,n/a,,,
+EUROBOND,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-25.23,,
 FRATELLI,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 FRATELLI,Technical,Oscillator (RSI-14),0,zero,42.4,,
 FRATELLI,Financials,Forward P/E (lower is better),,n/a,,,
@@ -35391,6 +35311,22 @@ LAXMICOT,Sentiment,Institutional 13F trend,0,zero,,,
 LAXMICOT,Sentiment,Insider buys vs sells,,n/a,,,
 LAXMICOT,Earnings,Latest earnings vs estimate,,n/a,,,
 LAXMICOT,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-25.9,,
+LAXMIINDIA,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
+LAXMIINDIA,Technical,Oscillator (RSI-14),0,zero,40.4,,
+LAXMIINDIA,Financials,Forward P/E (lower is better),,n/a,,,
+LAXMIINDIA,Financials,Trailing P/E (lower is better),,n/a,,,
+LAXMIINDIA,Financials,Price / sales (lower is better),1,plus 1,1.5058875567040002,4.421419355120037,1.0
+LAXMIINDIA,Financials,Debt / equity (lower is better),1,plus 1,2.873013421169321,4.086789598502839,-1.0
+LAXMIINDIA,Financials,Price / free cash flow (lower is better),,n/a,,,
+LAXMIINDIA,Financials,Revenue growth (higher is better),-1,minus 1,29.6,34.97,1.0
+LAXMIINDIA,Financials,EPS growth (higher is better),,n/a,,,
+LAXMIINDIA,Financials,Return on equity (higher is better),0,zero,12.15,11.86,1.0
+LAXMIINDIA,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+LAXMIINDIA,Sentiment,Analyst rating,,n/a,,,
+LAXMIINDIA,Sentiment,Institutional 13F trend,0,zero,,,
+LAXMIINDIA,Sentiment,Insider buys vs sells,,n/a,,,
+LAXMIINDIA,Earnings,Latest earnings vs estimate,,n/a,,,
+LAXMIINDIA,Sector,"Sector vs S&P 500, 3 months",0,zero,-31.61,,
 LOTUSCHO,Technical,Trend vs 20-day and 50-day,0,zero,,,
 LOTUSCHO,Technical,Oscillator (RSI-14),1,plus 1,52.0,,
 LOTUSCHO,Financials,Forward P/E (lower is better),,n/a,,88.15407856743667,
@@ -35935,38 +35871,22 @@ SHREEPAC,Sentiment,Institutional 13F trend,0,zero,,,
 SHREEPAC,Sentiment,Insider buys vs sells,,n/a,,,
 SHREEPAC,Earnings,Latest earnings vs estimate,,n/a,,,
 SHREEPAC,Sector,"Sector vs S&P 500, 3 months",1,plus 1,-3.33,,
-SONA,Technical,Trend vs 20-day and 50-day,,n/a,,,
-SONA,Technical,Oscillator (RSI-14),-1,minus 1,76.9,,
-SONA,Financials,Forward P/E (lower is better),,n/a,,107.60287792932576,
-SONA,Financials,Trailing P/E (lower is better),1,plus 1,23.342467657111094,107.60287792932576,0.0
-SONA,Financials,Price / sales (lower is better),1,plus 1,1.5362846566585873,4.492776701149437,-1.0
-SONA,Financials,Debt / equity (lower is better),1,plus 1,2.479191267532617,2.809399196760296,-1.0
-SONA,Financials,Price / free cash flow (lower is better),,n/a,,,
-SONA,Financials,Revenue growth (higher is better),-1,minus 1,63.62,94.99,1.0
-SONA,Financials,EPS growth (higher is better),-1,minus 1,83.28,231.84,1.0
-SONA,Financials,Return on equity (higher is better),1,plus 1,32.66,23.29,1.0
-SONA,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-SONA,Sentiment,Analyst rating,,n/a,,,
-SONA,Sentiment,Institutional 13F trend,,n/a,,,
-SONA,Sentiment,Insider buys vs sells,,n/a,,,
-SONA,Earnings,Latest earnings vs estimate,,n/a,,,
-SONA,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
-SRIT,Technical,Trend vs 20-day and 50-day,,n/a,,,
-SRIT,Technical,Oscillator (RSI-14),0,zero,36.0,,
-SRIT,Financials,Forward P/E (lower is better),,n/a,,43.516574133655574,
-SRIT,Financials,Trailing P/E (lower is better),1,plus 1,16.800426400432574,43.516574133655574,1.0
-SRIT,Financials,Price / sales (lower is better),1,plus 1,1.6166525203011561,4.267214940184252,1.0
-SRIT,Financials,Debt / equity (lower is better),1,plus 1,0.23183389213129682,0.4384468161149795,-1.0
-SRIT,Financials,Price / free cash flow (lower is better),,n/a,,,
-SRIT,Financials,Revenue growth (higher is better),-1,minus 1,15.58,61.08,0.0
-SRIT,Financials,EPS growth (higher is better),-1,minus 1,28.68,55.03,1.0
-SRIT,Financials,Return on equity (higher is better),-1,minus 1,22.4,33.8,1.0
-SRIT,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-SRIT,Sentiment,Analyst rating,,n/a,,,
-SRIT,Sentiment,Institutional 13F trend,,n/a,,,
-SRIT,Sentiment,Insider buys vs sells,,n/a,,,
-SRIT,Earnings,Latest earnings vs estimate,,n/a,,,
-SRIT,Sector,"Sector vs S&P 500, 3 months",0,zero,,,
+SKYWAYS,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
+SKYWAYS,Technical,Oscillator (RSI-14),1,plus 1,59.2,,
+SKYWAYS,Financials,Forward P/E (lower is better),,n/a,,,
+SKYWAYS,Financials,Trailing P/E (lower is better),,n/a,,,
+SKYWAYS,Financials,Price / sales (lower is better),1,plus 1,0.5022683699908305,0.923259850783142,1.0
+SKYWAYS,Financials,Debt / equity (lower is better),1,plus 1,1.8834434967792713,2.0330657290531797,-1.0
+SKYWAYS,Financials,Price / free cash flow (lower is better),,n/a,25.64771712326181,,-1.0
+SKYWAYS,Financials,Revenue growth (higher is better),-1,minus 1,25.14,30.62,1.0
+SKYWAYS,Financials,EPS growth (higher is better),,n/a,,,
+SKYWAYS,Financials,Return on equity (higher is better),-1,minus 1,12.33,21.36,1.0
+SKYWAYS,Financials,Dividend yield (higher is better),-1,minus 1,0.16,0.39,1.0
+SKYWAYS,Sentiment,Analyst rating,,n/a,,,
+SKYWAYS,Sentiment,Institutional 13F trend,0,zero,,,
+SKYWAYS,Sentiment,Insider buys vs sells,,n/a,,,
+SKYWAYS,Earnings,Latest earnings vs estimate,,n/a,,,
+SKYWAYS,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 SUBEXLTD,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 SUBEXLTD,Technical,Oscillator (RSI-14),1,plus 1,63.7,,
 SUBEXLTD,Financials,Forward P/E (lower is better),,n/a,,,
@@ -35999,22 +35919,6 @@ SUNDARAM,Sentiment,Institutional 13F trend,0,zero,,,
 SUNDARAM,Sentiment,Insider buys vs sells,,n/a,,,
 SUNDARAM,Earnings,Latest earnings vs estimate,,n/a,,,
 SUNDARAM,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-24.6,,
-SWASTIKAIN,Technical,Trend vs 20-day and 50-day,,n/a,,,
-SWASTIKAIN,Technical,Oscillator (RSI-14),0,zero,45.6,,
-SWASTIKAIN,Financials,Forward P/E (lower is better),,n/a,,44.37909913404517,
-SWASTIKAIN,Financials,Trailing P/E (lower is better),1,plus 1,15.561137381271585,44.37909913404517,1.0
-SWASTIKAIN,Financials,Price / sales (lower is better),1,plus 1,1.2801849128944907,3.378004707413042,1.0
-SWASTIKAIN,Financials,Debt / equity (lower is better),1,plus 1,0.7312253872030677,0.9911853296023496,-1.0
-SWASTIKAIN,Financials,Price / free cash flow (lower is better),,n/a,,,
-SWASTIKAIN,Financials,Revenue growth (higher is better),-1,minus 1,43.57,52.01,1.0
-SWASTIKAIN,Financials,EPS growth (higher is better),0,zero,50.95,52.57,1.0
-SWASTIKAIN,Financials,Return on equity (higher is better),-1,minus 1,26.42,30.88,1.0
-SWASTIKAIN,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-SWASTIKAIN,Sentiment,Analyst rating,,n/a,,,
-SWASTIKAIN,Sentiment,Institutional 13F trend,,n/a,,,
-SWASTIKAIN,Sentiment,Insider buys vs sells,,n/a,,,
-SWASTIKAIN,Earnings,Latest earnings vs estimate,,n/a,,,
-SWASTIKAIN,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 TIERRA,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 TIERRA,Technical,Oscillator (RSI-14),0,zero,32.6,,
 TIERRA,Financials,Forward P/E (lower is better),,n/a,,,
@@ -36385,13 +36289,13 @@ EQUIPPP,Earnings,Latest earnings vs estimate,,n/a,,,
 EQUIPPP,Sector,"Sector vs S&P 500, 3 months",0,zero,-16.98,,
 GENSOL,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 GENSOL,Technical,Oscillator (RSI-14),0,zero,38.6,,
-GENSOL,Financials,Forward P/E (lower is better),,n/a,,193.81216892624974,
-GENSOL,Financials,Trailing P/E (lower is better),,n/a,,193.81216892624974,
+GENSOL,Financials,Forward P/E (lower is better),,n/a,,,
+GENSOL,Financials,Trailing P/E (lower is better),,n/a,,,
 GENSOL,Financials,Price / sales (lower is better),1,plus 1,0.04276755771946439,13.502285208148823,1.0
 GENSOL,Financials,Debt / equity (lower is better),-1,minus 1,4.634859230603912,2.545113732660579,-1.0
 GENSOL,Financials,Price / free cash flow (lower is better),,n/a,,,
 GENSOL,Financials,Revenue growth (higher is better),,n/a,133.69,,1.0
-GENSOL,Financials,EPS growth (higher is better),,n/a,143.45,,1.0
+GENSOL,Financials,EPS growth (higher is better),,n/a,,,
 GENSOL,Financials,Return on equity (higher is better),0,zero,18.28,17.76,1.0
 GENSOL,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
 GENSOL,Sentiment,Analyst rating,,n/a,,,
@@ -36719,6 +36623,22 @@ PRANAV,Sentiment,Institutional 13F trend,,n/a,,,
 PRANAV,Sentiment,Insider buys vs sells,,n/a,,,
 PRANAV,Earnings,Latest earnings vs estimate,,n/a,,,
 PRANAV,Sector,"Sector vs S&P 500, 3 months",1,plus 1,,,
+PRIORITY,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
+PRIORITY,Technical,Oscillator (RSI-14),0,zero,42.0,,
+PRIORITY,Financials,Forward P/E (lower is better),,n/a,,,
+PRIORITY,Financials,Trailing P/E (lower is better),,n/a,,,
+PRIORITY,Financials,Price / sales (lower is better),1,plus 1,0.8427042713339984,1.0035332467838562,1.0
+PRIORITY,Financials,Debt / equity (lower is better),1,plus 1,0.7524768895747105,1.3005363447441673,-1.0
+PRIORITY,Financials,Price / free cash flow (lower is better),,n/a,31.16110101998044,,-1.0
+PRIORITY,Financials,Revenue growth (higher is better),-1,minus 1,22.4,-2.98,1.0
+PRIORITY,Financials,EPS growth (higher is better),,n/a,,,
+PRIORITY,Financials,Return on equity (higher is better),1,plus 1,12.85,7.36,1.0
+PRIORITY,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+PRIORITY,Sentiment,Analyst rating,,n/a,,,
+PRIORITY,Sentiment,Institutional 13F trend,,n/a,,,
+PRIORITY,Sentiment,Insider buys vs sells,,n/a,,,
+PRIORITY,Earnings,Latest earnings vs estimate,,n/a,,,
+PRIORITY,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 PURPLE,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 PURPLE,Technical,Oscillator (RSI-14),1,plus 1,54.6,,
 PURPLE,Financials,Forward P/E (lower is better),,n/a,,20.633180172653855,
@@ -37711,6 +37631,38 @@ SOFTRAKV,Sentiment,Institutional 13F trend,0,zero,,,
 SOFTRAKV,Sentiment,Insider buys vs sells,,n/a,,,
 SOFTRAKV,Earnings,Latest earnings vs estimate,,n/a,,,
 SOFTRAKV,Sector,"Sector vs S&P 500, 3 months",0,zero,-18.0,,
+SONA,Technical,Trend vs 20-day and 50-day,,n/a,,,
+SONA,Technical,Oscillator (RSI-14),-1,minus 1,76.9,,
+SONA,Financials,Forward P/E (lower is better),,n/a,,,
+SONA,Financials,Trailing P/E (lower is better),,n/a,,,
+SONA,Financials,Price / sales (lower is better),1,plus 1,1.5362846566585873,4.492776701149437,-1.0
+SONA,Financials,Debt / equity (lower is better),1,plus 1,2.479191267532617,2.809399196760296,-1.0
+SONA,Financials,Price / free cash flow (lower is better),,n/a,,,
+SONA,Financials,Revenue growth (higher is better),-1,minus 1,63.62,94.99,1.0
+SONA,Financials,EPS growth (higher is better),,n/a,,,
+SONA,Financials,Return on equity (higher is better),1,plus 1,32.66,23.29,1.0
+SONA,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+SONA,Sentiment,Analyst rating,,n/a,,,
+SONA,Sentiment,Institutional 13F trend,,n/a,,,
+SONA,Sentiment,Insider buys vs sells,,n/a,,,
+SONA,Earnings,Latest earnings vs estimate,,n/a,,,
+SONA,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
+SRIT,Technical,Trend vs 20-day and 50-day,,n/a,,,
+SRIT,Technical,Oscillator (RSI-14),0,zero,36.0,,
+SRIT,Financials,Forward P/E (lower is better),,n/a,,,
+SRIT,Financials,Trailing P/E (lower is better),,n/a,,,
+SRIT,Financials,Price / sales (lower is better),1,plus 1,1.6166525203011561,4.267214940184252,1.0
+SRIT,Financials,Debt / equity (lower is better),1,plus 1,0.23183389213129682,0.4384468161149795,-1.0
+SRIT,Financials,Price / free cash flow (lower is better),,n/a,,,
+SRIT,Financials,Revenue growth (higher is better),-1,minus 1,15.58,61.08,0.0
+SRIT,Financials,EPS growth (higher is better),,n/a,,,
+SRIT,Financials,Return on equity (higher is better),-1,minus 1,22.4,33.8,1.0
+SRIT,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+SRIT,Sentiment,Analyst rating,,n/a,,,
+SRIT,Sentiment,Institutional 13F trend,,n/a,,,
+SRIT,Sentiment,Insider buys vs sells,,n/a,,,
+SRIT,Earnings,Latest earnings vs estimate,,n/a,,,
+SRIT,Sector,"Sector vs S&P 500, 3 months",0,zero,,,
 STRGRENWO,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 STRGRENWO,Technical,Oscillator (RSI-14),0,zero,41.6,,
 STRGRENWO,Financials,Forward P/E (lower is better),,n/a,,,
@@ -39809,7 +39761,7 @@ LANDMARK,Earnings,Latest earnings vs estimate,,n/a,,,
 LANDMARK,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-27.37,,
 MANGLMCEM,Technical,Trend vs 20-day and 50-day,0,zero,,,
 MANGLMCEM,Technical,Oscillator (RSI-14),1,plus 1,48.9,,
-MANGLMCEM,Financials,Forward P/E (lower is better),1,plus 1,15.172061,48.90638368995959,0.0
+MANGLMCEM,Financials,Forward P/E (lower is better),1,plus 1,15.172061,48.90638368995959,1.0
 MANGLMCEM,Financials,Trailing P/E (lower is better),1,plus 1,21.676252096812846,48.90638368995959,-1.0
 MANGLMCEM,Financials,Price / sales (lower is better),-1,minus 1,1.412131912070896,1.0714033100656737,-1.0
 MANGLMCEM,Financials,Debt / equity (lower is better),-1,minus 1,0.9091362012024242,0.7688897466488758,-1.0
@@ -40049,7 +40001,7 @@ VENUSPIPES,Earnings,Latest earnings vs estimate,-1,minus 1,,,
 VENUSPIPES,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,0.06,,
 VSSL,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 VSSL,Technical,Oscillator (RSI-14),1,plus 1,60.9,,
-VSSL,Financials,Forward P/E (lower is better),1,plus 1,15.07175,22.575133975588216,0.0
+VSSL,Financials,Forward P/E (lower is better),1,plus 1,15.07175,22.575133975588216,1.0
 VSSL,Financials,Trailing P/E (lower is better),-1,minus 1,29.29550647372429,22.575133975588216,-1.0
 VSSL,Financials,Price / sales (lower is better),-1,minus 1,2.1294275797464346,1.2421458798400535,-1.0
 VSSL,Financials,Debt / equity (lower is better),1,plus 1,0.07281285391489273,0.16370817161119255,1.0
@@ -40847,22 +40799,6 @@ THEMISMED,Sentiment,Institutional 13F trend,0,zero,,,
 THEMISMED,Sentiment,Insider buys vs sells,,n/a,,,
 THEMISMED,Earnings,Latest earnings vs estimate,-1,minus 1,,,
 THEMISMED,Sector,"Sector vs S&P 500, 3 months",1,plus 1,-23.77,,
-AASTHA,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
-AASTHA,Technical,Oscillator (RSI-14),-1,minus 1,29.5,,
-AASTHA,Financials,Forward P/E (lower is better),,n/a,,62.63353772253163,
-AASTHA,Financials,Trailing P/E (lower is better),1,plus 1,8.383663832189846,62.63353772253163,1.0
-AASTHA,Financials,Price / sales (lower is better),1,plus 1,0.4495567023244707,4.210419571979166,1.0
-AASTHA,Financials,Debt / equity (lower is better),1,plus 1,0.6653862579999563,1.07331634933668,-1.0
-AASTHA,Financials,Price / free cash flow (lower is better),,n/a,39.909547044784496,,-1.0
-AASTHA,Financials,Revenue growth (higher is better),1,plus 1,26.05,22.32,1.0
-AASTHA,Financials,EPS growth (higher is better),-1,minus 1,1.02,741.65,-1.0
-AASTHA,Financials,Return on equity (higher is better),0,zero,14.8,14.17,1.0
-AASTHA,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-AASTHA,Sentiment,Analyst rating,,n/a,,,
-AASTHA,Sentiment,Institutional 13F trend,-1,minus 1,,,
-AASTHA,Sentiment,Insider buys vs sells,,n/a,,,
-AASTHA,Earnings,Latest earnings vs estimate,,n/a,,,
-AASTHA,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-81.39,,
 ABSLAMC,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 ABSLAMC,Technical,Oscillator (RSI-14),0,zero,45.6,,
 ABSLAMC,Financials,Forward P/E (lower is better),,n/a,21.899517,,-1.0
@@ -41247,22 +41183,6 @@ CRYSTAL,Sentiment,Institutional 13F trend,0,zero,,,
 CRYSTAL,Sentiment,Insider buys vs sells,,n/a,,,
 CRYSTAL,Earnings,Latest earnings vs estimate,,n/a,,,
 CRYSTAL,Sector,"Sector vs S&P 500, 3 months",0,zero,-17.56,,
-CSM,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
-CSM,Technical,Oscillator (RSI-14),0,zero,42.1,,
-CSM,Financials,Forward P/E (lower is better),,n/a,,39.476211010342745,
-CSM,Financials,Trailing P/E (lower is better),1,plus 1,17.271682426839853,39.476211010342745,1.0
-CSM,Financials,Price / sales (lower is better),1,plus 1,1.8028207639193152,3.0164204103694403,1.0
-CSM,Financials,Debt / equity (lower is better),-1,minus 1,0.702646632271713,0.40058955954962333,-1.0
-CSM,Financials,Price / free cash flow (lower is better),,n/a,,,
-CSM,Financials,Revenue growth (higher is better),1,plus 1,13.41,11.95,-1.0
-CSM,Financials,EPS growth (higher is better),-1,minus 1,67.23,-4.15,1.0
-CSM,Financials,Return on equity (higher is better),0,zero,22.97,23.59,1.0
-CSM,Financials,Dividend yield (higher is better),-1,minus 1,0.1,0.25,1.0
-CSM,Sentiment,Analyst rating,,n/a,,,
-CSM,Sentiment,Institutional 13F trend,0,zero,,,
-CSM,Sentiment,Insider buys vs sells,,n/a,,,
-CSM,Earnings,Latest earnings vs estimate,,n/a,,,
-CSM,Sector,"Sector vs S&P 500, 3 months",0,zero,-23.66,,
 DANUBE,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 DANUBE,Technical,Oscillator (RSI-14),0,zero,40.6,,
 DANUBE,Financials,Forward P/E (lower is better),,n/a,,29.52964912280702,
@@ -42959,22 +42879,6 @@ LAFFANSQ,Sentiment,Institutional 13F trend,0,zero,,,
 LAFFANSQ,Sentiment,Insider buys vs sells,,n/a,,,
 LAFFANSQ,Earnings,Latest earnings vs estimate,,n/a,,,
 LAFFANSQ,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-1.11,,
-LCCPROJECT,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
-LCCPROJECT,Technical,Oscillator (RSI-14),0,zero,30.1,,
-LCCPROJECT,Financials,Forward P/E (lower is better),,n/a,,44.948434563882415,
-LCCPROJECT,Financials,Trailing P/E (lower is better),1,plus 1,12.31593055242095,44.948434563882415,1.0
-LCCPROJECT,Financials,Price / sales (lower is better),1,plus 1,0.9729724376737078,2.5822703554369353,1.0
-LCCPROJECT,Financials,Debt / equity (lower is better),1,plus 1,0.9687554521499622,1.1477086975974713,-1.0
-LCCPROJECT,Financials,Price / free cash flow (lower is better),,n/a,31.4765761910465,,-1.0
-LCCPROJECT,Financials,Revenue growth (higher is better),-1,minus 1,23.32,59.12,1.0
-LCCPROJECT,Financials,EPS growth (higher is better),-1,minus 1,27.42,80.58,1.0
-LCCPROJECT,Financials,Return on equity (higher is better),0,zero,31.9,31.56,1.0
-LCCPROJECT,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-LCCPROJECT,Sentiment,Analyst rating,,n/a,,,
-LCCPROJECT,Sentiment,Institutional 13F trend,,n/a,,,
-LCCPROJECT,Sentiment,Insider buys vs sells,,n/a,,,
-LCCPROJECT,Earnings,Latest earnings vs estimate,,n/a,,,
-LCCPROJECT,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 LEMERITE,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 LEMERITE,Technical,Oscillator (RSI-14),-1,minus 1,75.2,,
 LEMERITE,Financials,Forward P/E (lower is better),,n/a,,,
@@ -43663,6 +43567,22 @@ AARTECH,Sentiment,Institutional 13F trend,0,zero,,,
 AARTECH,Sentiment,Insider buys vs sells,,n/a,,,
 AARTECH,Earnings,Latest earnings vs estimate,,n/a,,,
 AARTECH,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-18.06,,
+AASTHA,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
+AASTHA,Technical,Oscillator (RSI-14),-1,minus 1,29.5,,
+AASTHA,Financials,Forward P/E (lower is better),,n/a,,,
+AASTHA,Financials,Trailing P/E (lower is better),,n/a,,,
+AASTHA,Financials,Price / sales (lower is better),1,plus 1,0.4495567023244707,4.210419571979166,1.0
+AASTHA,Financials,Debt / equity (lower is better),1,plus 1,0.6653862579999563,1.07331634933668,-1.0
+AASTHA,Financials,Price / free cash flow (lower is better),,n/a,39.909547044784496,,-1.0
+AASTHA,Financials,Revenue growth (higher is better),1,plus 1,26.05,22.32,1.0
+AASTHA,Financials,EPS growth (higher is better),,n/a,,,
+AASTHA,Financials,Return on equity (higher is better),0,zero,14.8,14.17,1.0
+AASTHA,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+AASTHA,Sentiment,Analyst rating,,n/a,,,
+AASTHA,Sentiment,Institutional 13F trend,-1,minus 1,,,
+AASTHA,Sentiment,Insider buys vs sells,,n/a,,,
+AASTHA,Earnings,Latest earnings vs estimate,,n/a,,,
+AASTHA,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-81.39,,
 ACSTECH,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 ACSTECH,Technical,Oscillator (RSI-14),0,zero,46.3,,
 ACSTECH,Financials,Forward P/E (lower is better),,n/a,,,
@@ -43791,6 +43711,22 @@ ALPHAGEO,Sentiment,Institutional 13F trend,0,zero,,,
 ALPHAGEO,Sentiment,Insider buys vs sells,,n/a,,,
 ALPHAGEO,Earnings,Latest earnings vs estimate,-1,minus 1,,,
 ALPHAGEO,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-8.22,,
+ARTNIRMAN,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
+ARTNIRMAN,Technical,Oscillator (RSI-14),1,plus 1,57.9,,
+ARTNIRMAN,Financials,Forward P/E (lower is better),,n/a,,,
+ARTNIRMAN,Financials,Trailing P/E (lower is better),,n/a,,,
+ARTNIRMAN,Financials,Price / sales (lower is better),-1,minus 1,5.071476179586859,4.509482272864236,-1.0
+ARTNIRMAN,Financials,Debt / equity (lower is better),-1,minus 1,0.48424350027624163,0.054510001740164925,-1.0
+ARTNIRMAN,Financials,Price / free cash flow (lower is better),,n/a,,48.74830796957299,
+ARTNIRMAN,Financials,Revenue growth (higher is better),-1,minus 1,-20.14,13.85,-1.0
+ARTNIRMAN,Financials,EPS growth (higher is better),,n/a,,,
+ARTNIRMAN,Financials,Return on equity (higher is better),-1,minus 1,3.23,-9.56,-1.0
+ARTNIRMAN,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+ARTNIRMAN,Sentiment,Analyst rating,,n/a,,,
+ARTNIRMAN,Sentiment,Institutional 13F trend,0,zero,,,
+ARTNIRMAN,Sentiment,Insider buys vs sells,,n/a,,,
+ARTNIRMAN,Earnings,Latest earnings vs estimate,,n/a,,,
+ARTNIRMAN,Sector,"Sector vs S&P 500, 3 months",1,plus 1,-3.82,,
 ARUNAHTEL,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 ARUNAHTEL,Technical,Oscillator (RSI-14),0,zero,58.4,,
 ARUNAHTEL,Financials,Forward P/E (lower is better),,n/a,,,
@@ -43971,7 +43907,7 @@ CRESTO,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 CRESTO,Technical,Oscillator (RSI-14),0,zero,61.8,,
 CRESTO,Financials,Forward P/E (lower is better),,n/a,,,
 CRESTO,Financials,Trailing P/E (lower is better),,n/a,,,
-CRESTO,Financials,Price / sales (lower is better),-1,minus 1,1.2440035087225174,0.7377433753915121,1.0
+CRESTO,Financials,Price / sales (lower is better),-1,minus 1,1.2440035087225174,0.790641167206065,1.0
 CRESTO,Financials,Debt / equity (lower is better),1,plus 1,0.0,0.037844949446047556,1.0
 CRESTO,Financials,Price / free cash flow (lower is better),,n/a,,,
 CRESTO,Financials,Revenue growth (higher is better),-1,minus 1,-12.06,16.45,-1.0
@@ -43983,6 +43919,22 @@ CRESTO,Sentiment,Institutional 13F trend,0,zero,,,
 CRESTO,Sentiment,Insider buys vs sells,,n/a,,,
 CRESTO,Earnings,Latest earnings vs estimate,,n/a,,,
 CRESTO,Sector,"Sector vs S&P 500, 3 months",0,zero,,,
+CSM,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
+CSM,Technical,Oscillator (RSI-14),0,zero,42.1,,
+CSM,Financials,Forward P/E (lower is better),,n/a,,,
+CSM,Financials,Trailing P/E (lower is better),,n/a,,,
+CSM,Financials,Price / sales (lower is better),1,plus 1,1.8028207639193152,3.0164204103694403,1.0
+CSM,Financials,Debt / equity (lower is better),-1,minus 1,0.702646632271713,0.40058955954962333,-1.0
+CSM,Financials,Price / free cash flow (lower is better),,n/a,,,
+CSM,Financials,Revenue growth (higher is better),1,plus 1,13.41,11.95,-1.0
+CSM,Financials,EPS growth (higher is better),,n/a,,,
+CSM,Financials,Return on equity (higher is better),0,zero,22.97,23.59,1.0
+CSM,Financials,Dividend yield (higher is better),-1,minus 1,0.1,0.25,1.0
+CSM,Sentiment,Analyst rating,,n/a,,,
+CSM,Sentiment,Institutional 13F trend,0,zero,,,
+CSM,Sentiment,Insider buys vs sells,,n/a,,,
+CSM,Earnings,Latest earnings vs estimate,,n/a,,,
+CSM,Sector,"Sector vs S&P 500, 3 months",0,zero,-23.66,,
 DECIPHER,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 DECIPHER,Technical,Oscillator (RSI-14),0,zero,48.3,,
 DECIPHER,Financials,Forward P/E (lower is better),,n/a,,,
@@ -44623,22 +44575,6 @@ NEWLIGHT,Sentiment,Institutional 13F trend,0,zero,,,
 NEWLIGHT,Sentiment,Insider buys vs sells,,n/a,,,
 NEWLIGHT,Earnings,Latest earnings vs estimate,,n/a,,,
 NEWLIGHT,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,4.89,,
-NITYAS,Technical,Trend vs 20-day and 50-day,,n/a,,,
-NITYAS,Technical,Oscillator (RSI-14),0,zero,34.1,,
-NITYAS,Financials,Forward P/E (lower is better),,n/a,,84.780338024441,
-NITYAS,Financials,Trailing P/E (lower is better),1,plus 1,15.920147876550699,84.780338024441,1.0
-NITYAS,Financials,Price / sales (lower is better),1,plus 1,1.7868911656332864,18.489263431853896,-1.0
-NITYAS,Financials,Debt / equity (lower is better),1,plus 1,0.3751561549056664,0.7013565099897311,0.0
-NITYAS,Financials,Price / free cash flow (lower is better),,n/a,,,
-NITYAS,Financials,Revenue growth (higher is better),-1,minus 1,109.5,220.17,1.0
-NITYAS,Financials,EPS growth (higher is better),-1,minus 1,132.61,843.21,1.0
-NITYAS,Financials,Return on equity (higher is better),-1,minus 1,36.47,47.25,1.0
-NITYAS,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-NITYAS,Sentiment,Analyst rating,,n/a,,,
-NITYAS,Sentiment,Institutional 13F trend,,n/a,,,
-NITYAS,Sentiment,Insider buys vs sells,,n/a,,,
-NITYAS,Earnings,Latest earnings vs estimate,,n/a,,,
-NITYAS,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 OMKARPH,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 OMKARPH,Technical,Oscillator (RSI-14),-1,minus 1,83.8,,
 OMKARPH,Financials,Forward P/E (lower is better),,n/a,,125.32222222222224,
@@ -44719,6 +44655,22 @@ PARVATI,Sentiment,Institutional 13F trend,0,zero,,,
 PARVATI,Sentiment,Insider buys vs sells,,n/a,,,
 PARVATI,Earnings,Latest earnings vs estimate,,n/a,,,
 PARVATI,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,25.63,,
+PAUSHAKLTD,Technical,Trend vs 20-day and 50-day,0,zero,,,
+PAUSHAKLTD,Technical,Oscillator (RSI-14),1,plus 1,45.9,,
+PAUSHAKLTD,Financials,Forward P/E (lower is better),,n/a,,,
+PAUSHAKLTD,Financials,Trailing P/E (lower is better),,n/a,,,
+PAUSHAKLTD,Financials,Price / sales (lower is better),1,plus 1,5.275479979769517,63.2623132289195,-1.0
+PAUSHAKLTD,Financials,Debt / equity (lower is better),-1,minus 1,0.13066202090592335,0.01790967095879491,1.0
+PAUSHAKLTD,Financials,Price / free cash flow (lower is better),,n/a,,,
+PAUSHAKLTD,Financials,Revenue growth (higher is better),-1,minus 1,3.61,-0.26,-1.0
+PAUSHAKLTD,Financials,EPS growth (higher is better),,n/a,,,
+PAUSHAKLTD,Financials,Return on equity (higher is better),-1,minus 1,9.15,13.06,1.0
+PAUSHAKLTD,Financials,Dividend yield (higher is better),1,plus 1,0.41,0.04,1.0
+PAUSHAKLTD,Sentiment,Analyst rating,,n/a,,,
+PAUSHAKLTD,Sentiment,Institutional 13F trend,0,zero,,,
+PAUSHAKLTD,Sentiment,Insider buys vs sells,,n/a,,,
+PAUSHAKLTD,Earnings,Latest earnings vs estimate,,n/a,,,
+PAUSHAKLTD,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-22.46,,
 PREMSYN,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 PREMSYN,Technical,Oscillator (RSI-14),0,zero,55.3,,
 PREMSYN,Financials,Forward P/E (lower is better),,n/a,,,
@@ -44959,6 +44911,22 @@ SHALPRO,Sentiment,Institutional 13F trend,0,zero,,,
 SHALPRO,Sentiment,Insider buys vs sells,,n/a,,,
 SHALPRO,Earnings,Latest earnings vs estimate,,n/a,,,
 SHALPRO,Sector,"Sector vs S&P 500, 3 months",0,zero,-30.33,,
+SHANKESH,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
+SHANKESH,Technical,Oscillator (RSI-14),-1,minus 1,27.0,,
+SHANKESH,Financials,Forward P/E (lower is better),,n/a,,,
+SHANKESH,Financials,Trailing P/E (lower is better),,n/a,,,
+SHANKESH,Financials,Price / sales (lower is better),1,plus 1,0.6471670014293712,1.2798442486643433,1.0
+SHANKESH,Financials,Debt / equity (lower is better),1,plus 1,0.801443939893137,1.7798437400480143,-1.0
+SHANKESH,Financials,Price / free cash flow (lower is better),,n/a,,,
+SHANKESH,Financials,Revenue growth (higher is better),-1,minus 1,16.17,24.5,1.0
+SHANKESH,Financials,EPS growth (higher is better),,n/a,,,
+SHANKESH,Financials,Return on equity (higher is better),1,plus 1,50.94,27.77,1.0
+SHANKESH,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+SHANKESH,Sentiment,Analyst rating,,n/a,,,
+SHANKESH,Sentiment,Institutional 13F trend,0,zero,,,
+SHANKESH,Sentiment,Insider buys vs sells,,n/a,,,
+SHANKESH,Earnings,Latest earnings vs estimate,,n/a,,,
+SHANKESH,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 SHIVAAGRO,Technical,Trend vs 20-day and 50-day,0,zero,,,
 SHIVAAGRO,Technical,Oscillator (RSI-14),1,plus 1,52.5,,
 SHIVAAGRO,Financials,Forward P/E (lower is better),,n/a,,11.78972066480332,
@@ -45007,22 +44975,6 @@ SKRABUL,Sentiment,Institutional 13F trend,0,zero,,,
 SKRABUL,Sentiment,Insider buys vs sells,,n/a,,,
 SKRABUL,Earnings,Latest earnings vs estimate,,n/a,,,
 SKRABUL,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,15.69,,
-STEAMHOUSE,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
-STEAMHOUSE,Technical,Oscillator (RSI-14),0,zero,62.9,,
-STEAMHOUSE,Financials,Forward P/E (lower is better),,n/a,,93.36623997383366,
-STEAMHOUSE,Financials,Trailing P/E (lower is better),-1,minus 1,123.79945432668576,93.36623997383366,-1.0
-STEAMHOUSE,Financials,Price / sales (lower is better),-1,minus 1,9.732208675219884,8.624778144862367,-1.0
-STEAMHOUSE,Financials,Debt / equity (lower is better),1,plus 1,1.9409034080385257,2.1601049885852337,-1.0
-STEAMHOUSE,Financials,Price / free cash flow (lower is better),,n/a,,,
-STEAMHOUSE,Financials,Revenue growth (higher is better),1,plus 1,24.4,13.95,1.0
-STEAMHOUSE,Financials,EPS growth (higher is better),-1,minus 1,24.0,-1.99,1.0
-STEAMHOUSE,Financials,Return on equity (higher is better),-1,minus 1,22.36,36.18,1.0
-STEAMHOUSE,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-STEAMHOUSE,Sentiment,Analyst rating,,n/a,,,
-STEAMHOUSE,Sentiment,Institutional 13F trend,,n/a,,,
-STEAMHOUSE,Sentiment,Insider buys vs sells,,n/a,,,
-STEAMHOUSE,Earnings,Latest earnings vs estimate,,n/a,,,
-STEAMHOUSE,Sector,"Sector vs S&P 500, 3 months",,n/a,,,
 SUNCLAY,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 SUNCLAY,Technical,Oscillator (RSI-14),0,zero,33.2,,
 SUNCLAY,Financials,Forward P/E (lower is better),,n/a,,,
@@ -45349,7 +45301,7 @@ VISVEN,Financials,Forward P/E (lower is better),,n/a,,,
 VISVEN,Financials,Trailing P/E (lower is better),,n/a,,,
 VISVEN,Financials,Price / sales (lower is better),1,plus 1,0.9575325135726134,6.596062413065286,1.0
 VISVEN,Financials,Debt / equity (lower is better),0,zero,2.634395261937466,2.6973823400913695,-1.0
-VISVEN,Financials,Price / free cash flow (lower is better),,n/a,21.90391754204398,,1.0
+VISVEN,Financials,Price / free cash flow (lower is better),,n/a,21.90391754204398,,0.0
 VISVEN,Financials,Revenue growth (higher is better),-1,minus 1,7.93,145.45,-1.0
 VISVEN,Financials,EPS growth (higher is better),,n/a,,,
 VISVEN,Financials,Return on equity (higher is better),1,plus 1,-11.72,-2.97,-1.0
@@ -45695,6 +45647,22 @@ KOHINOOR,Sentiment,Institutional 13F trend,0,zero,,,
 KOHINOOR,Sentiment,Insider buys vs sells,,n/a,,,
 KOHINOOR,Earnings,Latest earnings vs estimate,-1,minus 1,,,
 KOHINOOR,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,20.5,,
+LCCPROJECT,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
+LCCPROJECT,Technical,Oscillator (RSI-14),0,zero,30.1,,
+LCCPROJECT,Financials,Forward P/E (lower is better),,n/a,,,
+LCCPROJECT,Financials,Trailing P/E (lower is better),,n/a,,,
+LCCPROJECT,Financials,Price / sales (lower is better),1,plus 1,0.9729724376737078,2.5822703554369353,1.0
+LCCPROJECT,Financials,Debt / equity (lower is better),1,plus 1,0.9687554521499622,1.1477086975974713,-1.0
+LCCPROJECT,Financials,Price / free cash flow (lower is better),,n/a,31.4765761910465,,-1.0
+LCCPROJECT,Financials,Revenue growth (higher is better),-1,minus 1,23.32,59.12,1.0
+LCCPROJECT,Financials,EPS growth (higher is better),,n/a,,,
+LCCPROJECT,Financials,Return on equity (higher is better),0,zero,31.9,31.56,1.0
+LCCPROJECT,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+LCCPROJECT,Sentiment,Analyst rating,,n/a,,,
+LCCPROJECT,Sentiment,Institutional 13F trend,,n/a,,,
+LCCPROJECT,Sentiment,Insider buys vs sells,,n/a,,,
+LCCPROJECT,Earnings,Latest earnings vs estimate,,n/a,,,
+LCCPROJECT,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 MAHAPEXLTD,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 MAHAPEXLTD,Technical,Oscillator (RSI-14),1,plus 1,47.0,,
 MAHAPEXLTD,Financials,Forward P/E (lower is better),,n/a,,8.384738172219615,
@@ -46751,6 +46719,22 @@ NIBL,Sentiment,Institutional 13F trend,0,zero,,,
 NIBL,Sentiment,Insider buys vs sells,,n/a,,,
 NIBL,Earnings,Latest earnings vs estimate,,n/a,,,
 NIBL,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-18.7,,
+NITYAS,Technical,Trend vs 20-day and 50-day,,n/a,,,
+NITYAS,Technical,Oscillator (RSI-14),0,zero,34.1,,
+NITYAS,Financials,Forward P/E (lower is better),,n/a,,,
+NITYAS,Financials,Trailing P/E (lower is better),,n/a,,,
+NITYAS,Financials,Price / sales (lower is better),1,plus 1,1.7868911656332864,18.489263431853896,-1.0
+NITYAS,Financials,Debt / equity (lower is better),1,plus 1,0.3751561549056664,0.7013565099897311,0.0
+NITYAS,Financials,Price / free cash flow (lower is better),,n/a,,,
+NITYAS,Financials,Revenue growth (higher is better),-1,minus 1,109.5,220.17,1.0
+NITYAS,Financials,EPS growth (higher is better),,n/a,,,
+NITYAS,Financials,Return on equity (higher is better),-1,minus 1,36.47,47.25,1.0
+NITYAS,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+NITYAS,Sentiment,Analyst rating,,n/a,,,
+NITYAS,Sentiment,Institutional 13F trend,,n/a,,,
+NITYAS,Sentiment,Insider buys vs sells,,n/a,,,
+NITYAS,Earnings,Latest earnings vs estimate,,n/a,,,
+NITYAS,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 ORIENTCABL,Technical,Trend vs 20-day and 50-day,,n/a,,,
 ORIENTCABL,Technical,Oscillator (RSI-14),0,zero,37.6,,
 ORIENTCABL,Financials,Forward P/E (lower is better),,n/a,,,
@@ -46991,6 +46975,22 @@ SUPRATRE,Sentiment,Institutional 13F trend,0,zero,,,
 SUPRATRE,Sentiment,Insider buys vs sells,,n/a,,,
 SUPRATRE,Earnings,Latest earnings vs estimate,,n/a,,,
 SUPRATRE,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-3.07,,
+SWASTIKAIN,Technical,Trend vs 20-day and 50-day,,n/a,,,
+SWASTIKAIN,Technical,Oscillator (RSI-14),0,zero,45.6,,
+SWASTIKAIN,Financials,Forward P/E (lower is better),,n/a,,,
+SWASTIKAIN,Financials,Trailing P/E (lower is better),,n/a,,,
+SWASTIKAIN,Financials,Price / sales (lower is better),1,plus 1,1.2801849128944907,3.378004707413042,1.0
+SWASTIKAIN,Financials,Debt / equity (lower is better),1,plus 1,0.7312253872030677,0.9911853296023496,-1.0
+SWASTIKAIN,Financials,Price / free cash flow (lower is better),,n/a,,,
+SWASTIKAIN,Financials,Revenue growth (higher is better),-1,minus 1,43.57,52.01,1.0
+SWASTIKAIN,Financials,EPS growth (higher is better),,n/a,,,
+SWASTIKAIN,Financials,Return on equity (higher is better),-1,minus 1,26.42,30.88,1.0
+SWASTIKAIN,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+SWASTIKAIN,Sentiment,Analyst rating,,n/a,,,
+SWASTIKAIN,Sentiment,Institutional 13F trend,,n/a,,,
+SWASTIKAIN,Sentiment,Insider buys vs sells,,n/a,,,
+SWASTIKAIN,Earnings,Latest earnings vs estimate,,n/a,,,
+SWASTIKAIN,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 THAKRAL,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 THAKRAL,Technical,Oscillator (RSI-14),0,zero,48.9,,
 THAKRAL,Financials,Forward P/E (lower is better),,n/a,,,
@@ -47393,7 +47393,7 @@ ELANGO,Earnings,Latest earnings vs estimate,,n/a,,,
 ELANGO,Sector,"Sector vs S&P 500, 3 months",,n/a,132.9,,
 FLFL,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 FLFL,Technical,Oscillator (RSI-14),0,zero,72.9,,
-FLFL,Financials,Forward P/E (lower is better),,n/a,0.087680355,,1.0
+FLFL,Financials,Forward P/E (lower is better),,n/a,0.103218645,,1.0
 FLFL,Financials,Trailing P/E (lower is better),,n/a,,,
 FLFL,Financials,Price / sales (lower is better),,n/a,0.006349630589787839,,1.0
 FLFL,Financials,Debt / equity (lower is better),,n/a,,,
@@ -48946,7 +48946,7 @@ CSBBANK,Sector,"Sector vs S&P 500, 3 months",0,zero,-14.5,,
 DEEPAKFERT,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 DEEPAKFERT,Technical,Oscillator (RSI-14),1,plus 1,68.3,,
 DEEPAKFERT,Financials,Forward P/E (lower is better),1,plus 1,10.093458,13.348052423393986,1.0
-DEEPAKFERT,Financials,Trailing P/E (lower is better),-1,minus 1,18.94061994273621,13.348052423393986,1.0
+DEEPAKFERT,Financials,Trailing P/E (lower is better),-1,minus 1,18.94061994273621,13.348052423393986,0.0
 DEEPAKFERT,Financials,Price / sales (lower is better),-1,minus 1,1.6336965281215603,1.3002595996629494,-1.0
 DEEPAKFERT,Financials,Debt / equity (lower is better),-1,minus 1,0.8284348030628659,0.7148119421959391,-1.0
 DEEPAKFERT,Financials,Price / free cash flow (lower is better),,n/a,,,
@@ -49295,22 +49295,6 @@ AWL,Sentiment,Institutional 13F trend,-1,minus 1,,,
 AWL,Sentiment,Insider buys vs sells,,n/a,,,
 AWL,Earnings,Latest earnings vs estimate,,n/a,,,
 AWL,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-18.1,,
-BEEKAY,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
-BEEKAY,Technical,Oscillator (RSI-14),1,plus 1,47.0,,
-BEEKAY,Financials,Forward P/E (lower is better),,n/a,,10.841109599201529,
-BEEKAY,Financials,Trailing P/E (lower is better),-1,minus 1,17.372618520159506,10.841109599201529,1.0
-BEEKAY,Financials,Price / sales (lower is better),1,plus 1,0.5867897170946603,1.1636814343365343,1.0
-BEEKAY,Financials,Debt / equity (lower is better),-1,minus 1,0.317661902476771,0.2871023597172369,-1.0
-BEEKAY,Financials,Price / free cash flow (lower is better),0,zero,18.32021681300781,18.918377926087345,1.0
-BEEKAY,Financials,Revenue growth (higher is better),-1,minus 1,10.55,-1.2,1.0
-BEEKAY,Financials,EPS growth (higher is better),1,plus 1,-59.22,-4.56,-1.0
-BEEKAY,Financials,Return on equity (higher is better),-1,minus 1,4.09,11.92,-1.0
-BEEKAY,Financials,Dividend yield (higher is better),1,plus 1,0.26,0.17,1.0
-BEEKAY,Sentiment,Analyst rating,,n/a,,,
-BEEKAY,Sentiment,Institutional 13F trend,0,zero,,,
-BEEKAY,Sentiment,Insider buys vs sells,,n/a,,,
-BEEKAY,Earnings,Latest earnings vs estimate,,n/a,,,
-BEEKAY,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-12.65,,
 BRADYM,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 BRADYM,Technical,Oscillator (RSI-14),1,plus 1,56.9,,
 BRADYM,Financials,Forward P/E (lower is better),,n/a,,21.14940351192436,
@@ -49367,7 +49351,7 @@ DSSL,Financials,Price / sales (lower is better),1,plus 1,1.019201715176848,1.238
 DSSL,Financials,Debt / equity (lower is better),-1,minus 1,0.75074195371783,0.49435924857460956,-1.0
 DSSL,Financials,Price / free cash flow (lower is better),,n/a,,52.97618992689308,
 DSSL,Financials,Revenue growth (higher is better),-1,minus 1,12.39,25.52,-1.0
-DSSL,Financials,EPS growth (higher is better),-1,minus 1,17.06,43.6,0.0
+DSSL,Financials,EPS growth (higher is better),-1,minus 1,17.06,43.6,1.0
 DSSL,Financials,Return on equity (higher is better),-1,minus 1,26.91,32.48,1.0
 DSSL,Financials,Dividend yield (higher is better),-1,minus 1,0.04,0.05,1.0
 DSSL,Sentiment,Analyst rating,,n/a,,,
@@ -49399,7 +49383,7 @@ GOLKUNDIA,Financials,Price / sales (lower is better),-1,minus 1,0.77095895087684
 GOLKUNDIA,Financials,Debt / equity (lower is better),1,plus 1,0.41256729133505377,0.72036031810174,-1.0
 GOLKUNDIA,Financials,Price / free cash flow (lower is better),-1,minus 1,25.910203246904153,23.94639633651712,-1.0
 GOLKUNDIA,Financials,Revenue growth (higher is better),1,plus 1,10.54,4.54,1.0
-GOLKUNDIA,Financials,EPS growth (higher is better),1,plus 1,15.85,12.44,-1.0
+GOLKUNDIA,Financials,EPS growth (higher is better),1,plus 1,15.85,12.44,0.0
 GOLKUNDIA,Financials,Return on equity (higher is better),1,plus 1,20.31,18.87,1.0
 GOLKUNDIA,Financials,Dividend yield (higher is better),-1,minus 1,0.46,1.03,1.0
 GOLKUNDIA,Sentiment,Analyst rating,,n/a,,,
@@ -50287,22 +50271,6 @@ GGAUTO,Sentiment,Institutional 13F trend,0,zero,,,
 GGAUTO,Sentiment,Insider buys vs sells,,n/a,,,
 GGAUTO,Earnings,Latest earnings vs estimate,,n/a,,,
 GGAUTO,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,30.14,,
-GLOBECIVIL,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
-GLOBECIVIL,Technical,Oscillator (RSI-14),0,zero,39.9,,
-GLOBECIVIL,Financials,Forward P/E (lower is better),,n/a,,58.807904305532,
-GLOBECIVIL,Financials,Trailing P/E (lower is better),1,plus 1,8.536817102137764,58.807904305532,1.0
-GLOBECIVIL,Financials,Price / sales (lower is better),1,plus 1,0.49720299396520296,1.8686106797213633,1.0
-GLOBECIVIL,Financials,Debt / equity (lower is better),1,plus 1,0.6307111507222494,1.5197862209836803,-1.0
-GLOBECIVIL,Financials,Price / free cash flow (lower is better),,n/a,,,
-GLOBECIVIL,Financials,Revenue growth (higher is better),-1,minus 1,7.17,28.16,-1.0
-GLOBECIVIL,Financials,EPS growth (higher is better),-1,minus 1,3.79,136.7,-1.0
-GLOBECIVIL,Financials,Return on equity (higher is better),-1,minus 1,10.65,16.73,1.0
-GLOBECIVIL,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-GLOBECIVIL,Sentiment,Analyst rating,,n/a,,,
-GLOBECIVIL,Sentiment,Institutional 13F trend,0,zero,,,
-GLOBECIVIL,Sentiment,Insider buys vs sells,,n/a,,,
-GLOBECIVIL,Earnings,Latest earnings vs estimate,,n/a,,,
-GLOBECIVIL,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-13.85,,
 HERCULES,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 HERCULES,Technical,Oscillator (RSI-14),0,zero,42.3,,
 HERCULES,Financials,Forward P/E (lower is better),1,plus 1,27.284264,91.97358291114665,-1.0
@@ -51016,7 +50984,7 @@ TOTAL,Financials,Debt / equity (lower is better),-1,minus 1,0.44076536048562875,
 TOTAL,Financials,Price / free cash flow (lower is better),,n/a,7.724905349192191,,1.0
 TOTAL,Financials,Revenue growth (higher is better),-1,minus 1,1.72,9.49,-1.0
 TOTAL,Financials,EPS growth (higher is better),-1,minus 1,48.8,266.37,1.0
-TOTAL,Financials,Return on equity (higher is better),1,plus 1,9.95,6.45,0.0
+TOTAL,Financials,Return on equity (higher is better),1,plus 1,9.95,6.45,1.0
 TOTAL,Financials,Dividend yield (higher is better),-1,minus 1,0.0,0.44,0.0
 TOTAL,Sentiment,Analyst rating,,n/a,,,
 TOTAL,Sentiment,Institutional 13F trend,0,zero,,,
@@ -51170,7 +51138,7 @@ VMSTMT,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-21.01,,
 WHBRADY,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 WHBRADY,Technical,Oscillator (RSI-14),0,zero,52.1,,
 WHBRADY,Financials,Forward P/E (lower is better),,n/a,,16.475322630716132,
-WHBRADY,Financials,Trailing P/E (lower is better),-1,minus 1,22.21999972945709,16.475322630716132,0.0
+WHBRADY,Financials,Trailing P/E (lower is better),-1,minus 1,22.21999972945709,16.475322630716132,1.0
 WHBRADY,Financials,Price / sales (lower is better),1,plus 1,1.385895839748722,1.724683033672252,1.0
 WHBRADY,Financials,Debt / equity (lower is better),1,plus 1,0.08813172677383233,0.11314248364669348,1.0
 WHBRADY,Financials,Price / free cash flow (lower is better),,n/a,,25.249987530904306,
@@ -51375,6 +51343,22 @@ BDH,Sentiment,Institutional 13F trend,0,zero,,,
 BDH,Sentiment,Insider buys vs sells,,n/a,,,
 BDH,Earnings,Latest earnings vs estimate,-1,minus 1,,,
 BDH,Sector,"Sector vs S&P 500, 3 months",1,plus 1,-31.98,,
+BEEKAY,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
+BEEKAY,Technical,Oscillator (RSI-14),1,plus 1,47.0,,
+BEEKAY,Financials,Forward P/E (lower is better),,n/a,,,
+BEEKAY,Financials,Trailing P/E (lower is better),,n/a,,,
+BEEKAY,Financials,Price / sales (lower is better),1,plus 1,0.5902663429502648,1.1636814343365343,1.0
+BEEKAY,Financials,Debt / equity (lower is better),-1,minus 1,0.317661902476771,0.2871023597172369,-1.0
+BEEKAY,Financials,Price / free cash flow (lower is better),0,zero,18.428760875040357,18.918377926087345,1.0
+BEEKAY,Financials,Revenue growth (higher is better),-1,minus 1,10.55,-1.2,1.0
+BEEKAY,Financials,EPS growth (higher is better),,n/a,,,
+BEEKAY,Financials,Return on equity (higher is better),-1,minus 1,4.09,11.92,-1.0
+BEEKAY,Financials,Dividend yield (higher is better),1,plus 1,0.26,0.17,1.0
+BEEKAY,Sentiment,Analyst rating,,n/a,,,
+BEEKAY,Sentiment,Institutional 13F trend,0,zero,,,
+BEEKAY,Sentiment,Insider buys vs sells,,n/a,,,
+BEEKAY,Earnings,Latest earnings vs estimate,,n/a,,,
+BEEKAY,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-12.65,,
 BENGALT,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 BENGALT,Technical,Oscillator (RSI-14),0,zero,43.5,,
 BENGALT,Financials,Forward P/E (lower is better),,n/a,,172.51525040387722,
@@ -51871,22 +51855,6 @@ PASHUPATI,Sentiment,Institutional 13F trend,-1,minus 1,,,
 PASHUPATI,Sentiment,Insider buys vs sells,,n/a,,,
 PASHUPATI,Earnings,Latest earnings vs estimate,,n/a,,,
 PASHUPATI,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-65.67,,
-PAUSHAKLTD,Technical,Trend vs 20-day and 50-day,0,zero,,,
-PAUSHAKLTD,Technical,Oscillator (RSI-14),1,plus 1,45.9,,
-PAUSHAKLTD,Financials,Forward P/E (lower is better),,n/a,,,
-PAUSHAKLTD,Financials,Trailing P/E (lower is better),,n/a,30.87851929092805,,-1.0
-PAUSHAKLTD,Financials,Price / sales (lower is better),1,plus 1,5.275479979769517,63.2623132289195,-1.0
-PAUSHAKLTD,Financials,Debt / equity (lower is better),-1,minus 1,0.13066202090592335,0.01790967095879491,1.0
-PAUSHAKLTD,Financials,Price / free cash flow (lower is better),,n/a,,,
-PAUSHAKLTD,Financials,Revenue growth (higher is better),-1,minus 1,3.61,-0.26,-1.0
-PAUSHAKLTD,Financials,EPS growth (higher is better),-1,minus 1,537.04,-4.25,1.0
-PAUSHAKLTD,Financials,Return on equity (higher is better),-1,minus 1,9.15,13.06,1.0
-PAUSHAKLTD,Financials,Dividend yield (higher is better),1,plus 1,0.41,0.04,1.0
-PAUSHAKLTD,Sentiment,Analyst rating,,n/a,,,
-PAUSHAKLTD,Sentiment,Institutional 13F trend,0,zero,,,
-PAUSHAKLTD,Sentiment,Insider buys vs sells,,n/a,,,
-PAUSHAKLTD,Earnings,Latest earnings vs estimate,,n/a,,,
-PAUSHAKLTD,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-22.46,,
 PHYTO,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 PHYTO,Technical,Oscillator (RSI-14),0,zero,45.0,,
 PHYTO,Financials,Forward P/E (lower is better),,n/a,,,
@@ -52079,22 +52047,6 @@ SUNILAGR,Sentiment,Institutional 13F trend,0,zero,,,
 SUNILAGR,Sentiment,Insider buys vs sells,,n/a,,,
 SUNILAGR,Earnings,Latest earnings vs estimate,,n/a,,,
 SUNILAGR,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-34.36,,
-SUNSHINE,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
-SUNSHINE,Technical,Oscillator (RSI-14),-1,minus 1,75.3,,
-SUNSHINE,Financials,Forward P/E (lower is better),,n/a,,184.17622254497,
-SUNSHINE,Financials,Trailing P/E (lower is better),1,plus 1,43.0390922596255,184.17622254497,-1.0
-SUNSHINE,Financials,Price / sales (lower is better),-1,minus 1,23.140839870655203,21.03549178020833,-1.0
-SUNSHINE,Financials,Debt / equity (lower is better),1,plus 1,0.06515469088694219,0.19765906700422117,1.0
-SUNSHINE,Financials,Price / free cash flow (lower is better),,n/a,,54.12775308109363,
-SUNSHINE,Financials,Revenue growth (higher is better),-1,minus 1,-27.96,190.98,-1.0
-SUNSHINE,Financials,EPS growth (higher is better),,n/a,16.13,,-1.0
-SUNSHINE,Financials,Return on equity (higher is better),-1,minus 1,27.58,38.95,1.0
-SUNSHINE,Financials,Dividend yield (higher is better),-1,minus 1,0.0,0.0,0.0
-SUNSHINE,Sentiment,Analyst rating,,n/a,,,
-SUNSHINE,Sentiment,Institutional 13F trend,0,zero,,,
-SUNSHINE,Sentiment,Insider buys vs sells,,n/a,,,
-SUNSHINE,Earnings,Latest earnings vs estimate,,n/a,,,
-SUNSHINE,Sector,"Sector vs S&P 500, 3 months",0,zero,,,
 SUPREME,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 SUPREME,Technical,Oscillator (RSI-14),0,zero,41.7,,
 SUPREME,Financials,Forward P/E (lower is better),,n/a,,28.25803316525084,
@@ -52257,8 +52209,8 @@ ACCURACY,Earnings,Latest earnings vs estimate,,n/a,,,
 ACCURACY,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-24.49,,
 ACEINTEG,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 ACEINTEG,Technical,Oscillator (RSI-14),0,zero,48.3,,
-ACEINTEG,Financials,Forward P/E (lower is better),,n/a,,77.45674793987051,
-ACEINTEG,Financials,Trailing P/E (lower is better),,n/a,,77.45674793987051,
+ACEINTEG,Financials,Forward P/E (lower is better),,n/a,,,
+ACEINTEG,Financials,Trailing P/E (lower is better),,n/a,,,
 ACEINTEG,Financials,Price / sales (lower is better),-1,minus 1,20.714814814814815,3.9645753732478313,-1.0
 ACEINTEG,Financials,Debt / equity (lower is better),1,plus 1,0.004793289394847214,0.010680537660017484,1.0
 ACEINTEG,Financials,Price / free cash flow (lower is better),,n/a,,,
@@ -52417,13 +52369,13 @@ AXELPOLY,Earnings,Latest earnings vs estimate,,n/a,,,
 AXELPOLY,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-23.82,,
 BAHETI,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 BAHETI,Technical,Oscillator (RSI-14),0,zero,39.6,,
-BAHETI,Financials,Forward P/E (lower is better),,n/a,,31.954986927757915,
-BAHETI,Financials,Trailing P/E (lower is better),,n/a,,31.954986927757915,
+BAHETI,Financials,Forward P/E (lower is better),,n/a,,,
+BAHETI,Financials,Trailing P/E (lower is better),,n/a,,,
 BAHETI,Financials,Price / sales (lower is better),-1,minus 1,1.0237066043953058,0.7606035335369037,0.0
 BAHETI,Financials,Debt / equity (lower is better),0,zero,2.4722385032161633,2.3935528580793175,-1.0
 BAHETI,Financials,Price / free cash flow (lower is better),,n/a,,,
 BAHETI,Financials,Revenue growth (higher is better),1,plus 1,38.25,20.7,1.0
-BAHETI,Financials,EPS growth (higher is better),,n/a,,97.74,
+BAHETI,Financials,EPS growth (higher is better),,n/a,,,
 BAHETI,Financials,Return on equity (higher is better),1,plus 1,28.89,21.03,1.0
 BAHETI,Financials,Dividend yield (higher is better),-1,minus 1,0.0,0.03,0.0
 BAHETI,Sentiment,Analyst rating,,n/a,,,
@@ -52515,7 +52467,7 @@ CREATIVEYE,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 CREATIVEYE,Technical,Oscillator (RSI-14),1,plus 1,48.7,,
 CREATIVEYE,Financials,Forward P/E (lower is better),,n/a,,,
 CREATIVEYE,Financials,Trailing P/E (lower is better),,n/a,,,
-CREATIVEYE,Financials,Price / sales (lower is better),-1,minus 1,16.843622766929787,11.133901458550463,-1.0
+CREATIVEYE,Financials,Price / sales (lower is better),-1,minus 1,16.416598462816783,11.133901458550463,-1.0
 CREATIVEYE,Financials,Debt / equity (lower is better),-1,minus 1,0.45360835397256916,0.28104946501445166,-1.0
 CREATIVEYE,Financials,Price / free cash flow (lower is better),,n/a,,,
 CREATIVEYE,Financials,Revenue growth (higher is better),-1,minus 1,-83.84,188.31,-1.0
@@ -52657,13 +52609,13 @@ EXXARO,Earnings,Latest earnings vs estimate,,n/a,,,
 EXXARO,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-7.01,,
 FOCUS,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 FOCUS,Technical,Oscillator (RSI-14),1,plus 1,69.6,,
-FOCUS,Financials,Forward P/E (lower is better),,n/a,,27.460403400884278,
-FOCUS,Financials,Trailing P/E (lower is better),,n/a,,27.460403400884278,
+FOCUS,Financials,Forward P/E (lower is better),,n/a,,,
+FOCUS,Financials,Trailing P/E (lower is better),,n/a,,,
 FOCUS,Financials,Price / sales (lower is better),1,plus 1,2.2326355282280246,4.7978928442303275,-1.0
 FOCUS,Financials,Debt / equity (lower is better),-1,minus 1,0.14284659995940985,0.11768042230702545,1.0
 FOCUS,Financials,Price / free cash flow (lower is better),,n/a,65.54983421933143,,-1.0
 FOCUS,Financials,Revenue growth (higher is better),-1,minus 1,2.43,7.34,-1.0
-FOCUS,Financials,EPS growth (higher is better),,n/a,,635.47,
+FOCUS,Financials,EPS growth (higher is better),,n/a,,,
 FOCUS,Financials,Return on equity (higher is better),-1,minus 1,3.46,22.34,-1.0
 FOCUS,Financials,Dividend yield (higher is better),-1,minus 1,0.0,0.22,0.0
 FOCUS,Sentiment,Analyst rating,,n/a,,,
@@ -52703,6 +52655,22 @@ GKWLIMITED,Sentiment,Institutional 13F trend,0,zero,,,
 GKWLIMITED,Sentiment,Insider buys vs sells,,n/a,,,
 GKWLIMITED,Earnings,Latest earnings vs estimate,,n/a,,,
 GKWLIMITED,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-5.87,,
+GLOBECIVIL,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
+GLOBECIVIL,Technical,Oscillator (RSI-14),0,zero,39.9,,
+GLOBECIVIL,Financials,Forward P/E (lower is better),,n/a,,,
+GLOBECIVIL,Financials,Trailing P/E (lower is better),,n/a,,,
+GLOBECIVIL,Financials,Price / sales (lower is better),1,plus 1,0.4983643642936919,1.8686106797213633,1.0
+GLOBECIVIL,Financials,Debt / equity (lower is better),1,plus 1,0.6307111507222494,1.5197862209836803,-1.0
+GLOBECIVIL,Financials,Price / free cash flow (lower is better),,n/a,,,
+GLOBECIVIL,Financials,Revenue growth (higher is better),-1,minus 1,7.17,28.16,-1.0
+GLOBECIVIL,Financials,EPS growth (higher is better),,n/a,,,
+GLOBECIVIL,Financials,Return on equity (higher is better),-1,minus 1,10.65,16.73,1.0
+GLOBECIVIL,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+GLOBECIVIL,Sentiment,Analyst rating,,n/a,,,
+GLOBECIVIL,Sentiment,Institutional 13F trend,0,zero,,,
+GLOBECIVIL,Sentiment,Insider buys vs sells,,n/a,,,
+GLOBECIVIL,Earnings,Latest earnings vs estimate,,n/a,,,
+GLOBECIVIL,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-13.85,,
 GNRL,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 GNRL,Technical,Oscillator (RSI-14),-1,minus 1,17.7,,
 GNRL,Financials,Forward P/E (lower is better),,n/a,,,
@@ -53871,6 +53839,22 @@ VIKASLIFE,Sentiment,Institutional 13F trend,0,zero,,,
 VIKASLIFE,Sentiment,Insider buys vs sells,,n/a,,,
 VIKASLIFE,Earnings,Latest earnings vs estimate,,n/a,,,
 VIKASLIFE,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-16.51,,
+VIVIANA,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
+VIVIANA,Technical,Oscillator (RSI-14),0,zero,44.5,,
+VIVIANA,Financials,Forward P/E (lower is better),,n/a,,,
+VIVIANA,Financials,Trailing P/E (lower is better),,n/a,,,
+VIVIANA,Financials,Price / sales (lower is better),1,plus 1,1.2613900225063013,15.153582658901202,1.0
+VIVIANA,Financials,Debt / equity (lower is better),-1,minus 1,0.8604722018528655,0.6966489105111284,-1.0
+VIVIANA,Financials,Price / free cash flow (lower is better),,n/a,,,
+VIVIANA,Financials,Revenue growth (higher is better),-1,minus 1,142.94,172.67,1.0
+VIVIANA,Financials,EPS growth (higher is better),,n/a,,,
+VIVIANA,Financials,Return on equity (higher is better),1,plus 1,45.77,25.41,1.0
+VIVIANA,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+VIVIANA,Sentiment,Analyst rating,,n/a,,,
+VIVIANA,Sentiment,Institutional 13F trend,0,zero,,,
+VIVIANA,Sentiment,Insider buys vs sells,,n/a,,,
+VIVIANA,Earnings,Latest earnings vs estimate,,n/a,,,
+VIVIANA,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-11.57,,
 WATERBASE,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 WATERBASE,Technical,Oscillator (RSI-14),0,zero,43.6,,
 WATERBASE,Financials,Forward P/E (lower is better),,n/a,,,
@@ -56135,7 +56119,7 @@ HAL,Financials,Price / sales (lower is better),-1,minus 1,10.79226770930751,8.93
 HAL,Financials,Debt / equity (lower is better),-1,minus 1,0.00026729290038868334,6.111075061790535e-05,1.0
 HAL,Financials,Price / free cash flow (lower is better),-1,minus 1,43.62887568172708,31.063727488176042,-1.0
 HAL,Financials,Revenue growth (higher is better),-1,minus 1,5.6,6.87,-1.0
-HAL,Financials,EPS growth (higher is better),-1,minus 1,8.98,20.26,0.0
+HAL,Financials,EPS growth (higher is better),-1,minus 1,8.98,20.26,1.0
 HAL,Financials,Return on equity (higher is better),-1,minus 1,22.71,24.93,1.0
 HAL,Financials,Dividend yield (higher is better),0,zero,0.92,0.93,1.0
 HAL,Sentiment,Analyst rating,2,plus 2,1.7037,,
@@ -56321,7 +56305,7 @@ SCHNEIDER,Earnings,Latest earnings vs estimate,-1,minus 1,,,
 SCHNEIDER,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-25.72,,
 STYRENIX,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 STYRENIX,Technical,Oscillator (RSI-14),0,zero,35.8,,
-STYRENIX,Financials,Forward P/E (lower is better),1,plus 1,15.289912,17.922119427452525,0.0
+STYRENIX,Financials,Forward P/E (lower is better),1,plus 1,15.289912,17.922119427452525,1.0
 STYRENIX,Financials,Trailing P/E (lower is better),1,plus 1,11.160812117305834,17.922119427452525,1.0
 STYRENIX,Financials,Price / sales (lower is better),1,plus 1,0.8687426599113363,1.3969788431993087,1.0
 STYRENIX,Financials,Debt / equity (lower is better),-1,minus 1,0.40116079074294997,0.13762121320899395,-1.0
@@ -59791,6 +59775,22 @@ CUBIFIN,Sentiment,Institutional 13F trend,-1,minus 1,,,
 CUBIFIN,Sentiment,Insider buys vs sells,,n/a,,,
 CUBIFIN,Earnings,Latest earnings vs estimate,,n/a,,,
 CUBIFIN,Sector,"Sector vs S&P 500, 3 months",0,zero,52.23,,
+DHANCOT,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
+DHANCOT,Technical,Oscillator (RSI-14),0,zero,37.9,,
+DHANCOT,Financials,Forward P/E (lower is better),,n/a,,,
+DHANCOT,Financials,Trailing P/E (lower is better),,n/a,,,
+DHANCOT,Financials,Price / sales (lower is better),-1,minus 1,2.8618389381944285,2.169062275310464,1.0
+DHANCOT,Financials,Debt / equity (lower is better),-1,minus 1,0.004041191285459649,8.941115646662481e-05,1.0
+DHANCOT,Financials,Price / free cash flow (lower is better),,n/a,,35.02662259700122,
+DHANCOT,Financials,Revenue growth (higher is better),1,plus 1,-28.88,-6.57,-1.0
+DHANCOT,Financials,EPS growth (higher is better),,n/a,,,
+DHANCOT,Financials,Return on equity (higher is better),-1,minus 1,0.33,4.15,-1.0
+DHANCOT,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+DHANCOT,Sentiment,Analyst rating,,n/a,,,
+DHANCOT,Sentiment,Institutional 13F trend,0,zero,,,
+DHANCOT,Sentiment,Insider buys vs sells,,n/a,,,
+DHANCOT,Earnings,Latest earnings vs estimate,,n/a,,,
+DHANCOT,Sector,"Sector vs S&P 500, 3 months",0,zero,-34.1,,
 DHRUVCA,Technical,Trend vs 20-day and 50-day,0,zero,,,
 DHRUVCA,Technical,Oscillator (RSI-14),0,zero,43.5,,
 DHRUVCA,Financials,Forward P/E (lower is better),,n/a,,47.40482429917106,
@@ -59857,11 +59857,11 @@ DTIL,Earnings,Latest earnings vs estimate,,n/a,,,
 DTIL,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,11.37,,
 EASTWEST,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 EASTWEST,Technical,Oscillator (RSI-14),0,zero,44.3,,
-EASTWEST,Financials,Forward P/E (lower is better),,n/a,,37.7,
-EASTWEST,Financials,Trailing P/E (lower is better),,n/a,,37.7,
-EASTWEST,Financials,Price / sales (lower is better),1,plus 1,0.12839465112777776,0.3278625726818276,1.0
+EASTWEST,Financials,Forward P/E (lower is better),,n/a,,,
+EASTWEST,Financials,Trailing P/E (lower is better),,n/a,,,
+EASTWEST,Financials,Price / sales (lower is better),1,plus 1,0.1485709534478571,0.3278625726818276,1.0
 EASTWEST,Financials,Debt / equity (lower is better),0,zero,1.1330893470845131,1.1128390220237725,-1.0
-EASTWEST,Financials,Price / free cash flow (lower is better),,n/a,6.154107264086898,,1.0
+EASTWEST,Financials,Price / free cash flow (lower is better),,n/a,7.121181262729125,,1.0
 EASTWEST,Financials,Revenue growth (higher is better),-1,minus 1,-29.5,11.1,-1.0
 EASTWEST,Financials,EPS growth (higher is better),,n/a,,,
 EASTWEST,Financials,Return on equity (higher is better),-1,minus 1,-5.47,3.3,-1.0
@@ -60719,6 +60719,22 @@ STARLOG,Sentiment,Institutional 13F trend,0,zero,,,
 STARLOG,Sentiment,Insider buys vs sells,,n/a,,,
 STARLOG,Earnings,Latest earnings vs estimate,,n/a,,,
 STARLOG,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-7.53,,
+SUNSHINE,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
+SUNSHINE,Technical,Oscillator (RSI-14),-1,minus 1,75.3,,
+SUNSHINE,Financials,Forward P/E (lower is better),,n/a,,,
+SUNSHINE,Financials,Trailing P/E (lower is better),,n/a,,,
+SUNSHINE,Financials,Price / sales (lower is better),-1,minus 1,23.140839870655203,21.03549178020833,-1.0
+SUNSHINE,Financials,Debt / equity (lower is better),1,plus 1,0.06515469088694219,0.19765906700422117,1.0
+SUNSHINE,Financials,Price / free cash flow (lower is better),,n/a,,54.12775308109363,
+SUNSHINE,Financials,Revenue growth (higher is better),-1,minus 1,-27.96,190.98,-1.0
+SUNSHINE,Financials,EPS growth (higher is better),,n/a,,,
+SUNSHINE,Financials,Return on equity (higher is better),-1,minus 1,27.58,38.95,1.0
+SUNSHINE,Financials,Dividend yield (higher is better),-1,minus 1,0.0,0.0,0.0
+SUNSHINE,Sentiment,Analyst rating,,n/a,,,
+SUNSHINE,Sentiment,Institutional 13F trend,0,zero,,,
+SUNSHINE,Sentiment,Insider buys vs sells,,n/a,,,
+SUNSHINE,Earnings,Latest earnings vs estimate,,n/a,,,
+SUNSHINE,Sector,"Sector vs S&P 500, 3 months",0,zero,,,
 TOUCHWOOD,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 TOUCHWOOD,Technical,Oscillator (RSI-14),1,plus 1,47.2,,
 TOUCHWOOD,Financials,Forward P/E (lower is better),,n/a,,49.31112865192779,
@@ -60770,7 +60786,7 @@ VISAGAR,Sector,"Sector vs S&P 500, 3 months",0,zero,-21.81,,
 VOGL,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 VOGL,Technical,Oscillator (RSI-14),0,zero,45.0,,
 VOGL,Financials,Forward P/E (lower is better),,n/a,,,
-VOGL,Financials,Trailing P/E (lower is better),,n/a,212.05373281085068,,-1.0
+VOGL,Financials,Trailing P/E (lower is better),,n/a,,,
 VOGL,Financials,Price / sales (lower is better),1,plus 1,1.1950416145088707,16.85751861484469,-1.0
 VOGL,Financials,Debt / equity (lower is better),1,plus 1,0.35908154610444687,12.68628884675415,-1.0
 VOGL,Financials,Price / free cash flow (lower is better),,n/a,,,
@@ -60847,6 +60863,22 @@ AFEL,Sentiment,Institutional 13F trend,0,zero,,,
 AFEL,Sentiment,Insider buys vs sells,,n/a,,,
 AFEL,Earnings,Latest earnings vs estimate,,n/a,,,
 AFEL,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-12.32,,
+AMITSEC,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
+AMITSEC,Technical,Oscillator (RSI-14),0,zero,40.2,,
+AMITSEC,Financials,Forward P/E (lower is better),,n/a,,,
+AMITSEC,Financials,Trailing P/E (lower is better),,n/a,,,
+AMITSEC,Financials,Price / sales (lower is better),-1,minus 1,8.948880290772658,2.1700335095948606,-1.0
+AMITSEC,Financials,Debt / equity (lower is better),,n/a,,,
+AMITSEC,Financials,Price / free cash flow (lower is better),,n/a,,,
+AMITSEC,Financials,Revenue growth (higher is better),1,plus 1,13.48,3.49,1.0
+AMITSEC,Financials,EPS growth (higher is better),,n/a,,,
+AMITSEC,Financials,Return on equity (higher is better),-1,minus 1,3.67,7.29,-1.0
+AMITSEC,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+AMITSEC,Sentiment,Analyst rating,,n/a,,,
+AMITSEC,Sentiment,Institutional 13F trend,0,zero,,,
+AMITSEC,Sentiment,Insider buys vs sells,,n/a,,,
+AMITSEC,Earnings,Latest earnings vs estimate,,n/a,,,
+AMITSEC,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-37.07,,
 ASHAI,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 ASHAI,Technical,Oscillator (RSI-14),0,zero,50.6,,
 ASHAI,Financials,Forward P/E (lower is better),,n/a,,,
@@ -63407,22 +63439,6 @@ CHEMBONDCH,Sentiment,Institutional 13F trend,0,zero,,,
 CHEMBONDCH,Sentiment,Insider buys vs sells,,n/a,,,
 CHEMBONDCH,Earnings,Latest earnings vs estimate,,n/a,,,
 CHEMBONDCH,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-2.5,,
-DHANCOT,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
-DHANCOT,Technical,Oscillator (RSI-14),0,zero,37.9,,
-DHANCOT,Financials,Forward P/E (lower is better),,n/a,,46.91509779587511,
-DHANCOT,Financials,Trailing P/E (lower is better),-1,minus 1,72.53521126760563,46.91509779587511,-1.0
-DHANCOT,Financials,Price / sales (lower is better),-1,minus 1,2.8618389381944285,2.169062275310464,1.0
-DHANCOT,Financials,Debt / equity (lower is better),-1,minus 1,0.004041191285459649,8.941115646662481e-05,1.0
-DHANCOT,Financials,Price / free cash flow (lower is better),,n/a,,35.02662259700122,
-DHANCOT,Financials,Revenue growth (higher is better),1,plus 1,-28.88,-6.57,-1.0
-DHANCOT,Financials,EPS growth (higher is better),,n/a,,604.59,
-DHANCOT,Financials,Return on equity (higher is better),-1,minus 1,0.33,4.15,-1.0
-DHANCOT,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-DHANCOT,Sentiment,Analyst rating,,n/a,,,
-DHANCOT,Sentiment,Institutional 13F trend,0,zero,,,
-DHANCOT,Sentiment,Insider buys vs sells,,n/a,,,
-DHANCOT,Earnings,Latest earnings vs estimate,,n/a,,,
-DHANCOT,Sector,"Sector vs S&P 500, 3 months",0,zero,-34.1,,
 DITCO,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 DITCO,Technical,Oscillator (RSI-14),1,plus 1,46.4,,
 DITCO,Financials,Forward P/E (lower is better),,n/a,,45.10466722282843,
@@ -63633,13 +63649,13 @@ SAURASHCEM,Earnings,Latest earnings vs estimate,,n/a,,,
 SAURASHCEM,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-34.53,,
 SHIVAUM,Technical,Trend vs 20-day and 50-day,0,zero,,,
 SHIVAUM,Technical,Oscillator (RSI-14),0,zero,52.6,,
-SHIVAUM,Financials,Forward P/E (lower is better),,n/a,,36.428153935365245,
-SHIVAUM,Financials,Trailing P/E (lower is better),,n/a,,36.428153935365245,
+SHIVAUM,Financials,Forward P/E (lower is better),,n/a,,,
+SHIVAUM,Financials,Trailing P/E (lower is better),,n/a,,,
 SHIVAUM,Financials,Price / sales (lower is better),-1,minus 1,1.3063746646517296,0.7644082840790185,-1.0
 SHIVAUM,Financials,Debt / equity (lower is better),-1,minus 1,0.8036078446951639,0.6929038569463476,-1.0
 SHIVAUM,Financials,Price / free cash flow (lower is better),1,plus 1,51.91995884174861,57.641667807517166,-1.0
 SHIVAUM,Financials,Revenue growth (higher is better),-1,minus 1,3.32,5.97,-1.0
-SHIVAUM,Financials,EPS growth (higher is better),,n/a,,-6.3,
+SHIVAUM,Financials,EPS growth (higher is better),,n/a,,,
 SHIVAUM,Financials,Return on equity (higher is better),-1,minus 1,5.96,11.07,-1.0
 SHIVAUM,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
 SHIVAUM,Sentiment,Analyst rating,,n/a,,,
@@ -63647,22 +63663,6 @@ SHIVAUM,Sentiment,Institutional 13F trend,0,zero,,,
 SHIVAUM,Sentiment,Insider buys vs sells,,n/a,,,
 SHIVAUM,Earnings,Latest earnings vs estimate,,n/a,,,
 SHIVAUM,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,24.47,,
-SPECTSTM,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
-SPECTSTM,Technical,Oscillator (RSI-14),0,zero,41.8,,
-SPECTSTM,Financials,Forward P/E (lower is better),,n/a,,23.051644338416178,
-SPECTSTM,Financials,Trailing P/E (lower is better),1,plus 1,10.845381526104417,23.051644338416178,
-SPECTSTM,Financials,Price / sales (lower is better),1,plus 1,0.08673078792278593,0.2434392199514385,
-SPECTSTM,Financials,Debt / equity (lower is better),-1,minus 1,0.17665343876916642,0.0978056202888757,
-SPECTSTM,Financials,Price / free cash flow (lower is better),,n/a,4.962631261528668,,
-SPECTSTM,Financials,Revenue growth (higher is better),-1,minus 1,14.45,28.9,
-SPECTSTM,Financials,EPS growth (higher is better),-1,minus 1,69.39,-50.26,
-SPECTSTM,Financials,Return on equity (higher is better),-1,minus 1,7.12,20.76,
-SPECTSTM,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,
-SPECTSTM,Sentiment,Analyst rating,,n/a,,,
-SPECTSTM,Sentiment,Institutional 13F trend,-1,minus 1,,,
-SPECTSTM,Sentiment,Insider buys vs sells,,n/a,,,
-SPECTSTM,Earnings,Latest earnings vs estimate,,n/a,,,
-SPECTSTM,Sector,"Sector vs S&P 500, 3 months",,n/a,-12.46,,
 SPTRSHI,Technical,Trend vs 20-day and 50-day,0,zero,,,
 SPTRSHI,Technical,Oscillator (RSI-14),0,zero,42.6,,
 SPTRSHI,Financials,Forward P/E (lower is better),,n/a,,68.33053221288516,
@@ -63919,6 +63919,22 @@ BI,Sentiment,Institutional 13F trend,0,zero,,,
 BI,Sentiment,Insider buys vs sells,,n/a,,,
 BI,Earnings,Latest earnings vs estimate,,n/a,,,
 BI,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,24.92,,
+BONLON,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
+BONLON,Technical,Oscillator (RSI-14),0,zero,35.4,,
+BONLON,Financials,Forward P/E (lower is better),,n/a,,,
+BONLON,Financials,Trailing P/E (lower is better),,n/a,,,
+BONLON,Financials,Price / sales (lower is better),1,plus 1,0.08671797084543496,0.10099425516226417,1.0
+BONLON,Financials,Debt / equity (lower is better),-1,minus 1,0.38200737795622386,0.2958217911281993,-1.0
+BONLON,Financials,Price / free cash flow (lower is better),,n/a,,,
+BONLON,Financials,Revenue growth (higher is better),-1,minus 1,4.64,14.23,-1.0
+BONLON,Financials,EPS growth (higher is better),,n/a,,,
+BONLON,Financials,Return on equity (higher is better),-1,minus 1,0.85,2.81,-1.0
+BONLON,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+BONLON,Sentiment,Analyst rating,,n/a,,,
+BONLON,Sentiment,Institutional 13F trend,0,zero,,,
+BONLON,Sentiment,Insider buys vs sells,,n/a,,,
+BONLON,Earnings,Latest earnings vs estimate,,n/a,,,
+BONLON,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-31.24,,
 CANDOUR,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 CANDOUR,Technical,Oscillator (RSI-14),0,zero,48.8,,
 CANDOUR,Financials,Forward P/E (lower is better),,n/a,,,
@@ -66143,22 +66159,6 @@ ZENITHEXPO,Sentiment,Institutional 13F trend,0,zero,,,
 ZENITHEXPO,Sentiment,Insider buys vs sells,,n/a,,,
 ZENITHEXPO,Earnings,Latest earnings vs estimate,,n/a,,,
 ZENITHEXPO,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-14.98,,
-AMITSEC,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
-AMITSEC,Technical,Oscillator (RSI-14),0,zero,40.2,,
-AMITSEC,Financials,Forward P/E (lower is better),,n/a,,8.852335342537033,
-AMITSEC,Financials,Trailing P/E (lower is better),-1,minus 1,37.94117647058823,8.852335342537033,-1.0
-AMITSEC,Financials,Price / sales (lower is better),-1,minus 1,8.861621145503577,2.1700335095948606,-1.0
-AMITSEC,Financials,Debt / equity (lower is better),,n/a,,,
-AMITSEC,Financials,Price / free cash flow (lower is better),,n/a,,,
-AMITSEC,Financials,Revenue growth (higher is better),1,plus 1,13.48,3.49,1.0
-AMITSEC,Financials,EPS growth (higher is better),-1,minus 1,-26.09,47.42,-1.0
-AMITSEC,Financials,Return on equity (higher is better),-1,minus 1,3.67,7.29,-1.0
-AMITSEC,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-AMITSEC,Sentiment,Analyst rating,,n/a,,,
-AMITSEC,Sentiment,Institutional 13F trend,0,zero,,,
-AMITSEC,Sentiment,Insider buys vs sells,,n/a,,,
-AMITSEC,Earnings,Latest earnings vs estimate,,n/a,,,
-AMITSEC,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-37.07,,
 ATLANTAA,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 ATLANTAA,Technical,Oscillator (RSI-14),0,zero,44.1,,
 ATLANTAA,Financials,Forward P/E (lower is better),,n/a,,,
@@ -66513,13 +66513,13 @@ ANDHRAPET,Earnings,Latest earnings vs estimate,,n/a,,,
 ANDHRAPET,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-21.79,,
 ANNAPURNA,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 ANNAPURNA,Technical,Oscillator (RSI-14),0,zero,34.3,,
-ANNAPURNA,Financials,Forward P/E (lower is better),,n/a,,22.75029132212616,
-ANNAPURNA,Financials,Trailing P/E (lower is better),,n/a,,22.75029132212616,
+ANNAPURNA,Financials,Forward P/E (lower is better),,n/a,,,
+ANNAPURNA,Financials,Trailing P/E (lower is better),,n/a,,,
 ANNAPURNA,Financials,Price / sales (lower is better),1,plus 1,0.4324306333346472,1.04033821354721,1.0
 ANNAPURNA,Financials,Debt / equity (lower is better),-1,minus 1,0.7571772895993691,0.4460806147394432,-1.0
 ANNAPURNA,Financials,Price / free cash flow (lower is better),,n/a,,,
 ANNAPURNA,Financials,Revenue growth (higher is better),-1,minus 1,27.48,59.7,1.0
-ANNAPURNA,Financials,EPS growth (higher is better),,n/a,,57.8,
+ANNAPURNA,Financials,EPS growth (higher is better),,n/a,,,
 ANNAPURNA,Financials,Return on equity (higher is better),-1,minus 1,9.19,10.2,1.0
 ANNAPURNA,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
 ANNAPURNA,Sentiment,Analyst rating,,n/a,,,
@@ -66767,6 +66767,22 @@ SEMAC,Sentiment,Institutional 13F trend,0,zero,,,
 SEMAC,Sentiment,Insider buys vs sells,,n/a,,,
 SEMAC,Earnings,Latest earnings vs estimate,,n/a,,,
 SEMAC,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-35.77,,
+SPECTSTM,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
+SPECTSTM,Technical,Oscillator (RSI-14),0,zero,41.8,,
+SPECTSTM,Financials,Forward P/E (lower is better),,n/a,,,
+SPECTSTM,Financials,Trailing P/E (lower is better),,n/a,,,
+SPECTSTM,Financials,Price / sales (lower is better),1,plus 1,0.08673078792278593,0.2434392199514385,1.0
+SPECTSTM,Financials,Debt / equity (lower is better),-1,minus 1,0.17665343876916642,0.0978056202888757,1.0
+SPECTSTM,Financials,Price / free cash flow (lower is better),,n/a,4.962631261528668,,1.0
+SPECTSTM,Financials,Revenue growth (higher is better),-1,minus 1,14.45,28.9,1.0
+SPECTSTM,Financials,EPS growth (higher is better),,n/a,,,
+SPECTSTM,Financials,Return on equity (higher is better),-1,minus 1,7.12,20.76,-1.0
+SPECTSTM,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+SPECTSTM,Sentiment,Analyst rating,,n/a,,,
+SPECTSTM,Sentiment,Institutional 13F trend,-1,minus 1,,,
+SPECTSTM,Sentiment,Insider buys vs sells,,n/a,,,
+SPECTSTM,Earnings,Latest earnings vs estimate,,n/a,,,
+SPECTSTM,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-12.46,,
 TECHNVISN,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 TECHNVISN,Technical,Oscillator (RSI-14),0,zero,42.7,,
 TECHNVISN,Financials,Forward P/E (lower is better),,n/a,,,
@@ -67096,7 +67112,7 @@ UNIVCABLES,Financials,Debt / equity (lower is better),-1,minus 1,0.6770056267175
 UNIVCABLES,Financials,Price / free cash flow (lower is better),,n/a,,84.41344170977054,
 UNIVCABLES,Financials,Revenue growth (higher is better),1,plus 1,25.87,5.24,1.0
 UNIVCABLES,Financials,EPS growth (higher is better),-1,minus 1,82.49,-12.9,1.0
-UNIVCABLES,Financials,Return on equity (higher is better),1,plus 1,9.95,6.35,0.0
+UNIVCABLES,Financials,Return on equity (higher is better),1,plus 1,9.95,6.35,1.0
 UNIVCABLES,Financials,Dividend yield (higher is better),-1,minus 1,0.36,0.45,1.0
 UNIVCABLES,Sentiment,Analyst rating,,n/a,,,
 UNIVCABLES,Sentiment,Institutional 13F trend,1,plus 1,,,
@@ -67247,22 +67263,6 @@ BHARATCOAL,Sentiment,Institutional 13F trend,-1,minus 1,,,
 BHARATCOAL,Sentiment,Insider buys vs sells,,n/a,,,
 BHARATCOAL,Earnings,Latest earnings vs estimate,,n/a,,,
 BHARATCOAL,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-15.76,,
-BONLON,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
-BONLON,Technical,Oscillator (RSI-14),0,zero,35.4,,
-BONLON,Financials,Forward P/E (lower is better),,n/a,,23.6010604783919,
-BONLON,Financials,Trailing P/E (lower is better),-1,minus 1,96.28124999999997,23.6010604783919,-1.0
-BONLON,Financials,Price / sales (lower is better),1,plus 1,0.08670712008820722,0.10099425516226417,1.0
-BONLON,Financials,Debt / equity (lower is better),-1,minus 1,0.38200737795622386,0.2958217911281993,-1.0
-BONLON,Financials,Price / free cash flow (lower is better),,n/a,,,
-BONLON,Financials,Revenue growth (higher is better),-1,minus 1,4.64,14.23,-1.0
-BONLON,Financials,EPS growth (higher is better),-1,minus 1,-4.76,26.53,-1.0
-BONLON,Financials,Return on equity (higher is better),-1,minus 1,0.85,2.81,-1.0
-BONLON,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-BONLON,Sentiment,Analyst rating,,n/a,,,
-BONLON,Sentiment,Institutional 13F trend,0,zero,,,
-BONLON,Sentiment,Insider buys vs sells,,n/a,,,
-BONLON,Earnings,Latest earnings vs estimate,,n/a,,,
-BONLON,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-31.24,,
 CHENFERRO,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 CHENFERRO,Technical,Oscillator (RSI-14),0,zero,41.8,,
 CHENFERRO,Financials,Forward P/E (lower is better),,n/a,,14.259202132823235,
@@ -67890,7 +67890,7 @@ VINDHYATEL,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,0.49,,
 VASCONEQ,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 VASCONEQ,Technical,Oscillator (RSI-14),0,zero,48.8,,
 VASCONEQ,Financials,Forward P/E (lower is better),,n/a,,15.913235244614432,
-VASCONEQ,Financials,Trailing P/E (lower is better),-1,minus 1,24.528,15.913235244614432,-1.0
+VASCONEQ,Financials,Trailing P/E (lower is better),-1,minus 1,24.528,15.913235244614432,0.0
 VASCONEQ,Financials,Price / sales (lower is better),1,plus 1,0.7780694267121187,1.5714151619192973,1.0
 VASCONEQ,Financials,Debt / equity (lower is better),-1,minus 1,0.2608552935093513,0.16657087395904357,-1.0
 VASCONEQ,Financials,Price / free cash flow (lower is better),,n/a,,,
@@ -68247,7 +68247,7 @@ WELENT,Financials,Price / sales (lower is better),-1,minus 1,2.720290202536646,1
 WELENT,Financials,Debt / equity (lower is better),-1,minus 1,0.6525684025872915,0.41408926956769393,-1.0
 WELENT,Financials,Price / free cash flow (lower is better),,n/a,123.26869316327836,,-1.0
 WELENT,Financials,Revenue growth (higher is better),-1,minus 1,-3.88,15.03,-1.0
-WELENT,Financials,EPS growth (higher is better),-1,minus 1,8.45,-23.08,-1.0
+WELENT,Financials,EPS growth (higher is better),-1,minus 1,8.45,-23.08,0.0
 WELENT,Financials,Return on equity (higher is better),-1,minus 1,10.04,18.69,1.0
 WELENT,Financials,Dividend yield (higher is better),-1,minus 1,0.44,1.47,1.0
 WELENT,Sentiment,Analyst rating,,n/a,,,
