@@ -1,6 +1,13 @@
 {
  "incomplete": {
   "statements": [
+   "RRPDEFENSE",
+   "MSCIADD",
+   "FRONTCORP",
+   "KLIFESTYL",
+   "HDFCVALUE",
+   "CONTCHM",
+   "08QPR",
    "AANJAAY",
    "SINGERIND",
    "GOLDENTOBC",
@@ -193,26 +200,19 @@
    "HDFCMOMENT",
    "HDFCMID150",
    "HDFCGROWTH",
-   "HDFCBSE500",
-   "HARCR",
-   "GROWWRAIL",
-   "GROWWPOWER",
-   "GROWWHOSPI",
-   "GROWWDEFNC",
-   "IGLFXPL-B",
-   "TSIFRG"
+   "HDFCBSE500"
   ]
  },
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-12-07T00:55Z",
-   "fails": 40,
+   "cooldown_until": "2026-12-07T22:03Z",
+   "fails": 41,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
-   "cooldown_until": "2026-12-07T15:59Z",
-   "fails": 80,
+   "cooldown_until": "2026-12-07T22:03Z",
+   "fails": 81,
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE results": {
@@ -359,6 +359,15 @@
    "since": "2026-11-16",
    "ticker": "08MPD",
    "tries": 3
+  },
+  "statements:08QPR": {
+   "kind": "statements",
+   "last_on": "2026-12-07",
+   "note": "quote only, no results",
+   "retry_after": "2026-12-14",
+   "since": "2026-12-07",
+   "ticker": "08QPR",
+   "tries": 1
   },
   "statements:11AGG": {
    "kind": "statements",
@@ -857,12 +866,12 @@
   },
   "statements:CONTCHM": {
    "kind": "statements",
-   "last_on": "2026-11-25",
+   "last_on": "2026-12-07",
    "note": "quote only, no results",
-   "retry_after": "2026-12-02",
+   "retry_after": "2026-12-14",
    "since": "2026-11-16",
    "ticker": "CONTCHM",
-   "tries": 2
+   "tries": 3
   },
   "statements:COSENER": {
    "kind": "statements",
@@ -1109,12 +1118,12 @@
   },
   "statements:FRONTCORP": {
    "kind": "statements",
-   "last_on": "2026-11-26",
+   "last_on": "2026-12-07",
    "note": "quote only, no results",
-   "retry_after": "2026-12-03",
+   "retry_after": "2026-12-14",
    "since": "2026-11-17",
    "ticker": "FRONTCORP",
-   "tries": 2
+   "tries": 3
   },
   "statements:GOLDENTOBC": {
    "kind": "statements",
@@ -1325,12 +1334,12 @@
   },
   "statements:HDFCVALUE": {
    "kind": "statements",
-   "last_on": "2026-11-25",
+   "last_on": "2026-12-07",
    "note": "quote only, no results",
-   "retry_after": "2026-12-02",
+   "retry_after": "2026-12-14",
    "since": "2026-11-16",
    "ticker": "HDFCVALUE",
-   "tries": 2
+   "tries": 3
   },
   "statements:HEALTHADD": {
    "kind": "statements",
@@ -1604,12 +1613,12 @@
   },
   "statements:KLIFESTYL": {
    "kind": "statements",
-   "last_on": "2026-11-25",
+   "last_on": "2026-12-07",
    "note": "quote only, no results",
-   "retry_after": "2026-12-02",
+   "retry_after": "2026-12-14",
    "since": "2026-11-16",
    "ticker": "KLIFESTYL",
-   "tries": 2
+   "tries": 3
   },
   "statements:LAKPRE": {
    "kind": "statements",
@@ -2027,12 +2036,12 @@
   },
   "statements:MSCIADD": {
    "kind": "statements",
-   "last_on": "2026-11-26",
+   "last_on": "2026-12-07",
    "note": "quote only, no results",
-   "retry_after": "2026-12-03",
+   "retry_after": "2026-12-14",
    "since": "2026-11-17",
    "ticker": "MSCIADD",
-   "tries": 2
+   "tries": 3
   },
   "statements:MULTICAP": {
    "kind": "statements",
@@ -2403,6 +2412,15 @@
    "ticker": "RAIDEEPIND",
    "tries": 1
   },
+  "statements:RAJCC": {
+   "kind": "statements",
+   "last_on": "2026-12-07",
+   "note": "no statement source answered",
+   "retry_after": "2026-12-08",
+   "since": "2026-12-07",
+   "ticker": "RAJCC",
+   "tries": 1
+  },
   "statements:RAJVIR": {
    "kind": "statements",
    "last_on": "2026-12-01",
@@ -2432,12 +2450,12 @@
   },
   "statements:RRPDEFENSE": {
    "kind": "statements",
-   "last_on": "2026-11-30",
+   "last_on": "2026-12-07",
    "note": "quote only, no results",
-   "retry_after": "2026-12-07",
+   "retry_after": "2026-12-14",
    "since": "2026-11-16",
    "ticker": "RRPDEFENSE",
-   "tries": 2
+   "tries": 3
   },
   "statements:SANCF": {
    "kind": "statements",
