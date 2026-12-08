@@ -10,7 +10,7 @@
   "KHAZANCHI": "2026-10-29",
   "TRANOCE": "2026-11-04",
   "POWERIETF": "2026-12-13",
-  "SANCF": "2026-12-03",
+  "SANCF": "2026-12-15",
   "SUVID-RE": "2026-11-22",
   "ARTEMISMED": "2026-12-14",
   "SINGERIND": "2026-12-14",
@@ -322,10 +322,10 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-08T11:15Z",
- "last_statements_ok": 0,
+ "last_batch_at": "2026-12-08T14:38Z",
+ "last_statements_ok": 5,
  "last_statements_fail": 0,
- "last_shareholding_ok": 185,
+ "last_shareholding_ok": 181,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
   "BIRET": "2026-12-08",
@@ -340,13 +340,13 @@
   "ATLPP": "2026-12-08",
   "GSAILPP": "2026-12-08",
   "JAYKAYPP": "2026-12-08",
-  "QDLCCPS": "2026-11-26",
+  "QDLCCPS": "2026-12-08",
   "SURAJINDPP": "2026-12-08",
   "VERTEXPP": "2026-12-08",
   "ICICIPRULI": "2026-10-27",
   "ACESEPP": "2026-11-20",
   "SHIVAM-RE1": "2026-11-16",
-  "ANIRITPP": "2026-12-07",
+  "ANIRITPP": "2026-12-08",
   "CENTEXTPP": "2026-12-08",
   "OLAPP": "2026-12-08",
   "SUVID-RE": "2026-11-17",
@@ -354,11 +354,12 @@
   "FRATELLIPP": "2026-12-08",
   "INDRAYANIPP": "2026-12-08",
   "SMLMAH-RE": "2026-12-07",
-  "SHRADDHAPP": "2026-12-07",
+  "SHRADDHAPP": "2026-12-08",
   "BONLON-RE": "2026-12-08",
-  "ROML": "2026-12-07"
+  "ROML": "2026-12-07",
+  "MATANGI": "2026-12-08"
  },
- "last_shareholding_empty": 15,
+ "last_shareholding_empty": 19,
  "last_shareholding_skipped": 0,
  "statements_failures": {
   "BAGMANE": {
@@ -393,8 +394,8 @@
   },
   "SANCF": {
    "count": 0,
-   "last_on": "2026-11-26",
-   "retry_after": "2026-12-03",
+   "last_on": "2026-12-08",
+   "retry_after": "2026-12-15",
    "note": "quote only, no results"
   },
   "SUVID-RE": {

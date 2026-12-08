@@ -1,6 +1,7 @@
 {
  "incomplete": {
   "statements": [
+   "SANCF",
    "LOWVOL",
    "RAJVIR",
    "ORTEL",
@@ -199,15 +200,14 @@
    "HDFCNIFTY",
    "HDFCNIFIT",
    "HDFCNIFBAN",
-   "HDFCNIF100",
-   "HDFCNEXT50"
+   "HDFCNIF100"
   ]
  },
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-12-08T05:54Z",
-   "fails": 42,
+   "cooldown_until": "2026-12-08T20:24Z",
+   "fails": 43,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
@@ -2459,12 +2459,12 @@
   },
   "statements:SANCF": {
    "kind": "statements",
-   "last_on": "2026-11-26",
+   "last_on": "2026-12-08",
    "note": "quote only, no results",
-   "retry_after": "2026-12-03",
+   "retry_after": "2026-12-15",
    "since": "2026-11-11",
    "ticker": "SANCF",
-   "tries": 3
+   "tries": 4
   },
   "statements:SBIBANKNIF": {
    "kind": "statements",
