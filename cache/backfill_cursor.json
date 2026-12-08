@@ -21,8 +21,8 @@
   "GOLDENTOBC": "2026-12-14",
   "GUJRAFFIA": "2026-12-09",
   "IL&FSTRANS": "2026-12-09",
-  "LAKPRE": "2026-12-08",
-  "ORTEL": "2026-12-08",
+  "LAKPRE": "2026-12-15",
+  "ORTEL": "2026-12-15",
   "ZODIAC": "2026-12-09",
   "SHIVAM-RE1": "2026-11-23",
   "08AGG": "2026-12-09",
@@ -202,7 +202,7 @@
   "OILIETF": "2026-12-10",
   "OIVL": "2026-12-10",
   "ORIENTTR": "2026-12-10",
-  "RAJVIR": "2026-12-08",
+  "RAJVIR": "2026-12-15",
   "11QPR": "2026-12-03",
   "ABSLMSCIN": "2026-12-02",
   "KLIFESTYL": "2026-12-14",
@@ -277,7 +277,7 @@
   "TSIFDG": "2026-12-11",
   "IDFSENSEXE": "2026-12-10",
   "FRONTCORP": "2026-12-14",
-  "LOWVOL": "2026-12-08",
+  "LOWVOL": "2026-12-15",
   "BNKETFAXIS": "2026-12-10",
   "NATPLY": "2026-12-10",
   "ISIFHLSG": "2026-11-26",
@@ -322,9 +322,9 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-08T00:08Z",
- "last_statements_ok": 0,
- "last_statements_fail": 6,
+ "last_batch_at": "2026-12-08T03:27Z",
+ "last_statements_ok": 74,
+ "last_statements_fail": 0,
  "last_shareholding_ok": 185,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
@@ -459,14 +459,14 @@
   },
   "LAKPRE": {
    "count": 0,
-   "last_on": "2026-12-01",
-   "retry_after": "2026-12-08",
+   "last_on": "2026-12-08",
+   "retry_after": "2026-12-15",
    "note": "quote only, no results"
   },
   "ORTEL": {
    "count": 0,
-   "last_on": "2026-12-01",
-   "retry_after": "2026-12-08",
+   "last_on": "2026-12-08",
+   "retry_after": "2026-12-15",
    "note": "quote only, no results"
   },
   "ZODIAC": {
@@ -1545,8 +1545,8 @@
   },
   "RAJVIR": {
    "count": 0,
-   "last_on": "2026-12-01",
-   "retry_after": "2026-12-08",
+   "last_on": "2026-12-08",
+   "retry_after": "2026-12-15",
    "note": "quote only, no results"
   },
   "11QPR": {
@@ -1995,8 +1995,8 @@
   },
   "LOWVOL": {
    "count": 0,
-   "last_on": "2026-12-01",
-   "retry_after": "2026-12-08",
+   "last_on": "2026-12-08",
+   "retry_after": "2026-12-15",
    "note": "quote only, no results"
   },
   "BNKETFAXIS": {

@@ -1,6 +1,10 @@
 {
  "incomplete": {
   "statements": [
+   "LOWVOL",
+   "RAJVIR",
+   "ORTEL",
+   "LAKPRE",
    "RRPDEFENSE",
    "MSCIADD",
    "FRONTCORP",
@@ -196,11 +200,7 @@
    "HDFCNIFIT",
    "HDFCNIFBAN",
    "HDFCNIF100",
-   "HDFCNEXT50",
-   "HDFCMOMENT",
-   "HDFCMID150",
-   "HDFCGROWTH",
-   "HDFCBSE500"
+   "HDFCNEXT50"
   ]
  },
  "needs_person": {},
@@ -216,8 +216,8 @@
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE results": {
-   "cooldown_until": "2026-12-07T01:25Z",
-   "fails": 6,
+   "cooldown_until": "2026-12-08T09:11Z",
+   "fails": 7,
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE shareholding": {
@@ -237,13 +237,13 @@
   },
   "Yahoo BO": {
    "cooldown_until": "",
-   "fails": 1,
-   "last_error": "skipped after repeated failures in this run"
+   "fails": 0,
+   "last_error": ""
   },
   "Yahoo NS": {
    "cooldown_until": "",
-   "fails": 1,
-   "last_error": "skipped after repeated failures in this run"
+   "fails": 0,
+   "last_error": ""
   }
  },
  "stalls": {
@@ -257,7 +257,7 @@
   },
   "statements": {
    "cooldown_until": "",
-   "runs": 1
+   "runs": 0
   }
  },
  "unavailable": {
@@ -1622,12 +1622,12 @@
   },
   "statements:LAKPRE": {
    "kind": "statements",
-   "last_on": "2026-12-01",
+   "last_on": "2026-12-08",
    "note": "quote only, no results",
-   "retry_after": "2026-12-08",
+   "retry_after": "2026-12-15",
    "since": "2026-11-16",
    "ticker": "LAKPRE",
-   "tries": 3
+   "tries": 4
   },
   "statements:LARGEMID50": {
    "kind": "statements",
@@ -1676,12 +1676,12 @@
   },
   "statements:LOWVOL": {
    "kind": "statements",
-   "last_on": "2026-12-01",
+   "last_on": "2026-12-08",
    "note": "quote only, no results",
-   "retry_after": "2026-12-08",
+   "retry_after": "2026-12-15",
    "since": "2026-11-17",
    "ticker": "LOWVOL",
-   "tries": 2
+   "tries": 3
   },
   "statements:LOWVOLIETF": {
    "kind": "statements",
@@ -2288,12 +2288,12 @@
   },
   "statements:ORTEL": {
    "kind": "statements",
-   "last_on": "2026-12-01",
+   "last_on": "2026-12-08",
    "note": "quote only, no results",
-   "retry_after": "2026-12-08",
+   "retry_after": "2026-12-15",
    "since": "2026-11-16",
    "ticker": "ORTEL",
-   "tries": 3
+   "tries": 4
   },
   "statements:PHARMABEES": {
    "kind": "statements",
@@ -2423,12 +2423,12 @@
   },
   "statements:RAJVIR": {
    "kind": "statements",
-   "last_on": "2026-12-01",
+   "last_on": "2026-12-08",
    "note": "quote only, no results",
-   "retry_after": "2026-12-08",
+   "retry_after": "2026-12-15",
    "since": "2026-11-16",
    "ticker": "RAJVIR",
-   "tries": 3
+   "tries": 4
   },
   "statements:RALEGRA": {
    "kind": "statements",
