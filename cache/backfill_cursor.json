@@ -1,12 +1,12 @@
 {
  "statements_retry_after": {
-  "BAGMANE": "2026-12-08",
+  "BAGMANE": "2027-01-07",
   "DUMMYHEG": "2026-12-08",
   "DUMMYINGL1": "2026-11-05",
   "DUMMYINGL2": "2026-11-05",
-  "DUMMYINXGN": "2026-12-08",
+  "DUMMYINXGN": "2027-01-07",
   "DVL": "2026-10-27",
-  "TEAM24": "2026-12-08",
+  "TEAM24": "2027-01-07",
   "KHAZANCHI": "2026-10-29",
   "TRANOCE": "2026-11-04",
   "POWERIETF": "2026-12-13",
@@ -298,8 +298,10 @@
   "IGLFXPL-B": "2026-12-10",
   "HEGRAPHITE": "2026-12-11",
   "ABCAP": "2026-12-13",
-  "RAJCC": "2026-12-08",
-  "08QPR": "2026-12-14"
+  "RAJCC": "2026-12-09",
+  "08QPR": "2026-12-14",
+  "SMT": "2026-12-09",
+  "TONBO": "2026-12-09"
  },
  "shareholding_retry_after": {
   "08AGG": "2026-10-27",
@@ -320,49 +322,49 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-07T16:18Z",
- "last_statements_ok": 44,
- "last_statements_fail": 1,
+ "last_batch_at": "2026-12-08T00:08Z",
+ "last_statements_ok": 0,
+ "last_statements_fail": 6,
  "last_shareholding_ok": 185,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
-  "BIRET": "2026-12-07",
-  "EMBASSY": "2026-12-07",
-  "BAGMANE": "2026-12-07",
+  "BIRET": "2026-12-08",
+  "EMBASSY": "2026-12-08",
+  "BAGMANE": "2026-12-08",
   "DUMMYHEG": "2026-11-27",
   "DUMMYINGL1": "2026-11-04",
   "DUMMYINGL2": "2026-11-04",
-  "DUMMYINXGN": "2026-12-07",
+  "DUMMYINXGN": "2026-12-08",
   "OLAELEC-RE": "2026-10-27",
-  "APLABPP": "2026-12-07",
-  "ATLPP": "2026-12-07",
-  "GSAILPP": "2026-12-07",
-  "JAYKAYPP": "2026-12-07",
+  "APLABPP": "2026-12-08",
+  "ATLPP": "2026-12-08",
+  "GSAILPP": "2026-12-08",
+  "JAYKAYPP": "2026-12-08",
   "QDLCCPS": "2026-11-26",
-  "SURAJINDPP": "2026-12-07",
-  "VERTEXPP": "2026-12-07",
+  "SURAJINDPP": "2026-12-08",
+  "VERTEXPP": "2026-12-08",
   "ICICIPRULI": "2026-10-27",
   "ACESEPP": "2026-11-20",
   "SHIVAM-RE1": "2026-11-16",
   "ANIRITPP": "2026-12-07",
-  "CENTEXTPP": "2026-12-07",
-  "OLAPP": "2026-12-07",
+  "CENTEXTPP": "2026-12-08",
+  "OLAPP": "2026-12-08",
   "SUVID-RE": "2026-11-17",
   "PRAXIS-RE3": "2026-12-01",
-  "FRATELLIPP": "2026-12-07",
-  "INDRAYANIPP": "2026-12-07",
+  "FRATELLIPP": "2026-12-08",
+  "INDRAYANIPP": "2026-12-08",
   "SMLMAH-RE": "2026-12-07",
   "SHRADDHAPP": "2026-12-07",
-  "BONLON-RE": "2026-12-07",
+  "BONLON-RE": "2026-12-08",
   "ROML": "2026-12-07"
  },
  "last_shareholding_empty": 15,
  "last_shareholding_skipped": 0,
  "statements_failures": {
   "BAGMANE": {
-   "count": 7,
-   "last_on": "2026-11-24",
-   "retry_after": "2026-12-08",
+   "count": 8,
+   "last_on": "2026-12-08",
+   "retry_after": "2027-01-07",
    "note": "no statement source answered"
   },
   "DUMMYHEG": {
@@ -372,15 +374,15 @@
    "note": "no statement source answered"
   },
   "DUMMYINXGN": {
-   "count": 7,
-   "last_on": "2026-11-24",
-   "retry_after": "2026-12-08",
+   "count": 8,
+   "last_on": "2026-12-08",
+   "retry_after": "2027-01-07",
    "note": "no statement source answered"
   },
   "TEAM24": {
-   "count": 7,
-   "last_on": "2026-11-24",
-   "retry_after": "2026-12-08",
+   "count": 8,
+   "last_on": "2026-12-08",
+   "retry_after": "2027-01-07",
    "note": "no statement source answered"
   },
   "POWERIETF": {
@@ -2118,9 +2120,9 @@
    "note": "quote only, no results"
   },
   "RAJCC": {
-   "count": 1,
-   "last_on": "2026-12-07",
-   "retry_after": "2026-12-08",
+   "count": 2,
+   "last_on": "2026-12-08",
+   "retry_after": "2026-12-09",
    "note": "no statement source answered"
   },
   "08QPR": {
@@ -2128,6 +2130,18 @@
    "last_on": "2026-12-07",
    "retry_after": "2026-12-14",
    "note": "quote only, no results"
+  },
+  "SMT": {
+   "count": 1,
+   "last_on": "2026-12-08",
+   "retry_after": "2026-12-09",
+   "note": "no statement source answered"
+  },
+  "TONBO": {
+   "count": 1,
+   "last_on": "2026-12-08",
+   "retry_after": "2026-12-09",
+   "note": "no statement source answered"
   }
  },
  "shareholding_failures": {

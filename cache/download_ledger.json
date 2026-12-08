@@ -206,13 +206,13 @@
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-12-07T22:03Z",
-   "fails": 41,
+   "cooldown_until": "2026-12-08T05:54Z",
+   "fails": 42,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
-   "cooldown_until": "2026-12-07T22:03Z",
-   "fails": 81,
+   "cooldown_until": "2026-12-08T05:54Z",
+   "fails": 82,
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE results": {
@@ -237,13 +237,13 @@
   },
   "Yahoo BO": {
    "cooldown_until": "",
-   "fails": 0,
-   "last_error": ""
+   "fails": 1,
+   "last_error": "skipped after repeated failures in this run"
   },
   "Yahoo NS": {
    "cooldown_until": "",
-   "fails": 0,
-   "last_error": ""
+   "fails": 1,
+   "last_error": "skipped after repeated failures in this run"
   }
  },
  "stalls": {
@@ -257,7 +257,7 @@
   },
   "statements": {
    "cooldown_until": "",
-   "runs": 0
+   "runs": 1
   }
  },
  "unavailable": {
@@ -623,12 +623,12 @@
   },
   "statements:BAGMANE": {
    "kind": "statements",
-   "last_on": "2026-11-24",
+   "last_on": "2026-12-08",
    "note": "no statement source answered",
-   "retry_after": "2026-12-08",
+   "retry_after": "2027-01-07",
    "since": "2026-11-11",
    "ticker": "BAGMANE",
-   "tries": 6
+   "tries": 7
   },
   "statements:BANK10ADD": {
    "kind": "statements",
@@ -938,12 +938,12 @@
   },
   "statements:DUMMYINXGN": {
    "kind": "statements",
-   "last_on": "2026-11-24",
+   "last_on": "2026-12-08",
    "note": "no statement source answered",
-   "retry_after": "2026-12-08",
+   "retry_after": "2027-01-07",
    "since": "2026-11-11",
    "ticker": "DUMMYINXGN",
-   "tries": 6
+   "tries": 7
   },
   "statements:EBANK10": {
    "kind": "statements",
@@ -2414,12 +2414,12 @@
   },
   "statements:RAJCC": {
    "kind": "statements",
-   "last_on": "2026-12-07",
+   "last_on": "2026-12-08",
    "note": "no statement source answered",
-   "retry_after": "2026-12-08",
+   "retry_after": "2026-12-09",
    "since": "2026-12-07",
    "ticker": "RAJCC",
-   "tries": 1
+   "tries": 2
   },
   "statements:RAJVIR": {
    "kind": "statements",
@@ -2781,6 +2781,15 @@
    "ticker": "SMLMAH-RE",
    "tries": 2
   },
+  "statements:SMT": {
+   "kind": "statements",
+   "last_on": "2026-12-08",
+   "note": "no statement source answered",
+   "retry_after": "2026-12-09",
+   "since": "2026-12-08",
+   "ticker": "SMT",
+   "tries": 1
+  },
   "statements:SNXT30BEES": {
    "kind": "statements",
    "last_on": "2026-12-03",
@@ -2837,12 +2846,12 @@
   },
   "statements:TEAM24": {
    "kind": "statements",
-   "last_on": "2026-11-24",
+   "last_on": "2026-12-08",
    "note": "no statement source answered",
-   "retry_after": "2026-12-08",
+   "retry_after": "2027-01-07",
    "since": "2026-11-11",
    "ticker": "TEAM24",
-   "tries": 6
+   "tries": 7
   },
   "statements:TECH": {
    "kind": "statements",
@@ -2869,6 +2878,15 @@
    "retry_after": "2026-12-04",
    "since": "2026-11-27",
    "ticker": "THAKKERS",
+   "tries": 1
+  },
+  "statements:TONBO": {
+   "kind": "statements",
+   "last_on": "2026-12-08",
+   "note": "no statement source answered",
+   "retry_after": "2026-12-09",
+   "since": "2026-12-08",
+   "ticker": "TONBO",
    "tries": 1
   },
   "statements:TOP100CASE": {
