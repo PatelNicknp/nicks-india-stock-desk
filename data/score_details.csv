@@ -10527,22 +10527,6 @@ HINDWAREAP,Sentiment,Institutional 13F trend,0,zero,,,
 HINDWAREAP,Sentiment,Insider buys vs sells,,n/a,,,
 HINDWAREAP,Earnings,Latest earnings vs estimate,,n/a,,,
 HINDWAREAP,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-31.53,,
-HISARSP,Technical,Trend vs 20-day and 50-day,0,zero,,,
-HISARSP,Technical,Oscillator (RSI-14),0,zero,49.2,,
-HISARSP,Financials,Forward P/E (lower is better),,n/a,,6.531725528143434,
-HISARSP,Financials,Trailing P/E (lower is better),1,plus 1,5.508073196986006,6.531725528143434,1.0
-HISARSP,Financials,Price / sales (lower is better),-1,minus 1,0.4207282589888803,0.3883594098409337,1.0
-HISARSP,Financials,Debt / equity (lower is better),1,plus 1,0.12427596248193204,0.18979875986262273,1.0
-HISARSP,Financials,Price / free cash flow (lower is better),1,plus 1,9.353070094399609,11.788712465253562,1.0
-HISARSP,Financials,Revenue growth (higher is better),1,plus 1,-1.71,-0.05,-1.0
-HISARSP,Financials,EPS growth (higher is better),1,plus 1,12.88,2.95,-1.0
-HISARSP,Financials,Return on equity (higher is better),0,zero,12.19,12.35,1.0
-HISARSP,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-HISARSP,Sentiment,Analyst rating,,n/a,,,
-HISARSP,Sentiment,Institutional 13F trend,0,zero,,,
-HISARSP,Sentiment,Insider buys vs sells,,n/a,,,
-HISARSP,Earnings,Latest earnings vs estimate,,n/a,,,
-HISARSP,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-8.72,,
 JAGSNPHARM,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 JAGSNPHARM,Technical,Oscillator (RSI-14),0,zero,42.0,,
 JAGSNPHARM,Financials,Forward P/E (lower is better),,n/a,,75.26160488526311,
@@ -23967,6 +23951,22 @@ HINDADH,Sentiment,Institutional 13F trend,0,zero,,,
 HINDADH,Sentiment,Insider buys vs sells,,n/a,,,
 HINDADH,Earnings,Latest earnings vs estimate,,n/a,,,
 HINDADH,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,7.85,,
+HISARSP,Technical,Trend vs 20-day and 50-day,0,zero,,,
+HISARSP,Technical,Oscillator (RSI-14),0,zero,49.2,,
+HISARSP,Financials,Forward P/E (lower is better),,n/a,,,
+HISARSP,Financials,Trailing P/E (lower is better),,n/a,,,
+HISARSP,Financials,Price / sales (lower is better),-1,minus 1,0.42050038943380286,0.3883594098409337,1.0
+HISARSP,Financials,Debt / equity (lower is better),1,plus 1,0.12427596248193204,0.18979875986262273,1.0
+HISARSP,Financials,Price / free cash flow (lower is better),1,plus 1,9.348004402054292,11.788712465253562,1.0
+HISARSP,Financials,Revenue growth (higher is better),1,plus 1,-1.71,-0.05,-1.0
+HISARSP,Financials,EPS growth (higher is better),,n/a,,,
+HISARSP,Financials,Return on equity (higher is better),0,zero,12.19,12.35,1.0
+HISARSP,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+HISARSP,Sentiment,Analyst rating,,n/a,,,
+HISARSP,Sentiment,Institutional 13F trend,0,zero,,,
+HISARSP,Sentiment,Insider buys vs sells,,n/a,,,
+HISARSP,Earnings,Latest earnings vs estimate,,n/a,,,
+HISARSP,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-8.72,,
 HOTLSILV,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 HOTLSILV,Technical,Oscillator (RSI-14),0,zero,40.3,,
 HOTLSILV,Financials,Forward P/E (lower is better),,n/a,,,
@@ -51923,7 +51923,7 @@ ADHHATA,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 ADHHATA,Technical,Oscillator (RSI-14),-1,minus 1,21.7,,
 ADHHATA,Financials,Forward P/E (lower is better),,n/a,,,
 ADHHATA,Financials,Trailing P/E (lower is better),,n/a,,,
-ADHHATA,Financials,Price / sales (lower is better),-1,minus 1,5.001099016773407,1.8312902789431569,-1.0
+ADHHATA,Financials,Price / sales (lower is better),-1,minus 1,4.9729182677645625,1.8312902789431569,-1.0
 ADHHATA,Financials,Debt / equity (lower is better),1,plus 1,0.9323653334722124,1.746744746951908,-1.0
 ADHHATA,Financials,Price / free cash flow (lower is better),,n/a,,,
 ADHHATA,Financials,Revenue growth (higher is better),1,plus 1,-39.54,-22.62,-1.0
@@ -58146,7 +58146,7 @@ MAHESHWARI,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-8.83,,
 MANOMAY,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 MANOMAY,Technical,Oscillator (RSI-14),0,zero,59.0,,
 MANOMAY,Financials,Forward P/E (lower is better),,n/a,,19.05019443942881,
-MANOMAY,Financials,Trailing P/E (lower is better),-1,minus 1,24.883512544802866,19.05019443942881,-1.0
+MANOMAY,Financials,Trailing P/E (lower is better),-1,minus 1,24.883512544802866,19.05019443942881,0.0
 MANOMAY,Financials,Price / sales (lower is better),-1,minus 1,0.6743009337651258,0.4700702246238057,1.0
 MANOMAY,Financials,Debt / equity (lower is better),-1,minus 1,2.0343619214740074,1.9317529147150918,-1.0
 MANOMAY,Financials,Price / free cash flow (lower is better),,n/a,95.28331406466556,,-1.0
