@@ -1,6 +1,8 @@
 {
  "incomplete": {
   "statements": [
+   "CONSUMIETF",
+   "08AGG",
    "FMCGIETF",
    "FMCGADD",
    "FLEXIADD",
@@ -198,16 +200,14 @@
    "MONQ50",
    "MONIFTY500",
    "MON100",
-   "MOMOMENTUM",
-   "MOMMIDCAP",
-   "MOMENTUM50"
+   "MOMOMENTUM"
   ]
  },
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-12-09T02:59Z",
-   "fails": 44,
+   "cooldown_until": "2026-12-09T18:45Z",
+   "fails": 45,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
@@ -335,12 +335,12 @@
   },
   "statements:08AGG": {
    "kind": "statements",
-   "last_on": "2026-12-02",
+   "last_on": "2026-12-09",
    "note": "quote only, no results",
-   "retry_after": "2026-12-09",
+   "retry_after": "2026-12-16",
    "since": "2026-11-16",
    "ticker": "08AGG",
-   "tries": 3
+   "tries": 4
   },
   "statements:08GPG": {
    "kind": "statements",
@@ -830,12 +830,12 @@
   },
   "statements:CONSUMIETF": {
    "kind": "statements",
-   "last_on": "2026-12-02",
+   "last_on": "2026-12-09",
    "note": "quote only, no results",
-   "retry_after": "2026-12-09",
+   "retry_after": "2026-12-16",
    "since": "2026-11-16",
    "ticker": "CONSUMIETF",
-   "tries": 3
+   "tries": 4
   },
   "statements:CONTCHM": {
    "kind": "statements",

@@ -25,7 +25,7 @@
   "ORTEL": "2026-12-15",
   "ZODIAC": "2026-12-16",
   "SHIVAM-RE1": "2026-11-23",
-  "08AGG": "2026-12-09",
+  "08AGG": "2026-12-16",
   "08GPG": "2026-12-16",
   "08MPD": "2026-12-16",
   "11AGG": "2026-12-16",
@@ -67,7 +67,7 @@
   "COMMOIETF": "2026-12-16",
   "CONSUMAXIS": "2026-12-10",
   "CONSUMER": "2026-12-16",
-  "CONSUMIETF": "2026-12-09",
+  "CONSUMIETF": "2026-12-16",
   "CONTCHM": "2026-12-14",
   "CPSEETF": "2026-12-16",
   "DEFENCE": "2026-12-16",
@@ -317,8 +317,8 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-09T07:27Z",
- "last_statements_ok": 0,
+ "last_batch_at": "2026-12-09T12:58Z",
+ "last_statements_ok": 6,
  "last_statements_fail": 0,
  "last_shareholding_ok": 181,
  "last_shareholding_fail": 0,
@@ -352,7 +352,9 @@
   "SHRADDHAPP": "2026-12-09",
   "BONLON-RE": "2026-12-09",
   "ROML": "2026-12-07",
-  "MATANGI": "2026-12-09"
+  "MATANGI": "2026-12-09",
+  "MONOMARK": "2026-12-09",
+  "SWARA": "2026-12-09"
  },
  "last_shareholding_empty": 19,
  "last_shareholding_skipped": 0,
@@ -479,8 +481,8 @@
   },
   "08AGG": {
    "count": 0,
-   "last_on": "2026-12-02",
-   "retry_after": "2026-12-09",
+   "last_on": "2026-12-09",
+   "retry_after": "2026-12-16",
    "note": "quote only, no results"
   },
   "08GPG": {
@@ -731,8 +733,8 @@
   },
   "CONSUMIETF": {
    "count": 0,
-   "last_on": "2026-12-02",
-   "retry_after": "2026-12-09",
+   "last_on": "2026-12-09",
+   "retry_after": "2026-12-16",
    "note": "quote only, no results"
   },
   "CONTCHM": {
