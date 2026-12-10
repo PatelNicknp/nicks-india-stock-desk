@@ -1,6 +1,17 @@
 {
  "incomplete": {
   "statements": [
+   "ZMILGFIN",
+   "VIKASPROP",
+   "VALUEAXIS",
+   "VALUE",
+   "VAL30IETF",
+   "ITBETA",
+   "NEXT30ADD",
+   "LICNFNHGP",
+   "DATIWARE",
+   "ENEXT50",
+   "HEGRAPHITE",
    "TPINDIA",
    "TOP20",
    "TOP15IETF",
@@ -189,36 +200,25 @@
    "ENERGY",
    "ECAPINSURE",
    "DIVIDEND",
-   "DEFENCE",
-   "CPSEETF",
-   "CONSUMER",
-   "COMMOIETF",
-   "BSLSENETFG",
-   "BSLNIFTY",
-   "BSE500IETF",
-   "BFSI",
-   "BBNPNBETF",
-   "BANKPSU",
-   "BANKNIFTY1",
-   "BANKIETF"
+   "DEFENCE"
   ]
  },
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-12-10T09:45Z",
-   "fails": 47,
+   "cooldown_until": "2026-12-11T01:39Z",
+   "fails": 48,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
-   "cooldown_until": "2026-12-10T11:37Z",
-   "fails": 89,
+   "cooldown_until": "2026-12-11T01:39Z",
+   "fails": 90,
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE results": {
-   "cooldown_until": "2026-12-09T02:59Z",
-   "fails": 8,
-   "last_error": "skipped after repeated failures in this run"
+   "cooldown_until": "",
+   "fails": 0,
+   "last_error": ""
   },
   "NSE shareholding": {
    "cooldown_until": "",
@@ -866,12 +866,12 @@
   },
   "statements:DATIWARE": {
    "kind": "statements",
-   "last_on": "2026-12-03",
+   "last_on": "2026-12-11",
    "note": "quote only, no results",
-   "retry_after": "2026-12-10",
+   "retry_after": "2026-12-18",
    "since": "2026-11-17",
    "ticker": "DATIWARE",
-   "tries": 3
+   "tries": 4
   },
   "statements:DEFENCE": {
    "kind": "statements",
@@ -974,12 +974,12 @@
   },
   "statements:ENEXT50": {
    "kind": "statements",
-   "last_on": "2026-12-02",
+   "last_on": "2026-12-11",
    "note": "quote only, no results",
-   "retry_after": "2026-12-09",
+   "retry_after": "2026-12-18",
    "since": "2026-11-16",
    "ticker": "ENEXT50",
-   "tries": 3
+   "tries": 4
   },
   "statements:EQUAL200": {
    "kind": "statements",
@@ -1043,6 +1043,15 @@
    "since": "2026-11-16",
    "ticker": "EVINDIA",
    "tries": 4
+  },
+  "statements:EVONILEPP": {
+   "kind": "statements",
+   "last_on": "2026-12-11",
+   "note": "no statement source answered",
+   "retry_after": "2026-12-12",
+   "since": "2026-12-11",
+   "ticker": "EVONILEPP",
+   "tries": 1
   },
   "statements:FINIETF": {
    "kind": "statements",
@@ -1361,12 +1370,12 @@
   },
   "statements:HEGRAPHITE": {
    "kind": "statements",
-   "last_on": "2026-12-04",
+   "last_on": "2026-12-11",
    "note": "quote only, no results",
-   "retry_after": "2026-12-11",
+   "retry_after": "2026-12-18",
    "since": "2026-12-04",
    "ticker": "HEGRAPHITE",
-   "tries": 1
+   "tries": 2
   },
   "statements:HFTSEINDIA": {
    "kind": "statements",
@@ -1421,6 +1430,15 @@
    "since": "2026-11-16",
    "ticker": "IL&FSTRANS",
    "tries": 5
+  },
+  "statements:INDINFRA": {
+   "kind": "statements",
+   "last_on": "2026-12-11",
+   "note": "no statement source answered",
+   "retry_after": "2026-12-12",
+   "since": "2026-12-11",
+   "ticker": "INDINFRA",
+   "tries": 1
   },
   "statements:INFRA": {
    "kind": "statements",
@@ -1514,12 +1532,12 @@
   },
   "statements:ITBETA": {
    "kind": "statements",
-   "last_on": "2026-12-04",
+   "last_on": "2026-12-11",
    "note": "quote only, no results",
-   "retry_after": "2026-12-11",
+   "retry_after": "2026-12-18",
    "since": "2026-11-16",
    "ticker": "ITBETA",
-   "tries": 3
+   "tries": 4
   },
   "statements:ITETF": {
    "kind": "statements",
@@ -1631,12 +1649,12 @@
   },
   "statements:LICNFNHGP": {
    "kind": "statements",
-   "last_on": "2026-12-03",
+   "last_on": "2026-12-11",
    "note": "quote only, no results",
-   "retry_after": "2026-12-10",
+   "retry_after": "2026-12-18",
    "since": "2026-11-16",
    "ticker": "LICNFNHGP",
-   "tries": 3
+   "tries": 4
   },
   "statements:LICNMID100": {
    "kind": "statements",
@@ -2045,12 +2063,12 @@
   },
   "statements:NEXT30ADD": {
    "kind": "statements",
-   "last_on": "2026-12-03",
+   "last_on": "2026-12-11",
    "note": "quote only, no results",
-   "retry_after": "2026-12-10",
+   "retry_after": "2026-12-18",
    "since": "2026-11-16",
    "ticker": "NEXT30ADD",
-   "tries": 3
+   "tries": 4
   },
   "statements:NEXT50": {
    "kind": "statements",
@@ -2909,48 +2927,48 @@
   },
   "statements:VAL30IETF": {
    "kind": "statements",
-   "last_on": "2026-12-04",
+   "last_on": "2026-12-11",
    "note": "quote only, no results",
-   "retry_after": "2026-12-11",
+   "retry_after": "2026-12-18",
    "since": "2026-11-17",
    "ticker": "VAL30IETF",
-   "tries": 3
+   "tries": 4
   },
   "statements:VALUE": {
    "kind": "statements",
-   "last_on": "2026-12-04",
+   "last_on": "2026-12-11",
    "note": "quote only, no results",
-   "retry_after": "2026-12-11",
+   "retry_after": "2026-12-18",
    "since": "2026-11-17",
    "ticker": "VALUE",
-   "tries": 3
+   "tries": 4
   },
   "statements:VALUEAXIS": {
    "kind": "statements",
-   "last_on": "2026-12-04",
+   "last_on": "2026-12-11",
    "note": "quote only, no results",
-   "retry_after": "2026-12-11",
+   "retry_after": "2026-12-18",
    "since": "2026-11-17",
    "ticker": "VALUEAXIS",
-   "tries": 3
+   "tries": 4
   },
   "statements:VIKASPROP": {
    "kind": "statements",
-   "last_on": "2026-12-04",
+   "last_on": "2026-12-11",
    "note": "quote only, no results",
-   "retry_after": "2026-12-11",
+   "retry_after": "2026-12-18",
    "since": "2026-11-17",
    "ticker": "VIKASPROP",
-   "tries": 3
+   "tries": 4
   },
   "statements:ZMILGFIN": {
    "kind": "statements",
-   "last_on": "2026-12-04",
+   "last_on": "2026-12-11",
    "note": "quote only, no results",
-   "retry_after": "2026-12-11",
+   "retry_after": "2026-12-18",
    "since": "2026-11-17",
    "ticker": "ZMILGFIN",
-   "tries": 3
+   "tries": 4
   },
   "statements:ZODIAC": {
    "kind": "statements",

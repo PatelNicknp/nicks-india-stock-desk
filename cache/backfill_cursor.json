@@ -76,7 +76,7 @@
   "ELMDIV": "2026-12-17",
   "ENERGY": "2026-12-16",
   "ENERGYAXIS": "2026-12-16",
-  "ENEXT50": "2026-12-09",
+  "ENEXT50": "2026-12-18",
   "EQUAL200": "2026-12-16",
   "EQUAL50": "2026-12-17",
   "EQUAL50ADD": "2026-12-16",
@@ -127,7 +127,7 @@
   "ITADD": "2026-12-17",
   "ITAXIS": "2026-12-17",
   "ITBEES": "2026-12-17",
-  "ITBETA": "2026-12-11",
+  "ITBETA": "2026-12-18",
   "ITETF": "2026-12-17",
   "ITIETF": "2026-12-17",
   "IVZSENSEX": "2026-12-17",
@@ -135,7 +135,7 @@
   "KIMIABL": "2026-12-17",
   "LARGEMID50": "2026-12-17",
   "LICNETFN50": "2026-12-17",
-  "LICNFNHGP": "2026-12-10",
+  "LICNFNHGP": "2026-12-18",
   "LICNMID100": "2026-12-17",
   "LOWVOLIETF": "2026-12-17",
   "MAFANG": "2026-12-17",
@@ -178,7 +178,7 @@
   "MSCI360": "2026-12-17",
   "MULTICAP": "2026-12-17",
   "NETF": "2026-12-17",
-  "NEXT30ADD": "2026-12-10",
+  "NEXT30ADD": "2026-12-18",
   "NEXT50": "2026-12-17",
   "NEXT50ADD": "2026-12-17",
   "NEXT50BETA": "2026-12-17",
@@ -255,16 +255,16 @@
   "TOP15IETF": "2026-12-17",
   "TOP20": "2026-12-17",
   "TPINDIA": "2026-12-17",
-  "VAL30IETF": "2026-12-11",
-  "VALUE": "2026-12-11",
-  "VALUEAXIS": "2026-12-11",
-  "VIKASPROP": "2026-12-11",
-  "ZMILGFIN": "2026-12-11",
+  "VAL30IETF": "2026-12-18",
+  "VALUE": "2026-12-18",
+  "VALUEAXIS": "2026-12-18",
+  "VIKASPROP": "2026-12-18",
+  "ZMILGFIN": "2026-12-18",
   "BIRLATOTAL": "2026-12-17",
   "LICNETFSEN": "2026-12-17",
   "MSCIADD": "2026-12-14",
   "SBIDEFETF": "2026-12-17",
-  "DATIWARE": "2026-12-10",
+  "DATIWARE": "2026-12-18",
   "EBANK10": "2026-12-17",
   "JAYTEX": "2026-11-24",
   "PHARMAIETF": "2026-12-17",
@@ -293,10 +293,12 @@
   "RAIDEEPIND": "2026-12-10",
   "TSIFRG": "2026-12-10",
   "IGLFXPL-B": "2026-12-10",
-  "HEGRAPHITE": "2026-12-11",
+  "HEGRAPHITE": "2026-12-18",
   "ABCAP": "2026-12-13",
   "RAJCC": "2026-12-09",
-  "08QPR": "2026-12-14"
+  "08QPR": "2026-12-14",
+  "EVONILEPP": "2026-12-12",
+  "INDINFRA": "2026-12-12"
  },
  "shareholding_retry_after": {
   "08AGG": "2026-10-27",
@@ -317,43 +319,44 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-10T11:05Z",
- "last_statements_ok": 0,
- "last_statements_fail": 0,
- "last_shareholding_ok": 184,
+ "last_batch_at": "2026-12-10T19:55Z",
+ "last_statements_ok": 58,
+ "last_statements_fail": 2,
+ "last_shareholding_ok": 183,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
-  "BIRET": "2026-12-10",
-  "EMBASSY": "2026-12-10",
-  "BAGMANE": "2026-12-10",
+  "BIRET": "2026-12-11",
+  "EMBASSY": "2026-12-11",
+  "BAGMANE": "2026-12-11",
   "DUMMYHEG": "2026-11-27",
   "DUMMYINGL1": "2026-11-04",
   "DUMMYINGL2": "2026-11-04",
-  "DUMMYINXGN": "2026-12-10",
+  "DUMMYINXGN": "2026-12-11",
   "OLAELEC-RE": "2026-10-27",
-  "APLABPP": "2026-12-10",
-  "ATLPP": "2026-12-10",
-  "GSAILPP": "2026-12-10",
-  "JAYKAYPP": "2026-12-10",
-  "QDLCCPS": "2026-12-10",
-  "SURAJINDPP": "2026-12-10",
-  "VERTEXPP": "2026-12-10",
+  "APLABPP": "2026-12-11",
+  "ATLPP": "2026-12-11",
+  "GSAILPP": "2026-12-11",
+  "JAYKAYPP": "2026-12-11",
+  "QDLCCPS": "2026-12-11",
+  "SURAJINDPP": "2026-12-11",
+  "VERTEXPP": "2026-12-11",
   "ICICIPRULI": "2026-10-27",
   "ACESEPP": "2026-11-20",
   "SHIVAM-RE1": "2026-11-16",
-  "ANIRITPP": "2026-12-09",
+  "ANIRITPP": "2026-12-11",
   "CENTEXTPP": "2026-12-10",
-  "OLAPP": "2026-12-10",
+  "OLAPP": "2026-12-11",
   "SUVID-RE": "2026-11-17",
   "PRAXIS-RE3": "2026-12-01",
-  "FRATELLIPP": "2026-12-10",
+  "FRATELLIPP": "2026-12-11",
   "INDRAYANIPP": "2026-12-09",
   "SMLMAH-RE": "2026-12-07",
-  "SHRADDHAPP": "2026-12-10",
-  "BONLON-RE": "2026-12-10",
-  "ROML": "2026-12-07"
+  "SHRADDHAPP": "2026-12-11",
+  "BONLON-RE": "2026-12-11",
+  "ROML": "2026-12-07",
+  "EVONILEPP": "2026-12-11"
  },
- "last_shareholding_empty": 16,
+ "last_shareholding_empty": 17,
  "last_shareholding_skipped": 0,
  "statements_failures": {
   "BAGMANE": {
@@ -784,8 +787,8 @@
   },
   "ENEXT50": {
    "count": 0,
-   "last_on": "2026-12-02",
-   "retry_after": "2026-12-09",
+   "last_on": "2026-12-11",
+   "retry_after": "2026-12-18",
    "note": "quote only, no results"
   },
   "EQUAL200": {
@@ -1090,8 +1093,8 @@
   },
   "ITBETA": {
    "count": 0,
-   "last_on": "2026-12-04",
-   "retry_after": "2026-12-11",
+   "last_on": "2026-12-11",
+   "retry_after": "2026-12-18",
    "note": "quote only, no results"
   },
   "ITETF": {
@@ -1138,8 +1141,8 @@
   },
   "LICNFNHGP": {
    "count": 0,
-   "last_on": "2026-12-03",
-   "retry_after": "2026-12-10",
+   "last_on": "2026-12-11",
+   "retry_after": "2026-12-18",
    "note": "quote only, no results"
   },
   "LICNMID100": {
@@ -1396,8 +1399,8 @@
   },
   "NEXT30ADD": {
    "count": 0,
-   "last_on": "2026-12-03",
-   "retry_after": "2026-12-10",
+   "last_on": "2026-12-11",
+   "retry_after": "2026-12-18",
    "note": "quote only, no results"
   },
   "NEXT50": {
@@ -1858,32 +1861,32 @@
   },
   "VAL30IETF": {
    "count": 0,
-   "last_on": "2026-12-04",
-   "retry_after": "2026-12-11",
+   "last_on": "2026-12-11",
+   "retry_after": "2026-12-18",
    "note": "quote only, no results"
   },
   "VALUE": {
    "count": 0,
-   "last_on": "2026-12-04",
-   "retry_after": "2026-12-11",
+   "last_on": "2026-12-11",
+   "retry_after": "2026-12-18",
    "note": "quote only, no results"
   },
   "VALUEAXIS": {
    "count": 0,
-   "last_on": "2026-12-04",
-   "retry_after": "2026-12-11",
+   "last_on": "2026-12-11",
+   "retry_after": "2026-12-18",
    "note": "quote only, no results"
   },
   "VIKASPROP": {
    "count": 0,
-   "last_on": "2026-12-04",
-   "retry_after": "2026-12-11",
+   "last_on": "2026-12-11",
+   "retry_after": "2026-12-18",
    "note": "quote only, no results"
   },
   "ZMILGFIN": {
    "count": 0,
-   "last_on": "2026-12-04",
-   "retry_after": "2026-12-11",
+   "last_on": "2026-12-11",
+   "retry_after": "2026-12-18",
    "note": "quote only, no results"
   },
   "BIRLATOTAL": {
@@ -1912,8 +1915,8 @@
   },
   "DATIWARE": {
    "count": 0,
-   "last_on": "2026-12-03",
-   "retry_after": "2026-12-10",
+   "last_on": "2026-12-11",
+   "retry_after": "2026-12-18",
    "note": "quote only, no results"
   },
   "EBANK10": {
@@ -2086,8 +2089,8 @@
   },
   "HEGRAPHITE": {
    "count": 0,
-   "last_on": "2026-12-04",
-   "retry_after": "2026-12-11",
+   "last_on": "2026-12-11",
+   "retry_after": "2026-12-18",
    "note": "quote only, no results"
   },
   "ABCAP": {
@@ -2107,6 +2110,18 @@
    "last_on": "2026-12-07",
    "retry_after": "2026-12-14",
    "note": "quote only, no results"
+  },
+  "EVONILEPP": {
+   "count": 1,
+   "last_on": "2026-12-11",
+   "retry_after": "2026-12-12",
+   "note": "no statement source answered"
+  },
+  "INDINFRA": {
+   "count": 1,
+   "last_on": "2026-12-11",
+   "retry_after": "2026-12-12",
+   "note": "no statement source answered"
   }
  },
  "shareholding_failures": {
