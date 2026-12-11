@@ -242,8 +242,8 @@
   },
   "Yahoo NS": {
    "cooldown_until": "",
-   "fails": 0,
-   "last_error": ""
+   "fails": 1,
+   "last_error": "skipped after repeated failures in this run"
   }
  },
  "stalls": {
@@ -1046,12 +1046,12 @@
   },
   "statements:EVONILEPP": {
    "kind": "statements",
-   "last_on": "2026-12-11",
+   "last_on": "2026-12-12",
    "note": "no statement source answered",
-   "retry_after": "2026-12-12",
+   "retry_after": "2026-12-13",
    "since": "2026-12-11",
    "ticker": "EVONILEPP",
-   "tries": 1
+   "tries": 2
   },
   "statements:FINIETF": {
    "kind": "statements",
@@ -1433,12 +1433,12 @@
   },
   "statements:INDINFRA": {
    "kind": "statements",
-   "last_on": "2026-12-11",
+   "last_on": "2026-12-12",
    "note": "no statement source answered",
-   "retry_after": "2026-12-12",
+   "retry_after": "2026-12-13",
    "since": "2026-12-11",
    "ticker": "INDINFRA",
-   "tries": 1
+   "tries": 2
   },
   "statements:INFRA": {
    "kind": "statements",
@@ -2963,12 +2963,12 @@
   },
   "statements:WEAGRO": {
    "kind": "statements",
-   "last_on": "2026-12-11",
+   "last_on": "2026-12-12",
    "note": "no statement source answered",
-   "retry_after": "2026-12-12",
+   "retry_after": "2026-12-13",
    "since": "2026-12-11",
    "ticker": "WEAGRO",
-   "tries": 1
+   "tries": 2
   },
   "statements:ZMILGFIN": {
    "kind": "statements",
