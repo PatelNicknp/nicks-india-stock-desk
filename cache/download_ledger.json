@@ -1,6 +1,9 @@
 {
  "incomplete": {
   "statements": [
+   "HDFCLOWVOL",
+   "MOQUALITY",
+   "BNKETFAXIS",
    "ZMILGFIN",
    "VIKASPROP",
    "VALUEAXIS",
@@ -197,22 +200,19 @@
    "EQUAL50ADD",
    "EQUAL200",
    "ENERGYAXIS",
-   "ENERGY",
-   "ECAPINSURE",
-   "DIVIDEND",
-   "DEFENCE"
+   "ENERGY"
   ]
  },
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-12-11T01:39Z",
-   "fails": 48,
+   "cooldown_until": "2026-12-11T23:15Z",
+   "fails": 49,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
-   "cooldown_until": "2026-12-11T15:52Z",
-   "fails": 92,
+   "cooldown_until": "2026-12-11T23:15Z",
+   "fails": 93,
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE results": {
@@ -749,12 +749,12 @@
   },
   "statements:BNKETFAXIS": {
    "kind": "statements",
-   "last_on": "2026-12-03",
+   "last_on": "2026-12-11",
    "note": "quote only, no results",
-   "retry_after": "2026-12-10",
+   "retry_after": "2026-12-18",
    "since": "2026-11-18",
    "ticker": "BNKETFAXIS",
-   "tries": 3
+   "tries": 4
   },
   "statements:BONLON-RE": {
    "kind": "statements",
@@ -1190,12 +1190,12 @@
   },
   "statements:HDFCLOWVOL": {
    "kind": "statements",
-   "last_on": "2026-12-04",
+   "last_on": "2026-12-11",
    "note": "quote only, no results",
-   "retry_after": "2026-12-11",
+   "retry_after": "2026-12-18",
    "since": "2026-11-16",
    "ticker": "HDFCLOWVOL",
-   "tries": 3
+   "tries": 4
   },
   "statements:HDFCMID150": {
    "kind": "statements",
@@ -1982,12 +1982,12 @@
   },
   "statements:MOQUALITY": {
    "kind": "statements",
-   "last_on": "2026-12-03",
+   "last_on": "2026-12-11",
    "note": "quote only, no results",
-   "retry_after": "2026-12-10",
+   "retry_after": "2026-12-18",
    "since": "2026-11-16",
    "ticker": "MOQUALITY",
-   "tries": 3
+   "tries": 4
   },
   "statements:MOREALTY": {
    "kind": "statements",
@@ -2960,6 +2960,15 @@
    "since": "2026-11-17",
    "ticker": "VIKASPROP",
    "tries": 4
+  },
+  "statements:WEAGRO": {
+   "kind": "statements",
+   "last_on": "2026-12-11",
+   "note": "no statement source answered",
+   "retry_after": "2026-12-12",
+   "since": "2026-12-11",
+   "ticker": "WEAGRO",
+   "tries": 1
   },
   "statements:ZMILGFIN": {
    "kind": "statements",
