@@ -1,6 +1,9 @@
 {
  "incomplete": {
   "statements": [
+   "POWERIETF",
+   "ABCAP",
+   "FOODLINK",
    "HDFCLOWVOL",
    "MOQUALITY",
    "BNKETFAXIS",
@@ -197,22 +200,19 @@
    "EVIETF",
    "ESG",
    "ESENSEX",
-   "EQUAL50ADD",
-   "EQUAL200",
-   "ENERGYAXIS",
-   "ENERGY"
+   "EQUAL50ADD"
   ]
  },
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-12-11T23:15Z",
-   "fails": 49,
+   "cooldown_until": "2026-12-13T00:56Z",
+   "fails": 50,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
-   "cooldown_until": "2026-12-12T17:33Z",
-   "fails": 95,
+   "cooldown_until": "2026-12-13T00:56Z",
+   "fails": 96,
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE results": {
@@ -242,8 +242,8 @@
   },
   "Yahoo NS": {
    "cooldown_until": "",
-   "fails": 1,
-   "last_error": "skipped after repeated failures in this run"
+   "fails": 0,
+   "last_error": ""
   }
  },
  "stalls": {
@@ -479,12 +479,12 @@
   },
   "statements:ABCAP": {
    "kind": "statements",
-   "last_on": "2026-12-06",
+   "last_on": "2026-12-13",
    "note": "quote only, no results",
-   "retry_after": "2026-12-13",
+   "retry_after": "2026-12-20",
    "since": "2026-12-04",
    "ticker": "ABCAP",
-   "tries": 3
+   "tries": 4
   },
   "statements:ABSL10BANK": {
    "kind": "statements",
@@ -1044,15 +1044,6 @@
    "ticker": "EVINDIA",
    "tries": 4
   },
-  "statements:EVONILEPP": {
-   "kind": "statements",
-   "last_on": "2026-12-12",
-   "note": "no statement source answered",
-   "retry_after": "2026-12-13",
-   "since": "2026-12-11",
-   "ticker": "EVONILEPP",
-   "tries": 2
-  },
   "statements:FINIETF": {
    "kind": "statements",
    "last_on": "2026-12-09",
@@ -1091,12 +1082,12 @@
   },
   "statements:FOODLINK": {
    "kind": "statements",
-   "last_on": "2026-12-06",
+   "last_on": "2026-12-13",
    "note": "quote only, no results",
-   "retry_after": "2026-12-13",
+   "retry_after": "2026-12-20",
    "since": "2026-12-03",
    "ticker": "FOODLINK",
-   "tries": 4
+   "tries": 5
   },
   "statements:FRONTCORP": {
    "kind": "statements",
@@ -1433,12 +1424,12 @@
   },
   "statements:INDINFRA": {
    "kind": "statements",
-   "last_on": "2026-12-12",
+   "last_on": "2026-12-13",
    "note": "no statement source answered",
-   "retry_after": "2026-12-13",
+   "retry_after": "2026-12-14",
    "since": "2026-12-11",
    "ticker": "INDINFRA",
-   "tries": 2
+   "tries": 3
   },
   "statements:INFRA": {
    "kind": "statements",
@@ -2306,12 +2297,12 @@
   },
   "statements:POWERIETF": {
    "kind": "statements",
-   "last_on": "2026-12-06",
+   "last_on": "2026-12-13",
    "note": "quote only, no results",
-   "retry_after": "2026-12-13",
+   "retry_after": "2026-12-20",
    "since": "2026-11-11",
    "ticker": "POWERIETF",
-   "tries": 8
+   "tries": 9
   },
   "statements:PRAXIS-RE3": {
    "kind": "statements",
@@ -2960,15 +2951,6 @@
    "since": "2026-11-17",
    "ticker": "VIKASPROP",
    "tries": 4
-  },
-  "statements:WEAGRO": {
-   "kind": "statements",
-   "last_on": "2026-12-12",
-   "note": "no statement source answered",
-   "retry_after": "2026-12-13",
-   "since": "2026-12-11",
-   "ticker": "WEAGRO",
-   "tries": 2
   },
   "statements:ZMILGFIN": {
    "kind": "statements",
