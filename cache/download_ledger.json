@@ -1,6 +1,8 @@
 {
  "incomplete": {
   "statements": [
+   "AARNAV",
+   "TCC",
    "ARTEMISMED",
    "INDINFRA",
    "POWERIETF",
@@ -198,9 +200,7 @@
    "FMCGADD",
    "FLEXIADD",
    "FINIETF",
-   "EVINDIA",
-   "EVIETF",
-   "ESG"
+   "EVINDIA"
   ]
  },
  "needs_person": {},
@@ -470,12 +470,12 @@
   },
   "statements:AARNAV": {
    "kind": "statements",
-   "last_on": "2026-12-07",
+   "last_on": "2026-12-14",
    "note": "quote only, no results",
-   "retry_after": "2026-12-14",
+   "retry_after": "2026-12-21",
    "since": "2026-11-16",
    "ticker": "AARNAV",
-   "tries": 4
+   "tries": 5
   },
   "statements:ABCAP": {
    "kind": "statements",
@@ -2810,12 +2810,12 @@
   },
   "statements:TCC": {
    "kind": "statements",
-   "last_on": "2026-12-07",
+   "last_on": "2026-12-14",
    "note": "quote only, no results",
-   "retry_after": "2026-12-14",
+   "retry_after": "2026-12-21",
    "since": "2026-11-16",
    "ticker": "TCC",
-   "tries": 4
+   "tries": 5
   },
   "statements:TEAM24": {
    "kind": "statements",
