@@ -21,8 +21,8 @@
   "GOLDENTOBC": "2026-12-21",
   "GUJRAFFIA": "2026-12-16",
   "IL&FSTRANS": "2026-12-16",
-  "LAKPRE": "2026-12-15",
-  "ORTEL": "2026-12-15",
+  "LAKPRE": "2026-12-22",
+  "ORTEL": "2026-12-22",
   "ZODIAC": "2026-12-16",
   "SHIVAM-RE1": "2026-11-23",
   "08AGG": "2026-12-16",
@@ -202,7 +202,7 @@
   "OILIETF": "2026-12-17",
   "OIVL": "2026-12-17",
   "ORIENTTR": "2026-12-17",
-  "RAJVIR": "2026-12-15",
+  "RAJVIR": "2026-12-22",
   "11QPR": "2026-12-03",
   "ABSLMSCIN": "2026-12-16",
   "KLIFESTYL": "2026-12-21",
@@ -277,7 +277,7 @@
   "TSIFDG": "2026-12-21",
   "IDFSENSEXE": "2026-12-17",
   "FRONTCORP": "2026-12-21",
-  "LOWVOL": "2026-12-15",
+  "LOWVOL": "2026-12-22",
   "BNKETFAXIS": "2026-12-18",
   "NATPLY": "2026-12-17",
   "ISIFHLSG": "2026-11-26",
@@ -294,10 +294,10 @@
   "IGLFXPL-B": "2026-12-10",
   "HEGRAPHITE": "2026-12-18",
   "ABCAP": "2026-12-20",
-  "RAJCC": "2026-12-09",
   "08QPR": "2026-12-14",
   "INDINFRA": "2026-12-21",
-  "MIHIKAPP": "2026-12-15"
+  "MIHIKAPP": "2026-12-16",
+  "MATANGI": "2026-12-22"
  },
  "shareholding_retry_after": {
   "08AGG": "2026-10-27",
@@ -318,44 +318,44 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-14T14:04Z",
- "last_statements_ok": 57,
+ "last_batch_at": "2026-12-14T22:05Z",
+ "last_statements_ok": 78,
  "last_statements_fail": 1,
  "last_shareholding_ok": 182,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
-  "BIRET": "2026-12-14",
-  "EMBASSY": "2026-12-14",
-  "BAGMANE": "2026-12-14",
+  "BIRET": "2026-12-15",
+  "EMBASSY": "2026-12-15",
+  "BAGMANE": "2026-12-15",
   "DUMMYHEG": "2026-11-27",
   "DUMMYINGL1": "2026-11-04",
   "DUMMYINGL2": "2026-11-04",
-  "DUMMYINXGN": "2026-12-14",
+  "DUMMYINXGN": "2026-12-15",
   "OLAELEC-RE": "2026-10-27",
-  "APLABPP": "2026-12-14",
-  "ATLPP": "2026-12-14",
-  "GSAILPP": "2026-12-14",
-  "JAYKAYPP": "2026-12-14",
+  "APLABPP": "2026-12-15",
+  "ATLPP": "2026-12-15",
+  "GSAILPP": "2026-12-15",
+  "JAYKAYPP": "2026-12-15",
   "QDLCCPS": "2026-12-11",
-  "SURAJINDPP": "2026-12-14",
-  "VERTEXPP": "2026-12-14",
+  "SURAJINDPP": "2026-12-15",
+  "VERTEXPP": "2026-12-15",
   "ICICIPRULI": "2026-10-27",
   "ACESEPP": "2026-11-20",
   "SHIVAM-RE1": "2026-11-16",
   "ANIRITPP": "2026-12-11",
-  "CENTEXTPP": "2026-12-14",
-  "OLAPP": "2026-12-14",
+  "CENTEXTPP": "2026-12-15",
+  "OLAPP": "2026-12-15",
   "SUVID-RE": "2026-11-17",
   "PRAXIS-RE3": "2026-12-01",
-  "FRATELLIPP": "2026-12-14",
-  "INDRAYANIPP": "2026-12-14",
+  "FRATELLIPP": "2026-12-15",
+  "INDRAYANIPP": "2026-12-15",
   "SMLMAH-RE": "2026-12-07",
-  "SHRADDHAPP": "2026-12-14",
+  "SHRADDHAPP": "2026-12-15",
   "BONLON-RE": "2026-12-11",
   "ROML": "2026-12-07",
-  "EVONILEPP": "2026-12-14",
-  "GUJVICTORY": "2026-12-14",
-  "MIHIKAPP": "2026-12-14"
+  "EVONILEPP": "2026-12-15",
+  "GUJVICTORY": "2026-12-15",
+  "MIHIKAPP": "2026-12-15"
  },
  "last_shareholding_empty": 18,
  "last_shareholding_skipped": 0,
@@ -458,14 +458,14 @@
   },
   "LAKPRE": {
    "count": 0,
-   "last_on": "2026-12-08",
-   "retry_after": "2026-12-15",
+   "last_on": "2026-12-15",
+   "retry_after": "2026-12-22",
    "note": "quote only, no results"
   },
   "ORTEL": {
    "count": 0,
-   "last_on": "2026-12-08",
-   "retry_after": "2026-12-15",
+   "last_on": "2026-12-15",
+   "retry_after": "2026-12-22",
    "note": "quote only, no results"
   },
   "ZODIAC": {
@@ -1544,8 +1544,8 @@
   },
   "RAJVIR": {
    "count": 0,
-   "last_on": "2026-12-08",
-   "retry_after": "2026-12-15",
+   "last_on": "2026-12-15",
+   "retry_after": "2026-12-22",
    "note": "quote only, no results"
   },
   "11QPR": {
@@ -1994,8 +1994,8 @@
   },
   "LOWVOL": {
    "count": 0,
-   "last_on": "2026-12-08",
-   "retry_after": "2026-12-15",
+   "last_on": "2026-12-15",
+   "retry_after": "2026-12-22",
    "note": "quote only, no results"
   },
   "BNKETFAXIS": {
@@ -2094,12 +2094,6 @@
    "retry_after": "2026-12-20",
    "note": "quote only, no results"
   },
-  "RAJCC": {
-   "count": 2,
-   "last_on": "2026-12-08",
-   "retry_after": "2026-12-09",
-   "note": "no statement source answered"
-  },
   "08QPR": {
    "count": 0,
    "last_on": "2026-12-07",
@@ -2113,10 +2107,16 @@
    "note": "quote only, no results"
   },
   "MIHIKAPP": {
-   "count": 1,
-   "last_on": "2026-12-14",
-   "retry_after": "2026-12-15",
+   "count": 2,
+   "last_on": "2026-12-15",
+   "retry_after": "2026-12-16",
    "note": "no statement source answered"
+  },
+  "MATANGI": {
+   "count": 0,
+   "last_on": "2026-12-15",
+   "retry_after": "2026-12-22",
+   "note": "quote only, no results"
   }
  },
  "shareholding_failures": {
