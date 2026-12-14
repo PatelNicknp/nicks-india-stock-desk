@@ -1,6 +1,8 @@
 {
  "incomplete": {
   "statements": [
+   "ELCIDIN",
+   "DISAQ",
    "AARNAV",
    "TCC",
    "ARTEMISMED",
@@ -198,21 +200,19 @@
    "08AGG",
    "FMCGIETF",
    "FMCGADD",
-   "FLEXIADD",
-   "FINIETF",
-   "EVINDIA"
+   "FLEXIADD"
   ]
  },
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-12-14T05:44Z",
-   "fails": 51,
+   "cooldown_until": "2026-12-14T14:04Z",
+   "fails": 52,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
-   "cooldown_until": "2026-12-14T05:44Z",
-   "fails": 99,
+   "cooldown_until": "2026-12-14T14:04Z",
+   "fails": 100,
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE results": {
@@ -884,12 +884,12 @@
   },
   "statements:DISAQ": {
    "kind": "statements",
-   "last_on": "2026-12-07",
+   "last_on": "2026-12-14",
    "note": "quote only, no results",
-   "retry_after": "2026-12-14",
+   "retry_after": "2026-12-21",
    "since": "2026-11-16",
    "ticker": "DISAQ",
-   "tries": 4
+   "tries": 5
   },
   "statements:DIVIDEND": {
    "kind": "statements",
@@ -938,12 +938,12 @@
   },
   "statements:ELCIDIN": {
    "kind": "statements",
-   "last_on": "2026-12-07",
+   "last_on": "2026-12-14",
    "note": "quote only, no results",
-   "retry_after": "2026-12-14",
+   "retry_after": "2026-12-21",
    "since": "2026-11-16",
    "ticker": "ELCIDIN",
-   "tries": 4
+   "tries": 5
   },
   "statements:ELMDIV": {
    "kind": "statements",
