@@ -1,6 +1,11 @@
 {
  "incomplete": {
   "statements": [
+   "RRPDEFENSE",
+   "KLIFESTYL",
+   "FRONTCORP",
+   "CONTCHM",
+   "TSIFDG",
    "MSCIADD",
    "HDFCVALUE",
    "COFI",
@@ -195,12 +200,7 @@
    "GROWWPOWER",
    "GROWWHOSPI",
    "GROWWDEFNC",
-   "EQUAL50",
-   "ELMDIV",
-   "EBANK10",
-   "CONSUMAXIS",
-   "BIRLATOTAL",
-   "BANKCASE"
+   "EQUAL50"
   ]
  },
  "needs_person": {},
@@ -830,12 +830,12 @@
   },
   "statements:CONTCHM": {
    "kind": "statements",
-   "last_on": "2026-12-07",
+   "last_on": "2026-12-14",
    "note": "quote only, no results",
-   "retry_after": "2026-12-14",
+   "retry_after": "2026-12-21",
    "since": "2026-11-16",
    "ticker": "CONTCHM",
-   "tries": 3
+   "tries": 4
   },
   "statements:COSENER": {
    "kind": "statements",
@@ -1082,12 +1082,12 @@
   },
   "statements:FRONTCORP": {
    "kind": "statements",
-   "last_on": "2026-12-07",
+   "last_on": "2026-12-14",
    "note": "quote only, no results",
-   "retry_after": "2026-12-14",
+   "retry_after": "2026-12-21",
    "since": "2026-11-17",
    "ticker": "FRONTCORP",
-   "tries": 3
+   "tries": 4
   },
   "statements:GOLDENTOBC": {
    "kind": "statements",
@@ -1586,12 +1586,12 @@
   },
   "statements:KLIFESTYL": {
    "kind": "statements",
-   "last_on": "2026-12-07",
+   "last_on": "2026-12-14",
    "note": "quote only, no results",
-   "retry_after": "2026-12-14",
+   "retry_after": "2026-12-21",
    "since": "2026-11-16",
    "ticker": "KLIFESTYL",
-   "tries": 3
+   "tries": 4
   },
   "statements:LAKPRE": {
    "kind": "statements",
@@ -1826,6 +1826,15 @@
    "since": "2026-11-16",
    "ticker": "MIDSMALL",
    "tries": 4
+  },
+  "statements:MIHIKAPP": {
+   "kind": "statements",
+   "last_on": "2026-12-14",
+   "note": "no statement source answered",
+   "retry_after": "2026-12-15",
+   "since": "2026-12-14",
+   "ticker": "MIHIKAPP",
+   "tries": 1
   },
   "statements:MOCAPITAL": {
    "kind": "statements",
@@ -2423,12 +2432,12 @@
   },
   "statements:RRPDEFENSE": {
    "kind": "statements",
-   "last_on": "2026-12-07",
+   "last_on": "2026-12-14",
    "note": "quote only, no results",
-   "retry_after": "2026-12-14",
+   "retry_after": "2026-12-21",
    "since": "2026-11-16",
    "ticker": "RRPDEFENSE",
-   "tries": 3
+   "tries": 4
   },
   "statements:SANCF": {
    "kind": "statements",
@@ -2891,12 +2900,12 @@
   },
   "statements:TSIFDG": {
    "kind": "statements",
-   "last_on": "2026-12-04",
+   "last_on": "2026-12-14",
    "note": "quote only, no results",
-   "retry_after": "2026-12-11",
+   "retry_after": "2026-12-21",
    "since": "2026-11-17",
    "ticker": "TSIFDG",
-   "tries": 3
+   "tries": 4
   },
   "statements:TSIFRG": {
    "kind": "statements",

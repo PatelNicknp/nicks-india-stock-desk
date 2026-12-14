@@ -68,7 +68,7 @@
   "CONSUMAXIS": "2026-12-17",
   "CONSUMER": "2026-12-16",
   "CONSUMIETF": "2026-12-16",
-  "CONTCHM": "2026-12-14",
+  "CONTCHM": "2026-12-21",
   "CPSEETF": "2026-12-16",
   "DEFENCE": "2026-12-16",
   "DIVIDEND": "2026-12-16",
@@ -205,7 +205,7 @@
   "RAJVIR": "2026-12-15",
   "11QPR": "2026-12-03",
   "ABSLMSCIN": "2026-12-16",
-  "KLIFESTYL": "2026-12-14",
+  "KLIFESTYL": "2026-12-21",
   "PHARMABEES": "2026-12-17",
   "PSUBANK": "2026-12-17",
   "PSUBANKADD": "2026-12-17",
@@ -217,7 +217,7 @@
   "QUAL30IETF": "2026-12-17",
   "RALEGRA": "2026-12-17",
   "RAMGOPOLY": "2026-12-17",
-  "RRPDEFENSE": "2026-12-14",
+  "RRPDEFENSE": "2026-12-21",
   "SBIMIDMOM": "2026-12-17",
   "SBISENSEX": "2026-12-17",
   "SBISMLETF": "2026-12-17",
@@ -274,9 +274,9 @@
   "SBINIFTY50": "2026-12-17",
   "SBIPSUBNK": "2026-12-17",
   "BANKCASE": "2026-12-17",
-  "TSIFDG": "2026-12-11",
+  "TSIFDG": "2026-12-21",
   "IDFSENSEXE": "2026-12-17",
-  "FRONTCORP": "2026-12-14",
+  "FRONTCORP": "2026-12-21",
   "LOWVOL": "2026-12-15",
   "BNKETFAXIS": "2026-12-18",
   "NATPLY": "2026-12-17",
@@ -296,7 +296,8 @@
   "ABCAP": "2026-12-20",
   "RAJCC": "2026-12-09",
   "08QPR": "2026-12-14",
-  "INDINFRA": "2026-12-21"
+  "INDINFRA": "2026-12-21",
+  "MIHIKAPP": "2026-12-15"
  },
  "shareholding_retry_after": {
   "08AGG": "2026-10-27",
@@ -317,10 +318,10 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-14T11:16Z",
- "last_statements_ok": 31,
- "last_statements_fail": 0,
- "last_shareholding_ok": 184,
+ "last_batch_at": "2026-12-14T14:04Z",
+ "last_statements_ok": 57,
+ "last_statements_fail": 1,
+ "last_shareholding_ok": 182,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
   "BIRET": "2026-12-14",
@@ -352,9 +353,11 @@
   "SHRADDHAPP": "2026-12-14",
   "BONLON-RE": "2026-12-11",
   "ROML": "2026-12-07",
-  "EVONILEPP": "2026-12-14"
+  "EVONILEPP": "2026-12-14",
+  "GUJVICTORY": "2026-12-14",
+  "MIHIKAPP": "2026-12-14"
  },
- "last_shareholding_empty": 16,
+ "last_shareholding_empty": 18,
  "last_shareholding_skipped": 0,
  "statements_failures": {
   "BAGMANE": {
@@ -737,8 +740,8 @@
   },
   "CONTCHM": {
    "count": 0,
-   "last_on": "2026-12-07",
-   "retry_after": "2026-12-14",
+   "last_on": "2026-12-14",
+   "retry_after": "2026-12-21",
    "note": "quote only, no results"
   },
   "CPSEETF": {
@@ -1559,8 +1562,8 @@
   },
   "KLIFESTYL": {
    "count": 0,
-   "last_on": "2026-12-07",
-   "retry_after": "2026-12-14",
+   "last_on": "2026-12-14",
+   "retry_after": "2026-12-21",
    "note": "quote only, no results"
   },
   "PHARMABEES": {
@@ -1631,8 +1634,8 @@
   },
   "RRPDEFENSE": {
    "count": 0,
-   "last_on": "2026-12-07",
-   "retry_after": "2026-12-14",
+   "last_on": "2026-12-14",
+   "retry_after": "2026-12-21",
    "note": "quote only, no results"
   },
   "SBIMIDMOM": {
@@ -1973,8 +1976,8 @@
   },
   "TSIFDG": {
    "count": 0,
-   "last_on": "2026-12-04",
-   "retry_after": "2026-12-11",
+   "last_on": "2026-12-14",
+   "retry_after": "2026-12-21",
    "note": "quote only, no results"
   },
   "IDFSENSEXE": {
@@ -1985,8 +1988,8 @@
   },
   "FRONTCORP": {
    "count": 0,
-   "last_on": "2026-12-07",
-   "retry_after": "2026-12-14",
+   "last_on": "2026-12-14",
+   "retry_after": "2026-12-21",
    "note": "quote only, no results"
   },
   "LOWVOL": {
@@ -2108,6 +2111,12 @@
    "last_on": "2026-12-14",
    "retry_after": "2026-12-21",
    "note": "quote only, no results"
+  },
+  "MIHIKAPP": {
+   "count": 1,
+   "last_on": "2026-12-14",
+   "retry_after": "2026-12-15",
+   "note": "no statement source answered"
   }
  },
  "shareholding_failures": {
