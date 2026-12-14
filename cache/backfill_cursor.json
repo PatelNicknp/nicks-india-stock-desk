@@ -12,7 +12,7 @@
   "POWERIETF": "2026-12-20",
   "SANCF": "2026-12-15",
   "SUVID-RE": "2026-11-22",
-  "ARTEMISMED": "2026-12-14",
+  "ARTEMISMED": "2026-12-21",
   "SINGERIND": "2026-12-14",
   "TCC": "2026-12-14",
   "AARNAV": "2026-12-14",
@@ -297,7 +297,7 @@
   "ABCAP": "2026-12-20",
   "RAJCC": "2026-12-09",
   "08QPR": "2026-12-14",
-  "INDINFRA": "2026-12-14"
+  "INDINFRA": "2026-12-21"
  },
  "shareholding_retry_after": {
   "08AGG": "2026-10-27",
@@ -318,42 +318,42 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-13T18:22Z",
- "last_statements_ok": 0,
+ "last_batch_at": "2026-12-14T00:02Z",
+ "last_statements_ok": 56,
  "last_statements_fail": 0,
  "last_shareholding_ok": 184,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
-  "BIRET": "2026-12-13",
-  "EMBASSY": "2026-12-13",
-  "BAGMANE": "2026-12-13",
+  "BIRET": "2026-12-14",
+  "EMBASSY": "2026-12-14",
+  "BAGMANE": "2026-12-14",
   "DUMMYHEG": "2026-11-27",
   "DUMMYINGL1": "2026-11-04",
   "DUMMYINGL2": "2026-11-04",
-  "DUMMYINXGN": "2026-12-13",
+  "DUMMYINXGN": "2026-12-14",
   "OLAELEC-RE": "2026-10-27",
-  "APLABPP": "2026-12-13",
-  "ATLPP": "2026-12-13",
-  "GSAILPP": "2026-12-13",
-  "JAYKAYPP": "2026-12-13",
+  "APLABPP": "2026-12-14",
+  "ATLPP": "2026-12-14",
+  "GSAILPP": "2026-12-14",
+  "JAYKAYPP": "2026-12-14",
   "QDLCCPS": "2026-12-11",
-  "SURAJINDPP": "2026-12-13",
-  "VERTEXPP": "2026-12-13",
+  "SURAJINDPP": "2026-12-14",
+  "VERTEXPP": "2026-12-14",
   "ICICIPRULI": "2026-10-27",
   "ACESEPP": "2026-11-20",
   "SHIVAM-RE1": "2026-11-16",
   "ANIRITPP": "2026-12-11",
-  "CENTEXTPP": "2026-12-13",
-  "OLAPP": "2026-12-13",
+  "CENTEXTPP": "2026-12-14",
+  "OLAPP": "2026-12-14",
   "SUVID-RE": "2026-11-17",
   "PRAXIS-RE3": "2026-12-01",
-  "FRATELLIPP": "2026-12-13",
-  "INDRAYANIPP": "2026-12-13",
+  "FRATELLIPP": "2026-12-14",
+  "INDRAYANIPP": "2026-12-14",
   "SMLMAH-RE": "2026-12-07",
-  "SHRADDHAPP": "2026-12-13",
+  "SHRADDHAPP": "2026-12-14",
   "BONLON-RE": "2026-12-11",
   "ROML": "2026-12-07",
-  "EVONILEPP": "2026-12-13"
+  "EVONILEPP": "2026-12-14"
  },
  "last_shareholding_empty": 16,
  "last_shareholding_skipped": 0,
@@ -402,8 +402,8 @@
   },
   "ARTEMISMED": {
    "count": 0,
-   "last_on": "2026-12-07",
-   "retry_after": "2026-12-14",
+   "last_on": "2026-12-14",
+   "retry_after": "2026-12-21",
    "note": "quote only, no results"
   },
   "SINGERIND": {
@@ -2111,10 +2111,10 @@
    "note": "quote only, no results"
   },
   "INDINFRA": {
-   "count": 3,
-   "last_on": "2026-12-13",
-   "retry_after": "2026-12-14",
-   "note": "no statement source answered"
+   "count": 0,
+   "last_on": "2026-12-14",
+   "retry_after": "2026-12-21",
+   "note": "quote only, no results"
   }
  },
  "shareholding_failures": {
