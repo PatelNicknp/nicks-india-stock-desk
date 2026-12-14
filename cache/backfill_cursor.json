@@ -13,12 +13,12 @@
   "SANCF": "2026-12-15",
   "SUVID-RE": "2026-11-22",
   "ARTEMISMED": "2026-12-21",
-  "SINGERIND": "2026-12-14",
+  "SINGERIND": "2026-12-21",
   "TCC": "2026-12-21",
   "AARNAV": "2026-12-21",
   "DISAQ": "2026-12-21",
   "ELCIDIN": "2026-12-21",
-  "GOLDENTOBC": "2026-12-14",
+  "GOLDENTOBC": "2026-12-21",
   "GUJRAFFIA": "2026-12-16",
   "IL&FSTRANS": "2026-12-16",
   "LAKPRE": "2026-12-15",
@@ -109,7 +109,7 @@
   "HDFCQUAL": "2026-12-17",
   "HDFCSENSEX": "2026-12-17",
   "HDFCSML250": "2026-12-17",
-  "HDFCVALUE": "2026-12-14",
+  "HDFCVALUE": "2026-12-21",
   "HEALTHADD": "2026-12-17",
   "HEALTHAXIS": "2026-12-17",
   "HEALTHCARE": "2026-12-17",
@@ -262,7 +262,7 @@
   "ZMILGFIN": "2026-12-18",
   "BIRLATOTAL": "2026-12-17",
   "LICNETFSEN": "2026-12-17",
-  "MSCIADD": "2026-12-14",
+  "MSCIADD": "2026-12-21",
   "SBIDEFETF": "2026-12-17",
   "DATIWARE": "2026-12-18",
   "EBANK10": "2026-12-17",
@@ -282,11 +282,10 @@
   "NATPLY": "2026-12-17",
   "ISIFHLSG": "2026-11-26",
   "JKSHAH": "2026-12-16",
-  "AANJAAY": "2026-12-14",
   "PRAXIS-RE3": "2026-11-28",
   "THAKKERS": "2026-12-04",
   "SMLMAH-RE": "2026-12-02",
-  "COFI": "2026-12-14",
+  "COFI": "2026-12-21",
   "BONLON-RE": "2026-12-16",
   "COSENER": "2026-12-03",
   "FOODLINK": "2026-12-20",
@@ -318,8 +317,8 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-14T08:22Z",
- "last_statements_ok": 34,
+ "last_batch_at": "2026-12-14T11:16Z",
+ "last_statements_ok": 31,
  "last_statements_fail": 0,
  "last_shareholding_ok": 184,
  "last_shareholding_fail": 0,
@@ -408,8 +407,8 @@
   },
   "SINGERIND": {
    "count": 0,
-   "last_on": "2026-12-07",
-   "retry_after": "2026-12-14",
+   "last_on": "2026-12-14",
+   "retry_after": "2026-12-21",
    "note": "quote only, no results"
   },
   "TCC": {
@@ -438,8 +437,8 @@
   },
   "GOLDENTOBC": {
    "count": 0,
-   "last_on": "2026-12-07",
-   "retry_after": "2026-12-14",
+   "last_on": "2026-12-14",
+   "retry_after": "2026-12-21",
    "note": "quote only, no results"
   },
   "GUJRAFFIA": {
@@ -984,8 +983,8 @@
   },
   "HDFCVALUE": {
    "count": 0,
-   "last_on": "2026-12-07",
-   "retry_after": "2026-12-14",
+   "last_on": "2026-12-14",
+   "retry_after": "2026-12-21",
    "note": "quote only, no results"
   },
   "HEALTHADD": {
@@ -1902,8 +1901,8 @@
   },
   "MSCIADD": {
    "count": 0,
-   "last_on": "2026-12-07",
-   "retry_after": "2026-12-14",
+   "last_on": "2026-12-14",
+   "retry_after": "2026-12-21",
    "note": "quote only, no results"
   },
   "SBIDEFETF": {
@@ -2020,12 +2019,6 @@
    "retry_after": "2026-12-16",
    "note": "quote only, no results"
   },
-  "AANJAAY": {
-   "count": 0,
-   "last_on": "2026-12-07",
-   "retry_after": "2026-12-14",
-   "note": "quote only, no results"
-  },
   "PRAXIS-RE3": {
    "count": 2,
    "last_on": "2026-11-27",
@@ -2046,8 +2039,8 @@
   },
   "COFI": {
    "count": 0,
-   "last_on": "2026-12-07",
-   "retry_after": "2026-12-14",
+   "last_on": "2026-12-14",
+   "retry_after": "2026-12-21",
    "note": "quote only, no results"
   },
   "BONLON-RE": {
