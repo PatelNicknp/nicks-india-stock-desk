@@ -36705,13 +36705,13 @@ PBAINFRA,Earnings,Latest earnings vs estimate,,n/a,,,
 PBAINFRA,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-55.92,,
 POLYCON,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 POLYCON,Technical,Oscillator (RSI-14),0,zero,70.9,,
-POLYCON,Financials,Forward P/E (lower is better),,n/a,,99.67992926613617,
-POLYCON,Financials,Trailing P/E (lower is better),,n/a,,99.67992926613617,
+POLYCON,Financials,Forward P/E (lower is better),,n/a,,,
+POLYCON,Financials,Trailing P/E (lower is better),,n/a,,,
 POLYCON,Financials,Price / sales (lower is better),-1,minus 1,1.0090432242990655,0.3759718168591199,1.0
 POLYCON,Financials,Debt / equity (lower is better),,n/a,,8.203575237236915,
 POLYCON,Financials,Price / free cash flow (lower is better),,n/a,10.506732894069945,,1.0
 POLYCON,Financials,Revenue growth (higher is better),1,plus 1,-20.25,-8.18,-1.0
-POLYCON,Financials,EPS growth (higher is better),,n/a,,61.54,
+POLYCON,Financials,EPS growth (higher is better),,n/a,,,
 POLYCON,Financials,Return on equity (higher is better),,n/a,,2.3,
 POLYCON,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
 POLYCON,Sentiment,Analyst rating,,n/a,,,
@@ -65087,6 +65087,22 @@ KSR,Sentiment,Institutional 13F trend,0,zero,,,
 KSR,Sentiment,Insider buys vs sells,,n/a,,,
 KSR,Earnings,Latest earnings vs estimate,,n/a,,,
 KSR,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,0.25,,
+PIONAGR,Technical,Trend vs 20-day and 50-day,,n/a,,,
+PIONAGR,Technical,Oscillator (RSI-14),0,zero,50.4,,
+PIONAGR,Financials,Forward P/E (lower is better),,n/a,,,
+PIONAGR,Financials,Trailing P/E (lower is better),,n/a,,,
+PIONAGR,Financials,Price / sales (lower is better),-1,minus 1,9.326097334765205,4.872495329748577,-1.0
+PIONAGR,Financials,Debt / equity (lower is better),,n/a,,,
+PIONAGR,Financials,Price / free cash flow (lower is better),,n/a,,,
+PIONAGR,Financials,Revenue growth (higher is better),-1,minus 1,-0.93,-19.64,-1.0
+PIONAGR,Financials,EPS growth (higher is better),,n/a,,,
+PIONAGR,Financials,Return on equity (higher is better),-1,minus 1,-37.22,0.52,-1.0
+PIONAGR,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+PIONAGR,Sentiment,Analyst rating,,n/a,,,
+PIONAGR,Sentiment,Institutional 13F trend,0,zero,,,
+PIONAGR,Sentiment,Insider buys vs sells,,n/a,,,
+PIONAGR,Earnings,Latest earnings vs estimate,,n/a,,,
+PIONAGR,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 SAFFRON,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 SAFFRON,Technical,Oscillator (RSI-14),0,zero,37.9,,
 SAFFRON,Financials,Forward P/E (lower is better),,n/a,,,
@@ -67007,22 +67023,6 @@ FACORALL,Sentiment,Institutional 13F trend,0,zero,,,
 FACORALL,Sentiment,Insider buys vs sells,,n/a,,,
 FACORALL,Earnings,Latest earnings vs estimate,,n/a,,,
 FACORALL,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-19.11,,
-PIONAGR,Technical,Trend vs 20-day and 50-day,,n/a,,,
-PIONAGR,Technical,Oscillator (RSI-14),0,zero,50.4,,
-PIONAGR,Financials,Forward P/E (lower is better),,n/a,,77.87770897832817,
-PIONAGR,Financials,Trailing P/E (lower is better),-1,minus 1,116.05263157894737,77.87770897832817,-1.0
-PIONAGR,Financials,Price / sales (lower is better),-1,minus 1,9.326097334765205,4.872495329748577,-1.0
-PIONAGR,Financials,Debt / equity (lower is better),,n/a,,,
-PIONAGR,Financials,Price / free cash flow (lower is better),,n/a,,,
-PIONAGR,Financials,Revenue growth (higher is better),-1,minus 1,-0.93,-19.64,-1.0
-PIONAGR,Financials,EPS growth (higher is better),,n/a,,,
-PIONAGR,Financials,Return on equity (higher is better),-1,minus 1,-37.22,0.52,-1.0
-PIONAGR,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-PIONAGR,Sentiment,Analyst rating,,n/a,,,
-PIONAGR,Sentiment,Institutional 13F trend,0,zero,,,
-PIONAGR,Sentiment,Insider buys vs sells,,n/a,,,
-PIONAGR,Earnings,Latest earnings vs estimate,,n/a,,,
-PIONAGR,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 RKEC,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 RKEC,Technical,Oscillator (RSI-14),0,zero,34.3,,
 RKEC,Financials,Forward P/E (lower is better),,n/a,,,
