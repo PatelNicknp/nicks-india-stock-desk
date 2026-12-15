@@ -1,6 +1,8 @@
 {
  "incomplete": {
   "statements": [
+   "IGLFXPL-B",
+   "11QPR",
    "LOWVOL",
    "RAJVIR",
    "ORTEL",
@@ -198,21 +200,19 @@
    "HDFCNEXT50",
    "HDFCMOMENT",
    "HDFCMID150",
-   "HDFCGROWTH",
-   "HDFCBSE500",
-   "HARCR"
+   "HDFCGROWTH"
   ]
  },
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-12-15T03:47Z",
-   "fails": 53,
+   "cooldown_until": "2026-12-15T21:50Z",
+   "fails": 54,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
-   "cooldown_until": "2026-12-15T11:22Z",
-   "fails": 102,
+   "cooldown_until": "2026-12-15T21:50Z",
+   "fails": 103,
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE results": {
@@ -452,12 +452,12 @@
   },
   "statements:11QPR": {
    "kind": "statements",
-   "last_on": "2026-11-26",
+   "last_on": "2026-12-15",
    "note": "quote only, no results",
-   "retry_after": "2026-12-03",
+   "retry_after": "2026-12-22",
    "since": "2026-11-16",
    "ticker": "11QPR",
-   "tries": 2
+   "tries": 3
   },
   "statements:AARNAV": {
    "kind": "statements",
@@ -1397,12 +1397,12 @@
   },
   "statements:IGLFXPL-B": {
    "kind": "statements",
-   "last_on": "2026-12-03",
+   "last_on": "2026-12-15",
    "note": "quote only, no results",
-   "retry_after": "2026-12-10",
+   "retry_after": "2026-12-22",
    "since": "2026-12-03",
    "ticker": "IGLFXPL-B",
-   "tries": 1
+   "tries": 2
   },
   "statements:IL&FSTRANS": {
    "kind": "statements",

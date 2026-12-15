@@ -203,7 +203,7 @@
   "OIVL": "2026-12-17",
   "ORIENTTR": "2026-12-17",
   "RAJVIR": "2026-12-22",
-  "11QPR": "2026-12-03",
+  "11QPR": "2026-12-22",
   "ABSLMSCIN": "2026-12-16",
   "KLIFESTYL": "2026-12-21",
   "PHARMABEES": "2026-12-17",
@@ -291,7 +291,7 @@
   "FOODLINK": "2026-12-20",
   "RAIDEEPIND": "2026-12-10",
   "TSIFRG": "2026-12-10",
-  "IGLFXPL-B": "2026-12-10",
+  "IGLFXPL-B": "2026-12-22",
   "HEGRAPHITE": "2026-12-18",
   "ABCAP": "2026-12-20",
   "08QPR": "2026-12-14",
@@ -318,10 +318,10 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-15T11:32Z",
- "last_statements_ok": 0,
+ "last_batch_at": "2026-12-15T16:03Z",
+ "last_statements_ok": 9,
  "last_statements_fail": 0,
- "last_shareholding_ok": 182,
+ "last_shareholding_ok": 186,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
   "BIRET": "2026-12-15",
@@ -354,10 +354,9 @@
   "BONLON-RE": "2026-12-11",
   "ROML": "2026-12-07",
   "EVONILEPP": "2026-12-15",
-  "GUJVICTORY": "2026-12-15",
   "MIHIKAPP": "2026-12-15"
  },
- "last_shareholding_empty": 18,
+ "last_shareholding_empty": 14,
  "last_shareholding_skipped": 0,
  "statements_failures": {
   "BAGMANE": {
@@ -1550,8 +1549,8 @@
   },
   "11QPR": {
    "count": 0,
-   "last_on": "2026-11-26",
-   "retry_after": "2026-12-03",
+   "last_on": "2026-12-15",
+   "retry_after": "2026-12-22",
    "note": "quote only, no results"
   },
   "ABSLMSCIN": {
@@ -2078,8 +2077,8 @@
   },
   "IGLFXPL-B": {
    "count": 0,
-   "last_on": "2026-12-03",
-   "retry_after": "2026-12-10",
+   "last_on": "2026-12-15",
+   "retry_after": "2026-12-22",
    "note": "quote only, no results"
   },
   "HEGRAPHITE": {
