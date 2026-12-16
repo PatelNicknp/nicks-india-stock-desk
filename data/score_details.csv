@@ -23667,7 +23667,7 @@ ISFL,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 ISFL,Technical,Oscillator (RSI-14),0,zero,43.7,,
 ISFL,Financials,Forward P/E (lower is better),,n/a,,,
 ISFL,Financials,Trailing P/E (lower is better),,n/a,,,
-ISFL,Financials,Price / sales (lower is better),1,plus 1,4.187635899347623,9.471564366589192,1.0
+ISFL,Financials,Price / sales (lower is better),1,plus 1,4.187635899347623,9.471564366589192,0.0
 ISFL,Financials,Debt / equity (lower is better),1,plus 1,0.18590310618174397,0.25018698180267457,1.0
 ISFL,Financials,Price / free cash flow (lower is better),,n/a,,,
 ISFL,Financials,Revenue growth (higher is better),-1,minus 1,-4.93,5.08,-1.0
@@ -53203,10 +53203,10 @@ UNITEDINT,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 UNITEDINT,Technical,Oscillator (RSI-14),0,zero,46.6,,
 UNITEDINT,Financials,Forward P/E (lower is better),,n/a,,,
 UNITEDINT,Financials,Trailing P/E (lower is better),,n/a,,,
-UNITEDINT,Financials,Price / sales (lower is better),-1,minus 1,10.16996110030564,4.010743436225588,-1.0
+UNITEDINT,Financials,Price / sales (lower is better),-1,minus 1,10.16996110030564,3.83701457211307,-1.0
 UNITEDINT,Financials,Debt / equity (lower is better),-1,minus 1,0.0029255255431122375,0.00024300785401384174,1.0
 UNITEDINT,Financials,Price / free cash flow (lower is better),,n/a,12.931936167706985,,0.0
-UNITEDINT,Financials,Revenue growth (higher is better),-1,minus 1,-71.84,20.89,-1.0
+UNITEDINT,Financials,Revenue growth (higher is better),-1,minus 1,-71.84,24.88,-1.0
 UNITEDINT,Financials,EPS growth (higher is better),,n/a,,,
 UNITEDINT,Financials,Return on equity (higher is better),1,plus 1,1.12,0.39,-1.0
 UNITEDINT,Financials,Dividend yield (higher is better),1,plus 1,1.37,1.14,1.0
@@ -57816,7 +57816,7 @@ SMARTFIN,Financials,Debt / equity (lower is better),0,zero,0.0,0.0,1.0
 SMARTFIN,Financials,Price / free cash flow (lower is better),,n/a,,,
 SMARTFIN,Financials,Revenue growth (higher is better),-1,minus 1,-32.0,-57.02,-1.0
 SMARTFIN,Financials,EPS growth (higher is better),-1,minus 1,-15.38,8.73,-1.0
-SMARTFIN,Financials,Return on equity (higher is better),-1,minus 1,6.74,11.81,0.0
+SMARTFIN,Financials,Return on equity (higher is better),-1,minus 1,6.74,11.81,1.0
 SMARTFIN,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
 SMARTFIN,Sentiment,Analyst rating,,n/a,,,
 SMARTFIN,Sentiment,Institutional 13F trend,0,zero,,,
@@ -59071,6 +59071,22 @@ CREATIVEYE,Sentiment,Institutional 13F trend,0,zero,,,
 CREATIVEYE,Sentiment,Insider buys vs sells,,n/a,,,
 CREATIVEYE,Earnings,Latest earnings vs estimate,,n/a,,,
 CREATIVEYE,Sector,"Sector vs S&P 500, 3 months",0,zero,-8.39,,
+DHANCOT,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
+DHANCOT,Technical,Oscillator (RSI-14),0,zero,40.1,,
+DHANCOT,Financials,Forward P/E (lower is better),,n/a,,,
+DHANCOT,Financials,Trailing P/E (lower is better),,n/a,,,
+DHANCOT,Financials,Price / sales (lower is better),-1,minus 1,2.8548927271793936,2.169062275310464,1.0
+DHANCOT,Financials,Debt / equity (lower is better),-1,minus 1,0.004041191285459649,8.941115646662481e-05,1.0
+DHANCOT,Financials,Price / free cash flow (lower is better),,n/a,,35.02662259700122,
+DHANCOT,Financials,Revenue growth (higher is better),1,plus 1,-28.88,-6.57,-1.0
+DHANCOT,Financials,EPS growth (higher is better),,n/a,,,
+DHANCOT,Financials,Return on equity (higher is better),-1,minus 1,0.33,4.15,-1.0
+DHANCOT,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+DHANCOT,Sentiment,Analyst rating,,n/a,,,
+DHANCOT,Sentiment,Institutional 13F trend,0,zero,,,
+DHANCOT,Sentiment,Insider buys vs sells,,n/a,,,
+DHANCOT,Earnings,Latest earnings vs estimate,,n/a,,,
+DHANCOT,Sector,"Sector vs S&P 500, 3 months",0,zero,-24.31,,
 DHARAN,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 DHARAN,Technical,Oscillator (RSI-14),0,zero,41.4,,
 DHARAN,Financials,Forward P/E (lower is better),,n/a,,,
@@ -60143,22 +60159,6 @@ CROISSANCE,Sentiment,Institutional 13F trend,0,zero,,,
 CROISSANCE,Sentiment,Insider buys vs sells,,n/a,,,
 CROISSANCE,Earnings,Latest earnings vs estimate,,n/a,,,
 CROISSANCE,Sector,"Sector vs S&P 500, 3 months",0,zero,-8.2,,
-DHANCOT,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
-DHANCOT,Technical,Oscillator (RSI-14),0,zero,40.1,,
-DHANCOT,Financials,Forward P/E (lower is better),,n/a,,,
-DHANCOT,Financials,Trailing P/E (lower is better),,n/a,,,
-DHANCOT,Financials,Price / sales (lower is better),-1,minus 1,2.8548927271793936,2.169062275310464,
-DHANCOT,Financials,Debt / equity (lower is better),-1,minus 1,0.004041191285459649,8.941115646662481e-05,
-DHANCOT,Financials,Price / free cash flow (lower is better),,n/a,,35.02662259700122,
-DHANCOT,Financials,Revenue growth (higher is better),1,plus 1,-28.88,-6.57,
-DHANCOT,Financials,EPS growth (higher is better),,n/a,,,
-DHANCOT,Financials,Return on equity (higher is better),-1,minus 1,0.33,4.15,
-DHANCOT,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,
-DHANCOT,Sentiment,Analyst rating,,n/a,,,
-DHANCOT,Sentiment,Institutional 13F trend,0,zero,,,
-DHANCOT,Sentiment,Insider buys vs sells,,n/a,,,
-DHANCOT,Earnings,Latest earnings vs estimate,,n/a,,,
-DHANCOT,Sector,"Sector vs S&P 500, 3 months",,n/a,-24.31,,
 ELEFLOR,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 ELEFLOR,Technical,Oscillator (RSI-14),0,zero,34.5,,
 ELEFLOR,Financials,Forward P/E (lower is better),,n/a,,,
