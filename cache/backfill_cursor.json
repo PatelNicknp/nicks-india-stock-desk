@@ -64,30 +64,30 @@
   "BSE500IETF": "2026-12-23",
   "BSLNIFTY": "2026-12-23",
   "BSLSENETFG": "2026-12-23",
-  "COMMOIETF": "2026-12-16",
+  "COMMOIETF": "2026-12-23",
   "CONSUMAXIS": "2026-12-17",
-  "CONSUMER": "2026-12-16",
-  "CONSUMIETF": "2026-12-16",
+  "CONSUMER": "2026-12-23",
+  "CONSUMIETF": "2026-12-23",
   "CONTCHM": "2026-12-21",
-  "CPSEETF": "2026-12-16",
-  "DEFENCE": "2026-12-16",
-  "DIVIDEND": "2026-12-16",
-  "ECAPINSURE": "2026-12-16",
+  "CPSEETF": "2026-12-23",
+  "DEFENCE": "2026-12-23",
+  "DIVIDEND": "2026-12-23",
+  "ECAPINSURE": "2026-12-23",
   "ELMDIV": "2026-12-17",
-  "ENERGY": "2026-12-16",
-  "ENERGYAXIS": "2026-12-16",
+  "ENERGY": "2026-12-23",
+  "ENERGYAXIS": "2026-12-23",
   "ENEXT50": "2026-12-18",
-  "EQUAL200": "2026-12-16",
+  "EQUAL200": "2026-12-23",
   "EQUAL50": "2026-12-17",
-  "EQUAL50ADD": "2026-12-16",
+  "EQUAL50ADD": "2026-12-23",
   "ESENSEX": "2026-12-16",
-  "ESG": "2026-12-16",
-  "EVIETF": "2026-12-16",
-  "EVINDIA": "2026-12-16",
-  "FINIETF": "2026-12-16",
-  "FLEXIADD": "2026-12-16",
-  "FMCGADD": "2026-12-16",
-  "FMCGIETF": "2026-12-16",
+  "ESG": "2026-12-23",
+  "EVIETF": "2026-12-23",
+  "EVINDIA": "2026-12-23",
+  "FINIETF": "2026-12-23",
+  "FLEXIADD": "2026-12-23",
+  "FMCGADD": "2026-12-23",
+  "FMCGIETF": "2026-12-23",
   "GROWWDEFNC": "2026-12-17",
   "GROWWHOSPI": "2026-12-17",
   "GROWWPOWER": "2026-12-17",
@@ -320,8 +320,8 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-16T04:15Z",
- "last_statements_ok": 96,
+ "last_batch_at": "2026-12-16T05:26Z",
+ "last_statements_ok": 47,
  "last_statements_fail": 0,
  "last_shareholding_ok": 186,
  "last_shareholding_fail": 0,
@@ -717,8 +717,8 @@
   },
   "COMMOIETF": {
    "count": 0,
-   "last_on": "2026-12-09",
-   "retry_after": "2026-12-16",
+   "last_on": "2026-12-16",
+   "retry_after": "2026-12-23",
    "note": "quote only, no results"
   },
   "CONSUMAXIS": {
@@ -729,14 +729,14 @@
   },
   "CONSUMER": {
    "count": 0,
-   "last_on": "2026-12-09",
-   "retry_after": "2026-12-16",
+   "last_on": "2026-12-16",
+   "retry_after": "2026-12-23",
    "note": "quote only, no results"
   },
   "CONSUMIETF": {
    "count": 0,
-   "last_on": "2026-12-09",
-   "retry_after": "2026-12-16",
+   "last_on": "2026-12-16",
+   "retry_after": "2026-12-23",
    "note": "quote only, no results"
   },
   "CONTCHM": {
@@ -747,26 +747,26 @@
   },
   "CPSEETF": {
    "count": 0,
-   "last_on": "2026-12-09",
-   "retry_after": "2026-12-16",
+   "last_on": "2026-12-16",
+   "retry_after": "2026-12-23",
    "note": "quote only, no results"
   },
   "DEFENCE": {
    "count": 0,
-   "last_on": "2026-12-09",
-   "retry_after": "2026-12-16",
+   "last_on": "2026-12-16",
+   "retry_after": "2026-12-23",
    "note": "quote only, no results"
   },
   "DIVIDEND": {
    "count": 0,
-   "last_on": "2026-12-09",
-   "retry_after": "2026-12-16",
+   "last_on": "2026-12-16",
+   "retry_after": "2026-12-23",
    "note": "quote only, no results"
   },
   "ECAPINSURE": {
    "count": 0,
-   "last_on": "2026-12-09",
-   "retry_after": "2026-12-16",
+   "last_on": "2026-12-16",
+   "retry_after": "2026-12-23",
    "note": "quote only, no results"
   },
   "ELMDIV": {
@@ -777,14 +777,14 @@
   },
   "ENERGY": {
    "count": 0,
-   "last_on": "2026-12-09",
-   "retry_after": "2026-12-16",
+   "last_on": "2026-12-16",
+   "retry_after": "2026-12-23",
    "note": "quote only, no results"
   },
   "ENERGYAXIS": {
    "count": 0,
-   "last_on": "2026-12-09",
-   "retry_after": "2026-12-16",
+   "last_on": "2026-12-16",
+   "retry_after": "2026-12-23",
    "note": "quote only, no results"
   },
   "ENEXT50": {
@@ -795,8 +795,8 @@
   },
   "EQUAL200": {
    "count": 0,
-   "last_on": "2026-12-09",
-   "retry_after": "2026-12-16",
+   "last_on": "2026-12-16",
+   "retry_after": "2026-12-23",
    "note": "quote only, no results"
   },
   "EQUAL50": {
@@ -807,8 +807,8 @@
   },
   "EQUAL50ADD": {
    "count": 0,
-   "last_on": "2026-12-09",
-   "retry_after": "2026-12-16",
+   "last_on": "2026-12-16",
+   "retry_after": "2026-12-23",
    "note": "quote only, no results"
   },
   "ESENSEX": {
@@ -819,44 +819,44 @@
   },
   "ESG": {
    "count": 0,
-   "last_on": "2026-12-09",
-   "retry_after": "2026-12-16",
+   "last_on": "2026-12-16",
+   "retry_after": "2026-12-23",
    "note": "quote only, no results"
   },
   "EVIETF": {
    "count": 0,
-   "last_on": "2026-12-09",
-   "retry_after": "2026-12-16",
+   "last_on": "2026-12-16",
+   "retry_after": "2026-12-23",
    "note": "quote only, no results"
   },
   "EVINDIA": {
    "count": 0,
-   "last_on": "2026-12-09",
-   "retry_after": "2026-12-16",
+   "last_on": "2026-12-16",
+   "retry_after": "2026-12-23",
    "note": "quote only, no results"
   },
   "FINIETF": {
    "count": 0,
-   "last_on": "2026-12-09",
-   "retry_after": "2026-12-16",
+   "last_on": "2026-12-16",
+   "retry_after": "2026-12-23",
    "note": "quote only, no results"
   },
   "FLEXIADD": {
    "count": 0,
-   "last_on": "2026-12-09",
-   "retry_after": "2026-12-16",
+   "last_on": "2026-12-16",
+   "retry_after": "2026-12-23",
    "note": "quote only, no results"
   },
   "FMCGADD": {
    "count": 0,
-   "last_on": "2026-12-09",
-   "retry_after": "2026-12-16",
+   "last_on": "2026-12-16",
+   "retry_after": "2026-12-23",
    "note": "quote only, no results"
   },
   "FMCGIETF": {
    "count": 0,
-   "last_on": "2026-12-09",
-   "retry_after": "2026-12-16",
+   "last_on": "2026-12-16",
+   "retry_after": "2026-12-23",
    "note": "quote only, no results"
   },
   "GROWWDEFNC": {
