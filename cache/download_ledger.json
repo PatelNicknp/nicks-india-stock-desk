@@ -1,6 +1,11 @@
 {
  "incomplete": {
   "statements": [
+   "SWARA",
+   "MONOMARK",
+   "JKSHAH",
+   "IL&FSTRANS",
+   "GUJRAFFIA",
    "IGLFXPL-B",
    "11QPR",
    "LOWVOL",
@@ -195,24 +200,19 @@
    "HDFCNIMEG",
    "HDFCNIFTY",
    "HDFCNIFIT",
-   "HDFCNIFBAN",
-   "HDFCNIF100",
-   "HDFCNEXT50",
-   "HDFCMOMENT",
-   "HDFCMID150",
-   "HDFCGROWTH"
+   "HDFCNIFBAN"
   ]
  },
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-12-15T21:50Z",
-   "fails": 54,
+   "cooldown_until": "2026-12-16T07:26Z",
+   "fails": 55,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
-   "cooldown_until": "2026-12-15T21:50Z",
-   "fails": 103,
+   "cooldown_until": "2026-12-16T07:26Z",
+   "fails": 104,
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE results": {
@@ -222,8 +222,8 @@
   },
   "NSE shareholding": {
    "cooldown_until": "",
-   "fails": 0,
-   "last_error": ""
+   "fails": 1,
+   "last_error": "skipped after repeated failures in this run"
   },
   "Screener About": {
    "cooldown_until": "",
@@ -1136,12 +1136,12 @@
   },
   "statements:GUJRAFFIA": {
    "kind": "statements",
-   "last_on": "2026-12-09",
+   "last_on": "2026-12-16",
    "note": "quote only, no results",
-   "retry_after": "2026-12-16",
+   "retry_after": "2026-12-23",
    "since": "2026-11-16",
    "ticker": "GUJRAFFIA",
-   "tries": 5
+   "tries": 6
   },
   "statements:HARCR": {
    "kind": "statements",
@@ -1406,12 +1406,12 @@
   },
   "statements:IL&FSTRANS": {
    "kind": "statements",
-   "last_on": "2026-12-09",
+   "last_on": "2026-12-16",
    "note": "quote only, no results",
-   "retry_after": "2026-12-16",
+   "retry_after": "2026-12-23",
    "since": "2026-11-16",
    "ticker": "IL&FSTRANS",
-   "tries": 5
+   "tries": 6
   },
   "statements:INDINFRA": {
    "kind": "statements",
@@ -1559,12 +1559,12 @@
   },
   "statements:JKSHAH": {
    "kind": "statements",
-   "last_on": "2026-12-09",
+   "last_on": "2026-12-16",
    "note": "quote only, no results",
-   "retry_after": "2026-12-16",
+   "retry_after": "2026-12-23",
    "since": "2026-11-25",
    "ticker": "JKSHAH",
-   "tries": 3
+   "tries": 4
   },
   "statements:JUNIORBEES": {
    "kind": "statements",
@@ -1838,12 +1838,12 @@
   },
   "statements:MIHIKAPP": {
    "kind": "statements",
-   "last_on": "2026-12-15",
+   "last_on": "2026-12-16",
    "note": "no statement source answered",
-   "retry_after": "2026-12-16",
+   "retry_after": "2026-12-17",
    "since": "2026-12-14",
    "ticker": "MIHIKAPP",
-   "tries": 2
+   "tries": 3
   },
   "statements:MOCAPITAL": {
    "kind": "statements",
@@ -1970,6 +1970,15 @@
    "since": "2026-11-16",
    "ticker": "MONIFTY500",
    "tries": 4
+  },
+  "statements:MONOMARK": {
+   "kind": "statements",
+   "last_on": "2026-12-16",
+   "note": "quote only, no results",
+   "retry_after": "2026-12-23",
+   "since": "2026-12-16",
+   "ticker": "MONOMARK",
+   "tries": 1
   },
   "statements:MONQ50": {
    "kind": "statements",
@@ -2807,6 +2816,15 @@
    "since": "2026-11-12",
    "ticker": "SUVID-RE",
    "tries": 4
+  },
+  "statements:SWARA": {
+   "kind": "statements",
+   "last_on": "2026-12-16",
+   "note": "quote only, no results",
+   "retry_after": "2026-12-23",
+   "since": "2026-12-16",
+   "ticker": "SWARA",
+   "tries": 1
   },
   "statements:TCC": {
    "kind": "statements",

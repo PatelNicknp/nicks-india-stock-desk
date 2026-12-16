@@ -19,8 +19,8 @@
   "DISAQ": "2026-12-21",
   "ELCIDIN": "2026-12-21",
   "GOLDENTOBC": "2026-12-21",
-  "GUJRAFFIA": "2026-12-16",
-  "IL&FSTRANS": "2026-12-16",
+  "GUJRAFFIA": "2026-12-23",
+  "IL&FSTRANS": "2026-12-23",
   "LAKPRE": "2026-12-22",
   "ORTEL": "2026-12-22",
   "ZODIAC": "2026-12-16",
@@ -281,7 +281,7 @@
   "BNKETFAXIS": "2026-12-18",
   "NATPLY": "2026-12-17",
   "ISIFHLSG": "2026-11-26",
-  "JKSHAH": "2026-12-16",
+  "JKSHAH": "2026-12-23",
   "PRAXIS-RE3": "2026-11-28",
   "THAKKERS": "2026-12-04",
   "SMLMAH-RE": "2026-12-02",
@@ -296,8 +296,10 @@
   "ABCAP": "2026-12-20",
   "08QPR": "2026-12-14",
   "INDINFRA": "2026-12-21",
-  "MIHIKAPP": "2026-12-16",
-  "MATANGI": "2026-12-22"
+  "MIHIKAPP": "2026-12-17",
+  "MATANGI": "2026-12-22",
+  "MONOMARK": "2026-12-23",
+  "SWARA": "2026-12-23"
  },
  "shareholding_retry_after": {
   "08AGG": "2026-10-27",
@@ -318,43 +320,43 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-15T16:03Z",
- "last_statements_ok": 9,
- "last_statements_fail": 0,
+ "last_batch_at": "2026-12-16T01:44Z",
+ "last_statements_ok": 59,
+ "last_statements_fail": 1,
  "last_shareholding_ok": 186,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
-  "BIRET": "2026-12-15",
-  "EMBASSY": "2026-12-15",
-  "BAGMANE": "2026-12-15",
+  "BIRET": "2026-12-16",
+  "EMBASSY": "2026-12-16",
+  "BAGMANE": "2026-12-16",
   "DUMMYHEG": "2026-11-27",
   "DUMMYINGL1": "2026-11-04",
   "DUMMYINGL2": "2026-11-04",
-  "DUMMYINXGN": "2026-12-15",
+  "DUMMYINXGN": "2026-12-16",
   "OLAELEC-RE": "2026-10-27",
-  "APLABPP": "2026-12-15",
-  "ATLPP": "2026-12-15",
-  "GSAILPP": "2026-12-15",
-  "JAYKAYPP": "2026-12-15",
+  "APLABPP": "2026-12-16",
+  "ATLPP": "2026-12-16",
+  "GSAILPP": "2026-12-16",
+  "JAYKAYPP": "2026-12-16",
   "QDLCCPS": "2026-12-11",
-  "SURAJINDPP": "2026-12-15",
+  "SURAJINDPP": "2026-12-16",
   "VERTEXPP": "2026-12-15",
   "ICICIPRULI": "2026-10-27",
   "ACESEPP": "2026-11-20",
   "SHIVAM-RE1": "2026-11-16",
   "ANIRITPP": "2026-12-11",
   "CENTEXTPP": "2026-12-15",
-  "OLAPP": "2026-12-15",
+  "OLAPP": "2026-12-16",
   "SUVID-RE": "2026-11-17",
   "PRAXIS-RE3": "2026-12-01",
-  "FRATELLIPP": "2026-12-15",
+  "FRATELLIPP": "2026-12-16",
   "INDRAYANIPP": "2026-12-15",
   "SMLMAH-RE": "2026-12-07",
-  "SHRADDHAPP": "2026-12-15",
+  "SHRADDHAPP": "2026-12-16",
   "BONLON-RE": "2026-12-11",
   "ROML": "2026-12-07",
-  "EVONILEPP": "2026-12-15",
-  "MIHIKAPP": "2026-12-15"
+  "EVONILEPP": "2026-12-16",
+  "MIHIKAPP": "2026-12-16"
  },
  "last_shareholding_empty": 14,
  "last_shareholding_skipped": 0,
@@ -445,14 +447,14 @@
   },
   "GUJRAFFIA": {
    "count": 0,
-   "last_on": "2026-12-09",
-   "retry_after": "2026-12-16",
+   "last_on": "2026-12-16",
+   "retry_after": "2026-12-23",
    "note": "quote only, no results"
   },
   "IL&FSTRANS": {
    "count": 0,
-   "last_on": "2026-12-09",
-   "retry_after": "2026-12-16",
+   "last_on": "2026-12-16",
+   "retry_after": "2026-12-23",
    "note": "quote only, no results"
   },
   "LAKPRE": {
@@ -2017,8 +2019,8 @@
   },
   "JKSHAH": {
    "count": 0,
-   "last_on": "2026-12-09",
-   "retry_after": "2026-12-16",
+   "last_on": "2026-12-16",
+   "retry_after": "2026-12-23",
    "note": "quote only, no results"
   },
   "PRAXIS-RE3": {
@@ -2106,15 +2108,27 @@
    "note": "quote only, no results"
   },
   "MIHIKAPP": {
-   "count": 2,
-   "last_on": "2026-12-15",
-   "retry_after": "2026-12-16",
+   "count": 3,
+   "last_on": "2026-12-16",
+   "retry_after": "2026-12-17",
    "note": "no statement source answered"
   },
   "MATANGI": {
    "count": 0,
    "last_on": "2026-12-15",
    "retry_after": "2026-12-22",
+   "note": "quote only, no results"
+  },
+  "MONOMARK": {
+   "count": 0,
+   "last_on": "2026-12-16",
+   "retry_after": "2026-12-23",
+   "note": "quote only, no results"
+  },
+  "SWARA": {
+   "count": 0,
+   "last_on": "2026-12-16",
+   "retry_after": "2026-12-23",
    "note": "quote only, no results"
   }
  },
