@@ -76,7 +76,7 @@
   "ELMDIV": "2026-12-24",
   "ENERGY": "2026-12-23",
   "ENERGYAXIS": "2026-12-23",
-  "ENEXT50": "2026-12-18",
+  "ENEXT50": "2026-12-25",
   "EQUAL200": "2026-12-23",
   "EQUAL50": "2026-12-24",
   "EQUAL50ADD": "2026-12-23",
@@ -95,7 +95,7 @@
   "HARCR": "2026-12-24",
   "HDFCBSE500": "2026-12-24",
   "HDFCGROWTH": "2026-12-24",
-  "HDFCLOWVOL": "2026-12-18",
+  "HDFCLOWVOL": "2026-12-25",
   "HDFCMID150": "2026-12-24",
   "HDFCMOMENT": "2026-12-24",
   "HDFCNEXT50": "2026-12-24",
@@ -127,7 +127,7 @@
   "ITADD": "2026-12-24",
   "ITAXIS": "2026-12-24",
   "ITBEES": "2026-12-24",
-  "ITBETA": "2026-12-18",
+  "ITBETA": "2026-12-25",
   "ITETF": "2026-12-24",
   "ITIETF": "2026-12-24",
   "IVZSENSEX": "2026-12-24",
@@ -135,7 +135,7 @@
   "KIMIABL": "2026-12-24",
   "LARGEMID50": "2026-12-24",
   "LICNETFN50": "2026-12-24",
-  "LICNFNHGP": "2026-12-18",
+  "LICNFNHGP": "2026-12-25",
   "LICNMID100": "2026-12-24",
   "LOWVOLIETF": "2026-12-24",
   "MAFANG": "2026-12-24",
@@ -171,14 +171,14 @@
   "MON100": "2026-12-24",
   "MONIFTY500": "2026-12-24",
   "MONQ50": "2026-12-24",
-  "MOQUALITY": "2026-12-18",
+  "MOQUALITY": "2026-12-25",
   "MOREALTY": "2026-12-24",
   "MOSMALL250": "2026-12-24",
   "MOVALUE": "2026-12-24",
   "MSCI360": "2026-12-24",
   "MULTICAP": "2026-12-24",
   "NETF": "2026-12-24",
-  "NEXT30ADD": "2026-12-18",
+  "NEXT30ADD": "2026-12-25",
   "NEXT50": "2026-12-24",
   "NEXT50ADD": "2026-12-24",
   "NEXT50BETA": "2026-12-24",
@@ -255,11 +255,11 @@
   "TOP15IETF": "2026-12-24",
   "TOP20": "2026-12-24",
   "TPINDIA": "2026-12-24",
-  "VAL30IETF": "2026-12-18",
-  "VALUE": "2026-12-18",
-  "VALUEAXIS": "2026-12-18",
-  "VIKASPROP": "2026-12-18",
-  "ZMILGFIN": "2026-12-18",
+  "VAL30IETF": "2026-12-25",
+  "VALUE": "2026-12-25",
+  "VALUEAXIS": "2026-12-25",
+  "VIKASPROP": "2026-12-25",
+  "ZMILGFIN": "2026-12-25",
   "BIRLATOTAL": "2026-12-24",
   "LICNETFSEN": "2026-12-24",
   "MSCIADD": "2026-12-21",
@@ -292,16 +292,20 @@
   "RAIDEEPIND": "2026-12-10",
   "TSIFRG": "2026-12-10",
   "IGLFXPL-B": "2026-12-22",
-  "HEGRAPHITE": "2026-12-18",
+  "HEGRAPHITE": "2026-12-25",
   "ABCAP": "2026-12-20",
   "08QPR": "2026-12-24",
   "INDINFRA": "2026-12-21",
-  "MIHIKAPP": "2026-12-18",
+  "MIHIKAPP": "2026-12-21",
   "MATANGI": "2026-12-22",
   "MONOMARK": "2026-12-23",
   "SWARA": "2026-12-23",
-  "ANANTHBIO": "2026-12-18",
-  "ENCUBE": "2026-12-24"
+  "ANANTHBIO": "2026-12-19",
+  "ENCUBE": "2026-12-24",
+  "INTEGRIS": "2026-12-25",
+  "TIERAMET": "2026-12-25",
+  "TMCINDIA": "2026-12-25",
+  "TRAVELPLUS": "2026-12-25"
  },
  "shareholding_retry_after": {
   "08AGG": "2026-10-27",
@@ -322,45 +326,45 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-17T16:44Z",
- "last_statements_ok": 0,
- "last_statements_fail": 0,
+ "last_batch_at": "2026-12-17T18:59Z",
+ "last_statements_ok": 56,
+ "last_statements_fail": 2,
  "last_shareholding_ok": 185,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
-  "BIRET": "2026-12-17",
-  "EMBASSY": "2026-12-17",
-  "BAGMANE": "2026-12-17",
+  "BIRET": "2026-12-18",
+  "EMBASSY": "2026-12-18",
+  "BAGMANE": "2026-12-18",
   "DUMMYHEG": "2026-11-27",
   "DUMMYINGL1": "2026-11-04",
   "DUMMYINGL2": "2026-11-04",
-  "DUMMYINXGN": "2026-12-17",
+  "DUMMYINXGN": "2026-12-18",
   "OLAELEC-RE": "2026-10-27",
   "APLABPP": "2026-12-17",
-  "ATLPP": "2026-12-17",
-  "GSAILPP": "2026-12-17",
-  "JAYKAYPP": "2026-12-17",
+  "ATLPP": "2026-12-18",
+  "GSAILPP": "2026-12-18",
+  "JAYKAYPP": "2026-12-18",
   "QDLCCPS": "2026-12-11",
-  "SURAJINDPP": "2026-12-17",
+  "SURAJINDPP": "2026-12-18",
   "VERTEXPP": "2026-12-17",
   "ICICIPRULI": "2026-10-27",
   "ACESEPP": "2026-11-20",
   "SHIVAM-RE1": "2026-11-16",
   "ANIRITPP": "2026-12-11",
-  "CENTEXTPP": "2026-12-17",
-  "OLAPP": "2026-12-17",
+  "CENTEXTPP": "2026-12-18",
+  "OLAPP": "2026-12-18",
   "SUVID-RE": "2026-11-17",
   "PRAXIS-RE3": "2026-12-01",
-  "FRATELLIPP": "2026-12-17",
+  "FRATELLIPP": "2026-12-18",
   "INDRAYANIPP": "2026-12-17",
   "SMLMAH-RE": "2026-12-07",
   "SHRADDHAPP": "2026-12-16",
   "BONLON-RE": "2026-12-11",
   "ROML": "2026-12-07",
-  "EVONILEPP": "2026-12-17",
-  "MIHIKAPP": "2026-12-17",
-  "FIBE": "2026-12-17",
-  "LALBABA": "2026-12-17"
+  "EVONILEPP": "2026-12-18",
+  "MIHIKAPP": "2026-12-18",
+  "FIBE": "2026-12-18",
+  "LALBABA": "2026-12-18"
  },
  "last_shareholding_empty": 15,
  "last_shareholding_skipped": 0,
@@ -793,8 +797,8 @@
   },
   "ENEXT50": {
    "count": 0,
-   "last_on": "2026-12-11",
-   "retry_after": "2026-12-18",
+   "last_on": "2026-12-18",
+   "retry_after": "2026-12-25",
    "note": "quote only, no results"
   },
   "EQUAL200": {
@@ -907,8 +911,8 @@
   },
   "HDFCLOWVOL": {
    "count": 0,
-   "last_on": "2026-12-11",
-   "retry_after": "2026-12-18",
+   "last_on": "2026-12-18",
+   "retry_after": "2026-12-25",
    "note": "quote only, no results"
   },
   "HDFCMID150": {
@@ -1099,8 +1103,8 @@
   },
   "ITBETA": {
    "count": 0,
-   "last_on": "2026-12-11",
-   "retry_after": "2026-12-18",
+   "last_on": "2026-12-18",
+   "retry_after": "2026-12-25",
    "note": "quote only, no results"
   },
   "ITETF": {
@@ -1147,8 +1151,8 @@
   },
   "LICNFNHGP": {
    "count": 0,
-   "last_on": "2026-12-11",
-   "retry_after": "2026-12-18",
+   "last_on": "2026-12-18",
+   "retry_after": "2026-12-25",
    "note": "quote only, no results"
   },
   "LICNMID100": {
@@ -1363,8 +1367,8 @@
   },
   "MOQUALITY": {
    "count": 0,
-   "last_on": "2026-12-11",
-   "retry_after": "2026-12-18",
+   "last_on": "2026-12-18",
+   "retry_after": "2026-12-25",
    "note": "quote only, no results"
   },
   "MOREALTY": {
@@ -1405,8 +1409,8 @@
   },
   "NEXT30ADD": {
    "count": 0,
-   "last_on": "2026-12-11",
-   "retry_after": "2026-12-18",
+   "last_on": "2026-12-18",
+   "retry_after": "2026-12-25",
    "note": "quote only, no results"
   },
   "NEXT50": {
@@ -1867,32 +1871,32 @@
   },
   "VAL30IETF": {
    "count": 0,
-   "last_on": "2026-12-11",
-   "retry_after": "2026-12-18",
+   "last_on": "2026-12-18",
+   "retry_after": "2026-12-25",
    "note": "quote only, no results"
   },
   "VALUE": {
    "count": 0,
-   "last_on": "2026-12-11",
-   "retry_after": "2026-12-18",
+   "last_on": "2026-12-18",
+   "retry_after": "2026-12-25",
    "note": "quote only, no results"
   },
   "VALUEAXIS": {
    "count": 0,
-   "last_on": "2026-12-11",
-   "retry_after": "2026-12-18",
+   "last_on": "2026-12-18",
+   "retry_after": "2026-12-25",
    "note": "quote only, no results"
   },
   "VIKASPROP": {
    "count": 0,
-   "last_on": "2026-12-11",
-   "retry_after": "2026-12-18",
+   "last_on": "2026-12-18",
+   "retry_after": "2026-12-25",
    "note": "quote only, no results"
   },
   "ZMILGFIN": {
    "count": 0,
-   "last_on": "2026-12-11",
-   "retry_after": "2026-12-18",
+   "last_on": "2026-12-18",
+   "retry_after": "2026-12-25",
    "note": "quote only, no results"
   },
   "BIRLATOTAL": {
@@ -2089,8 +2093,8 @@
   },
   "HEGRAPHITE": {
    "count": 0,
-   "last_on": "2026-12-11",
-   "retry_after": "2026-12-18",
+   "last_on": "2026-12-18",
+   "retry_after": "2026-12-25",
    "note": "quote only, no results"
   },
   "ABCAP": {
@@ -2112,9 +2116,9 @@
    "note": "quote only, no results"
   },
   "MIHIKAPP": {
-   "count": 4,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-18",
+   "count": 5,
+   "last_on": "2026-12-18",
+   "retry_after": "2026-12-21",
    "note": "no statement source answered"
   },
   "MATANGI": {
@@ -2136,15 +2140,39 @@
    "note": "quote only, no results"
   },
   "ANANTHBIO": {
-   "count": 2,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-18",
+   "count": 3,
+   "last_on": "2026-12-18",
+   "retry_after": "2026-12-19",
    "note": "no statement source answered"
   },
   "ENCUBE": {
    "count": 0,
    "last_on": "2026-12-17",
    "retry_after": "2026-12-24",
+   "note": "quote only, no results"
+  },
+  "INTEGRIS": {
+   "count": 0,
+   "last_on": "2026-12-18",
+   "retry_after": "2026-12-25",
+   "note": "quote only, no results"
+  },
+  "TIERAMET": {
+   "count": 0,
+   "last_on": "2026-12-18",
+   "retry_after": "2026-12-25",
+   "note": "quote only, no results"
+  },
+  "TMCINDIA": {
+   "count": 0,
+   "last_on": "2026-12-18",
+   "retry_after": "2026-12-25",
+   "note": "quote only, no results"
+  },
+  "TRAVELPLUS": {
+   "count": 0,
+   "last_on": "2026-12-18",
+   "retry_after": "2026-12-25",
    "note": "quote only, no results"
   }
  },
