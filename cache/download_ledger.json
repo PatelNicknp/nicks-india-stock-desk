@@ -1,6 +1,22 @@
 {
  "incomplete": {
   "statements": [
+   "TPINDIA",
+   "TOP20",
+   "TOP15IETF",
+   "TOP10ADD",
+   "TOP100CASE",
+   "TELECANOR",
+   "TECH",
+   "STDSFAC",
+   "SNXT50BETA",
+   "SNXT50BEES",
+   "SNXT30BEES",
+   "SML100CASE",
+   "SMALLIETF",
+   "SMALLCAP",
+   "SMALLADD",
+   "SMALL250",
    "SILVERO",
    "SHARIABEES",
    "SETFSN50",
@@ -184,23 +200,7 @@
    "BANKIETF",
    "BANKBETF",
    "BANKBETA",
-   "BANKBEES",
-   "BANKADD",
-   "BANK10BETF",
-   "BANK10ADD",
-   "AUTOIETF",
-   "AMBARPIL",
-   "ALPL30IETF",
-   "ALPHAETF",
-   "ALPHA",
-   "AGVENTURES",
-   "ABSLPSE",
-   "ABSLNN50ET",
-   "ABSLMSCIN",
-   "ABSLBANETF",
-   "11QPD",
-   "11MPR",
-   "11MPD"
+   "BANKBEES"
   ]
  },
  "needs_person": {},
@@ -2738,48 +2738,48 @@
   },
   "statements:SMALL250": {
    "kind": "statements",
-   "last_on": "2026-12-10",
+   "last_on": "2026-12-17",
    "note": "quote only, no results",
-   "retry_after": "2026-12-17",
+   "retry_after": "2026-12-24",
    "since": "2026-11-16",
    "ticker": "SMALL250",
-   "tries": 4
+   "tries": 5
   },
   "statements:SMALLADD": {
    "kind": "statements",
-   "last_on": "2026-12-10",
+   "last_on": "2026-12-17",
    "note": "quote only, no results",
-   "retry_after": "2026-12-17",
+   "retry_after": "2026-12-24",
    "since": "2026-11-16",
    "ticker": "SMALLADD",
-   "tries": 4
+   "tries": 5
   },
   "statements:SMALLCAP": {
    "kind": "statements",
-   "last_on": "2026-12-10",
+   "last_on": "2026-12-17",
    "note": "quote only, no results",
-   "retry_after": "2026-12-17",
+   "retry_after": "2026-12-24",
    "since": "2026-11-16",
    "ticker": "SMALLCAP",
-   "tries": 4
+   "tries": 5
   },
   "statements:SMALLIETF": {
    "kind": "statements",
-   "last_on": "2026-12-10",
+   "last_on": "2026-12-17",
    "note": "quote only, no results",
-   "retry_after": "2026-12-17",
+   "retry_after": "2026-12-24",
    "since": "2026-11-16",
    "ticker": "SMALLIETF",
-   "tries": 4
+   "tries": 5
   },
   "statements:SML100CASE": {
    "kind": "statements",
-   "last_on": "2026-12-10",
+   "last_on": "2026-12-17",
    "note": "quote only, no results",
-   "retry_after": "2026-12-17",
+   "retry_after": "2026-12-24",
    "since": "2026-11-16",
    "ticker": "SML100CASE",
-   "tries": 4
+   "tries": 5
   },
   "statements:SMLMAH-RE": {
    "kind": "statements",
@@ -2792,39 +2792,39 @@
   },
   "statements:SNXT30BEES": {
    "kind": "statements",
-   "last_on": "2026-12-10",
+   "last_on": "2026-12-17",
    "note": "quote only, no results",
-   "retry_after": "2026-12-17",
+   "retry_after": "2026-12-24",
    "since": "2026-11-16",
    "ticker": "SNXT30BEES",
-   "tries": 4
+   "tries": 5
   },
   "statements:SNXT50BEES": {
    "kind": "statements",
-   "last_on": "2026-12-10",
+   "last_on": "2026-12-17",
    "note": "quote only, no results",
-   "retry_after": "2026-12-17",
+   "retry_after": "2026-12-24",
    "since": "2026-11-16",
    "ticker": "SNXT50BEES",
-   "tries": 4
+   "tries": 5
   },
   "statements:SNXT50BETA": {
    "kind": "statements",
-   "last_on": "2026-12-10",
+   "last_on": "2026-12-17",
    "note": "quote only, no results",
-   "retry_after": "2026-12-17",
+   "retry_after": "2026-12-24",
    "since": "2026-11-16",
    "ticker": "SNXT50BETA",
-   "tries": 4
+   "tries": 5
   },
   "statements:STDSFAC": {
    "kind": "statements",
-   "last_on": "2026-12-10",
+   "last_on": "2026-12-17",
    "note": "quote only, no results",
-   "retry_after": "2026-12-17",
+   "retry_after": "2026-12-24",
    "since": "2026-11-16",
    "ticker": "STDSFAC",
-   "tries": 4
+   "tries": 5
   },
   "statements:SUVID-RE": {
    "kind": "statements",
@@ -2864,21 +2864,21 @@
   },
   "statements:TECH": {
    "kind": "statements",
-   "last_on": "2026-12-10",
+   "last_on": "2026-12-17",
    "note": "quote only, no results",
-   "retry_after": "2026-12-17",
+   "retry_after": "2026-12-24",
    "since": "2026-11-17",
    "ticker": "TECH",
-   "tries": 4
+   "tries": 5
   },
   "statements:TELECANOR": {
    "kind": "statements",
-   "last_on": "2026-12-10",
+   "last_on": "2026-12-17",
    "note": "quote only, no results",
-   "retry_after": "2026-12-17",
+   "retry_after": "2026-12-24",
    "since": "2026-11-17",
    "ticker": "TELECANOR",
-   "tries": 4
+   "tries": 5
   },
   "statements:THAKKERS": {
    "kind": "statements",
@@ -2891,48 +2891,48 @@
   },
   "statements:TOP100CASE": {
    "kind": "statements",
-   "last_on": "2026-12-10",
+   "last_on": "2026-12-17",
    "note": "quote only, no results",
-   "retry_after": "2026-12-17",
+   "retry_after": "2026-12-24",
    "since": "2026-11-17",
    "ticker": "TOP100CASE",
-   "tries": 4
+   "tries": 5
   },
   "statements:TOP10ADD": {
    "kind": "statements",
-   "last_on": "2026-12-10",
+   "last_on": "2026-12-17",
    "note": "quote only, no results",
-   "retry_after": "2026-12-17",
+   "retry_after": "2026-12-24",
    "since": "2026-11-17",
    "ticker": "TOP10ADD",
-   "tries": 4
+   "tries": 5
   },
   "statements:TOP15IETF": {
    "kind": "statements",
-   "last_on": "2026-12-10",
+   "last_on": "2026-12-17",
    "note": "quote only, no results",
-   "retry_after": "2026-12-17",
+   "retry_after": "2026-12-24",
    "since": "2026-11-17",
    "ticker": "TOP15IETF",
-   "tries": 4
+   "tries": 5
   },
   "statements:TOP20": {
    "kind": "statements",
-   "last_on": "2026-12-10",
+   "last_on": "2026-12-17",
    "note": "quote only, no results",
-   "retry_after": "2026-12-17",
+   "retry_after": "2026-12-24",
    "since": "2026-11-17",
    "ticker": "TOP20",
-   "tries": 4
+   "tries": 5
   },
   "statements:TPINDIA": {
    "kind": "statements",
-   "last_on": "2026-12-10",
+   "last_on": "2026-12-17",
    "note": "quote only, no results",
-   "retry_after": "2026-12-17",
+   "retry_after": "2026-12-24",
    "since": "2026-11-17",
    "ticker": "TPINDIA",
-   "tries": 4
+   "tries": 5
   },
   "statements:TSIFDG": {
    "kind": "statements",
