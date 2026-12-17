@@ -103,7 +103,7 @@
   "HDFCNIFBAN": "2026-12-24",
   "HDFCNIFIT": "2026-12-24",
   "HDFCNIFTY": "2026-12-24",
-  "HDFCNIMEG": "2026-12-17",
+  "HDFCNIMEG": "2026-12-24",
   "HDFCPSUBK": "2026-12-24",
   "HDFCPVTBAN": "2026-12-24",
   "HDFCQUAL": "2026-12-24",
@@ -111,7 +111,7 @@
   "HDFCSML250": "2026-12-24",
   "HDFCVALUE": "2026-12-21",
   "HEALTHADD": "2026-12-24",
-  "HEALTHAXIS": "2026-12-17",
+  "HEALTHAXIS": "2026-12-24",
   "HEALTHCARE": "2026-12-24",
   "HEALTHIETF": "2026-12-24",
   "HEALTHY": "2026-12-24",
@@ -237,7 +237,7 @@
   "SETFBSE100": "2026-12-24",
   "SETFSN50": "2026-12-24",
   "SHARIABEES": "2026-12-24",
-  "SICAPIT": "2026-12-17",
+  "SICAPIT": "2026-12-24",
   "SILVERO": "2026-12-24",
   "SMALL250": "2026-12-24",
   "SMALLADD": "2026-12-24",
@@ -275,7 +275,7 @@
   "SBIPSUBNK": "2026-12-24",
   "BANKCASE": "2026-12-24",
   "TSIFDG": "2026-12-21",
-  "IDFSENSEXE": "2026-12-17",
+  "IDFSENSEXE": "2026-12-24",
   "FRONTCORP": "2026-12-21",
   "LOWVOL": "2026-12-22",
   "BNKETFAXIS": "2026-12-18",
@@ -294,7 +294,7 @@
   "IGLFXPL-B": "2026-12-22",
   "HEGRAPHITE": "2026-12-18",
   "ABCAP": "2026-12-20",
-  "08QPR": "2026-12-14",
+  "08QPR": "2026-12-24",
   "INDINFRA": "2026-12-21",
   "MIHIKAPP": "2026-12-18",
   "MATANGI": "2026-12-22",
@@ -322,10 +322,10 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-17T10:11Z",
- "last_statements_ok": 0,
+ "last_batch_at": "2026-12-17T13:48Z",
+ "last_statements_ok": 12,
  "last_statements_fail": 0,
- "last_shareholding_ok": 184,
+ "last_shareholding_ok": 185,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
   "BIRET": "2026-12-17",
@@ -358,9 +358,11 @@
   "BONLON-RE": "2026-12-11",
   "ROML": "2026-12-07",
   "EVONILEPP": "2026-12-17",
-  "MIHIKAPP": "2026-12-17"
+  "MIHIKAPP": "2026-12-17",
+  "FIBE": "2026-12-17",
+  "LALBABA": "2026-12-17"
  },
- "last_shareholding_empty": 16,
+ "last_shareholding_empty": 15,
  "last_shareholding_skipped": 0,
  "statements_failures": {
   "BAGMANE": {
@@ -953,8 +955,8 @@
   },
   "HDFCNIMEG": {
    "count": 0,
-   "last_on": "2026-12-10",
-   "retry_after": "2026-12-17",
+   "last_on": "2026-12-17",
+   "retry_after": "2026-12-24",
    "note": "quote only, no results"
   },
   "HDFCPSUBK": {
@@ -1001,8 +1003,8 @@
   },
   "HEALTHAXIS": {
    "count": 0,
-   "last_on": "2026-12-10",
-   "retry_after": "2026-12-17",
+   "last_on": "2026-12-17",
+   "retry_after": "2026-12-24",
    "note": "quote only, no results"
   },
   "HEALTHCARE": {
@@ -1757,8 +1759,8 @@
   },
   "SICAPIT": {
    "count": 0,
-   "last_on": "2026-12-10",
-   "retry_after": "2026-12-17",
+   "last_on": "2026-12-17",
+   "retry_after": "2026-12-24",
    "note": "quote only, no results"
   },
   "SILVERO": {
@@ -1985,8 +1987,8 @@
   },
   "IDFSENSEXE": {
    "count": 0,
-   "last_on": "2026-12-10",
-   "retry_after": "2026-12-17",
+   "last_on": "2026-12-17",
+   "retry_after": "2026-12-24",
    "note": "quote only, no results"
   },
   "FRONTCORP": {
@@ -2099,8 +2101,8 @@
   },
   "08QPR": {
    "count": 0,
-   "last_on": "2026-12-07",
-   "retry_after": "2026-12-14",
+   "last_on": "2026-12-17",
+   "retry_after": "2026-12-24",
    "note": "quote only, no results"
   },
   "INDINFRA": {

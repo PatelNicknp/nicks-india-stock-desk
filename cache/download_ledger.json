@@ -1,6 +1,11 @@
 {
  "incomplete": {
   "statements": [
+   "SICAPIT",
+   "IDFSENSEXE",
+   "HEALTHAXIS",
+   "HDFCNIMEG",
+   "08QPR",
    "TPINDIA",
    "TOP20",
    "TOP15IETF",
@@ -195,24 +200,19 @@
    "BFSI",
    "BBNPNBETF",
    "BARODARY",
-   "BANKPSU",
-   "BANKNIFTY1",
-   "BANKIETF",
-   "BANKBETF",
-   "BANKBETA",
-   "BANKBEES"
+   "BANKPSU"
   ]
  },
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-12-17T03:51Z",
-   "fails": 57,
+   "cooldown_until": "2026-12-17T19:34Z",
+   "fails": 58,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
-   "cooldown_until": "2026-12-17T12:22Z",
-   "fails": 108,
+   "cooldown_until": "2026-12-17T19:34Z",
+   "fails": 109,
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE results": {
@@ -222,8 +222,8 @@
   },
   "NSE shareholding": {
    "cooldown_until": "",
-   "fails": 1,
-   "last_error": "skipped after repeated failures in this run"
+   "fails": 0,
+   "last_error": ""
   },
   "Screener About": {
    "cooldown_until": "",
@@ -362,12 +362,12 @@
   },
   "statements:08QPR": {
    "kind": "statements",
-   "last_on": "2026-12-07",
+   "last_on": "2026-12-17",
    "note": "quote only, no results",
-   "retry_after": "2026-12-14",
+   "retry_after": "2026-12-24",
    "since": "2026-12-07",
    "ticker": "08QPR",
-   "tries": 1
+   "tries": 2
   },
   "statements:11AGG": {
    "kind": "statements",
@@ -1262,12 +1262,12 @@
   },
   "statements:HDFCNIMEG": {
    "kind": "statements",
-   "last_on": "2026-12-10",
+   "last_on": "2026-12-17",
    "note": "quote only, no results",
-   "retry_after": "2026-12-17",
+   "retry_after": "2026-12-24",
    "since": "2026-11-16",
    "ticker": "HDFCNIMEG",
-   "tries": 4
+   "tries": 5
   },
   "statements:HDFCPSUBK": {
    "kind": "statements",
@@ -1334,12 +1334,12 @@
   },
   "statements:HEALTHAXIS": {
    "kind": "statements",
-   "last_on": "2026-12-10",
+   "last_on": "2026-12-17",
    "note": "quote only, no results",
-   "retry_after": "2026-12-17",
+   "retry_after": "2026-12-24",
    "since": "2026-11-16",
    "ticker": "HEALTHAXIS",
-   "tries": 4
+   "tries": 5
   },
   "statements:HEALTHCARE": {
    "kind": "statements",
@@ -1406,12 +1406,12 @@
   },
   "statements:IDFSENSEXE": {
    "kind": "statements",
-   "last_on": "2026-12-10",
+   "last_on": "2026-12-17",
    "note": "quote only, no results",
-   "retry_after": "2026-12-17",
+   "retry_after": "2026-12-24",
    "since": "2026-11-17",
    "ticker": "IDFSENSEXE",
-   "tries": 4
+   "tries": 5
   },
   "statements:IGLFXPL-B": {
    "kind": "statements",
@@ -2711,12 +2711,12 @@
   },
   "statements:SICAPIT": {
    "kind": "statements",
-   "last_on": "2026-12-10",
+   "last_on": "2026-12-17",
    "note": "quote only, no results",
-   "retry_after": "2026-12-17",
+   "retry_after": "2026-12-24",
    "since": "2026-11-16",
    "ticker": "SICAPIT",
-   "tries": 4
+   "tries": 5
   },
   "statements:SILVERO": {
    "kind": "statements",
