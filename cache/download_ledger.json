@@ -1,6 +1,7 @@
 {
  "incomplete": {
   "statements": [
+   "RAIDEEPIND",
    "ZMILGFIN",
    "VIKASPROP",
    "VALUEAXIS",
@@ -199,15 +200,14 @@
    "EVIETF",
    "ESG",
    "EQUAL50ADD",
-   "EQUAL200",
-   "ENERGYAXIS"
+   "EQUAL200"
   ]
  },
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-12-17T19:34Z",
-   "fails": 58,
+   "cooldown_until": "2026-12-18T18:27Z",
+   "fails": 59,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
@@ -2432,12 +2432,12 @@
   },
   "statements:RAIDEEPIND": {
    "kind": "statements",
-   "last_on": "2026-12-03",
+   "last_on": "2026-12-18",
    "note": "quote only, no results",
-   "retry_after": "2026-12-10",
+   "retry_after": "2026-12-25",
    "since": "2026-12-03",
    "ticker": "RAIDEEPIND",
-   "tries": 1
+   "tries": 2
   },
   "statements:RAJVIR": {
    "kind": "statements",

@@ -289,7 +289,7 @@
   "BONLON-RE": "2026-12-16",
   "COSENER": "2026-12-03",
   "FOODLINK": "2026-12-20",
-  "RAIDEEPIND": "2026-12-10",
+  "RAIDEEPIND": "2026-12-25",
   "TSIFRG": "2026-12-10",
   "IGLFXPL-B": "2026-12-22",
   "HEGRAPHITE": "2026-12-25",
@@ -326,10 +326,10 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-18T09:03Z",
- "last_statements_ok": 0,
+ "last_batch_at": "2026-12-18T12:41Z",
+ "last_statements_ok": 12,
  "last_statements_fail": 0,
- "last_shareholding_ok": 187,
+ "last_shareholding_ok": 183,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
   "BIRET": "2026-12-18",
@@ -346,7 +346,7 @@
   "JAYKAYPP": "2026-12-18",
   "QDLCCPS": "2026-12-11",
   "SURAJINDPP": "2026-12-18",
-  "VERTEXPP": "2026-12-17",
+  "VERTEXPP": "2026-12-18",
   "ICICIPRULI": "2026-10-27",
   "ACESEPP": "2026-11-20",
   "SHIVAM-RE1": "2026-11-16",
@@ -356,15 +356,17 @@
   "SUVID-RE": "2026-11-17",
   "PRAXIS-RE3": "2026-12-01",
   "FRATELLIPP": "2026-12-18",
-  "INDRAYANIPP": "2026-12-17",
+  "INDRAYANIPP": "2026-12-18",
   "SMLMAH-RE": "2026-12-07",
   "SHRADDHAPP": "2026-12-16",
   "BONLON-RE": "2026-12-11",
   "ROML": "2026-12-07",
   "EVONILEPP": "2026-12-18",
-  "MIHIKAPP": "2026-12-18"
+  "MIHIKAPP": "2026-12-18",
+  "ATOMBERG": "2026-12-18",
+  "PRISMOYO": "2026-12-18"
  },
- "last_shareholding_empty": 13,
+ "last_shareholding_empty": 17,
  "last_shareholding_skipped": 0,
  "statements_failures": {
   "BAGMANE": {
@@ -2073,8 +2075,8 @@
   },
   "RAIDEEPIND": {
    "count": 0,
-   "last_on": "2026-12-03",
-   "retry_after": "2026-12-10",
+   "last_on": "2026-12-18",
+   "retry_after": "2026-12-25",
    "note": "quote only, no results"
   },
   "TSIFRG": {
