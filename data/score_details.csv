@@ -32879,6 +32879,22 @@ CRESTO,Sentiment,Institutional 13F trend,0,zero,,,
 CRESTO,Sentiment,Insider buys vs sells,,n/a,,,
 CRESTO,Earnings,Latest earnings vs estimate,,n/a,,,
 CRESTO,Sector,"Sector vs S&P 500, 3 months",0,zero,,,
+CSM,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
+CSM,Technical,Oscillator (RSI-14),0,zero,41.0,,
+CSM,Financials,Forward P/E (lower is better),,n/a,,,
+CSM,Financials,Trailing P/E (lower is better),,n/a,,,
+CSM,Financials,Price / sales (lower is better),1,plus 1,1.744127460609553,3.0164204103694403,1.0
+CSM,Financials,Debt / equity (lower is better),-1,minus 1,0.702646632271713,0.40058955954962333,-1.0
+CSM,Financials,Price / free cash flow (lower is better),,n/a,,,
+CSM,Financials,Revenue growth (higher is better),1,plus 1,13.41,11.95,-1.0
+CSM,Financials,EPS growth (higher is better),,n/a,,,
+CSM,Financials,Return on equity (higher is better),0,zero,22.97,23.59,1.0
+CSM,Financials,Dividend yield (higher is better),-1,minus 1,0.1,0.25,1.0
+CSM,Sentiment,Analyst rating,,n/a,,,
+CSM,Sentiment,Institutional 13F trend,0,zero,,,
+CSM,Sentiment,Insider buys vs sells,,n/a,,,
+CSM,Earnings,Latest earnings vs estimate,,n/a,,,
+CSM,Sector,"Sector vs S&P 500, 3 months",1,plus 1,-29.54,,
 DHANFAB,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 DHANFAB,Technical,Oscillator (RSI-14),0,zero,43.6,,
 DHANFAB,Financials,Forward P/E (lower is better),,n/a,,,
@@ -34591,22 +34607,6 @@ CMMHOSP,Sentiment,Institutional 13F trend,0,zero,,,
 CMMHOSP,Sentiment,Insider buys vs sells,,n/a,,,
 CMMHOSP,Earnings,Latest earnings vs estimate,,n/a,,,
 CMMHOSP,Sector,"Sector vs S&P 500, 3 months",1,plus 1,-10.65,,
-CSM,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
-CSM,Technical,Oscillator (RSI-14),0,zero,41.0,,
-CSM,Financials,Forward P/E (lower is better),,n/a,,,
-CSM,Financials,Trailing P/E (lower is better),,n/a,,,
-CSM,Financials,Price / sales (lower is better),1,plus 1,1.744127460609553,3.0164204103694403,1.0
-CSM,Financials,Debt / equity (lower is better),-1,minus 1,0.702646632271713,0.40058955954962333,-1.0
-CSM,Financials,Price / free cash flow (lower is better),,n/a,,,
-CSM,Financials,Revenue growth (higher is better),1,plus 1,13.41,11.95,-1.0
-CSM,Financials,EPS growth (higher is better),,n/a,,,
-CSM,Financials,Return on equity (higher is better),0,zero,22.97,23.59,1.0
-CSM,Financials,Dividend yield (higher is better),-1,minus 1,0.1,0.25,1.0
-CSM,Sentiment,Analyst rating,,n/a,,,
-CSM,Sentiment,Institutional 13F trend,,n/a,,,
-CSM,Sentiment,Insider buys vs sells,,n/a,,,
-CSM,Earnings,Latest earnings vs estimate,,n/a,,,
-CSM,Sector,"Sector vs S&P 500, 3 months",1,plus 1,-29.54,,
 DISHTV,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 DISHTV,Technical,Oscillator (RSI-14),0,zero,31.5,,
 DISHTV,Financials,Forward P/E (lower is better),,n/a,-1.1111112,,1.0
