@@ -1,6 +1,9 @@
 {
  "incomplete": {
   "statements": [
+   "POWERIETF",
+   "ABCAP",
+   "FOODLINK",
    "RAIDEEPIND",
    "ZMILGFIN",
    "VIKASPROP",
@@ -197,17 +200,14 @@
    "FLEXIADD",
    "FINIETF",
    "EVINDIA",
-   "EVIETF",
-   "ESG",
-   "EQUAL50ADD",
-   "EQUAL200"
+   "EVIETF"
   ]
  },
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-12-18T18:27Z",
-   "fails": 59,
+   "cooldown_until": "2026-12-20T00:56Z",
+   "fails": 60,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
@@ -221,8 +221,8 @@
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE shareholding": {
-   "cooldown_until": "2026-12-19T13:13Z",
-   "fails": 3,
+   "cooldown_until": "2026-12-20T00:56Z",
+   "fails": 4,
    "last_error": "skipped after repeated failures in this run"
   },
   "Screener About": {
@@ -470,12 +470,12 @@
   },
   "statements:ABCAP": {
    "kind": "statements",
-   "last_on": "2026-12-13",
+   "last_on": "2026-12-20",
    "note": "quote only, no results",
-   "retry_after": "2026-12-20",
+   "retry_after": "2026-12-27",
    "since": "2026-12-04",
    "ticker": "ABCAP",
-   "tries": 4
+   "tries": 5
   },
   "statements:ABSL10BANK": {
    "kind": "statements",
@@ -569,12 +569,12 @@
   },
   "statements:ANANTHBIO": {
    "kind": "statements",
-   "last_on": "2026-12-19",
+   "last_on": "2026-12-20",
    "note": "no statement source answered",
-   "retry_after": "2026-12-20",
+   "retry_after": "2026-12-23",
    "since": "2026-12-16",
    "ticker": "ANANTHBIO",
-   "tries": 4
+   "tries": 5
   },
   "statements:ARTEMISMED": {
    "kind": "statements",
@@ -1091,12 +1091,12 @@
   },
   "statements:FOODLINK": {
    "kind": "statements",
-   "last_on": "2026-12-13",
+   "last_on": "2026-12-20",
    "note": "quote only, no results",
-   "retry_after": "2026-12-20",
+   "retry_after": "2026-12-27",
    "since": "2026-12-03",
    "ticker": "FOODLINK",
-   "tries": 5
+   "tries": 6
   },
   "statements:FRONTCORP": {
    "kind": "statements",
@@ -2342,12 +2342,12 @@
   },
   "statements:POWERIETF": {
    "kind": "statements",
-   "last_on": "2026-12-13",
+   "last_on": "2026-12-20",
    "note": "quote only, no results",
-   "retry_after": "2026-12-20",
+   "retry_after": "2026-12-27",
    "since": "2026-11-11",
    "ticker": "POWERIETF",
-   "tries": 9
+   "tries": 10
   },
   "statements:PRAXIS-RE3": {
    "kind": "statements",
