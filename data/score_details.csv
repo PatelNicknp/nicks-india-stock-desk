@@ -2945,7 +2945,7 @@ STERPOW,Earnings,Latest earnings vs estimate,,n/a,,,
 STERPOW,Sector,"Sector vs S&P 500, 3 months",1,plus 1,-24.4,,
 VARMORA,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 VARMORA,Technical,Oscillator (RSI-14),1,plus 1,54.9,,
-VARMORA,Financials,Forward P/E (lower is better),,n/a,18.27973,,-1.0
+VARMORA,Financials,Forward P/E (lower is better),,n/a,18.65,,-1.0
 VARMORA,Financials,Trailing P/E (lower is better),,n/a,,,
 VARMORA,Financials,Price / sales (lower is better),1,plus 1,1.8988543243283729,2.2355979687656267,-1.0
 VARMORA,Financials,Debt / equity (lower is better),1,plus 1,0.46778457793597483,0.5867822632877749,-1.0
@@ -4913,7 +4913,7 @@ CEATLTD,Earnings,Latest earnings vs estimate,1,plus 1,,,
 CEATLTD,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-9.36,,
 CEMPRO,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 CEMPRO,Technical,Oscillator (RSI-14),1,plus 1,62.8,,
-CEMPRO,Financials,Forward P/E (lower is better),1,plus 1,23.654888,68.05418812825228,-1.0
+CEMPRO,Financials,Forward P/E (lower is better),1,plus 1,23.654888,68.05418812825228,0.0
 CEMPRO,Financials,Trailing P/E (lower is better),1,plus 1,38.31636863823934,68.05418812825228,-1.0
 CEMPRO,Financials,Price / sales (lower is better),-1,minus 1,2.223961122933037,2.05365559444071,-1.0
 CEMPRO,Financials,Debt / equity (lower is better),1,plus 1,0.3517294036802321,0.5852486410283678,-1.0
@@ -7905,7 +7905,7 @@ PARASHLTH,Earnings,Latest earnings vs estimate,,n/a,,,
 PARASHLTH,Sector,"Sector vs S&P 500, 3 months",1,plus 1,,,
 SBIFUNDS,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 SBIFUNDS,Technical,Oscillator (RSI-14),1,plus 1,66.2,,
-SBIFUNDS,Financials,Forward P/E (lower is better),,n/a,27.482756,,-1.0
+SBIFUNDS,Financials,Forward P/E (lower is better),,n/a,28.67628,,-1.0
 SBIFUNDS,Financials,Trailing P/E (lower is better),,n/a,,,
 SBIFUNDS,Financials,Price / sales (lower is better),,n/a,24.404289428165672,,-1.0
 SBIFUNDS,Financials,Debt / equity (lower is better),,n/a,,,
@@ -12303,6 +12303,22 @@ RAGHUNAT,Sentiment,Institutional 13F trend,-1,minus 1,,,
 RAGHUNAT,Sentiment,Insider buys vs sells,,n/a,,,
 RAGHUNAT,Earnings,Latest earnings vs estimate,,n/a,,,
 RAGHUNAT,Sector,"Sector vs S&P 500, 3 months",0,zero,-10.15,,
+RENTOMOJO,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
+RENTOMOJO,Technical,Oscillator (RSI-14),0,zero,55.7,,
+RENTOMOJO,Financials,Forward P/E (lower is better),,n/a,63.314438,,-1.0
+RENTOMOJO,Financials,Trailing P/E (lower is better),,n/a,,,
+RENTOMOJO,Financials,Price / sales (lower is better),1,plus 1,17.365806997152777,32.109504960691176,-1.0
+RENTOMOJO,Financials,Debt / equity (lower is better),1,plus 1,0.788105082029837,2.4257522028324376,-1.0
+RENTOMOJO,Financials,Price / free cash flow (lower is better),,n/a,,,
+RENTOMOJO,Financials,Revenue growth (higher is better),-1,minus 1,39.48,48.9,1.0
+RENTOMOJO,Financials,EPS growth (higher is better),,n/a,,,
+RENTOMOJO,Financials,Return on equity (higher is better),1,plus 1,35.26,19.79,1.0
+RENTOMOJO,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
+RENTOMOJO,Sentiment,Analyst rating,1,plus 1,1.0,,
+RENTOMOJO,Sentiment,Institutional 13F trend,,n/a,,,
+RENTOMOJO,Sentiment,Insider buys vs sells,,n/a,,,
+RENTOMOJO,Earnings,Latest earnings vs estimate,,n/a,,,
+RENTOMOJO,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 SAIPARENT,Technical,Trend vs 20-day and 50-day,0,zero,,,
 SAIPARENT,Technical,Oscillator (RSI-14),1,plus 1,48.6,,
 SAIPARENT,Financials,Forward P/E (lower is better),,n/a,,,
@@ -16417,7 +16433,7 @@ SUDARSHAN,Earnings,Latest earnings vs estimate,,n/a,,,
 SUDARSHAN,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 SYMBIOTEC,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 SYMBIOTEC,Technical,Oscillator (RSI-14),0,zero,70.2,,
-SYMBIOTEC,Financials,Forward P/E (lower is better),,n/a,59.628475,,-1.0
+SYMBIOTEC,Financials,Forward P/E (lower is better),,n/a,60.90278,,-1.0
 SYMBIOTEC,Financials,Trailing P/E (lower is better),,n/a,,,
 SYMBIOTEC,Financials,Price / sales (lower is better),-1,minus 1,12.944388879329091,10.71879029118233,-1.0
 SYMBIOTEC,Financials,Debt / equity (lower is better),1,plus 1,0.34007114713889347,0.4574904923997964,-1.0
@@ -17265,7 +17281,7 @@ SANCTRN,Earnings,Latest earnings vs estimate,,n/a,,,
 SANCTRN,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-19.92,,
 SHIPROCKET,Technical,Trend vs 20-day and 50-day,0,zero,,,
 SHIPROCKET,Technical,Oscillator (RSI-14),1,plus 1,46.5,,
-SHIPROCKET,Financials,Forward P/E (lower is better),,n/a,41.39612,,-1.0
+SHIPROCKET,Financials,Forward P/E (lower is better),,n/a,40.883305,,-1.0
 SHIPROCKET,Financials,Trailing P/E (lower is better),,n/a,,,
 SHIPROCKET,Financials,Price / sales (lower is better),,n/a,,,
 SHIPROCKET,Financials,Debt / equity (lower is better),-1,minus 1,0.2261907182983,0.2098054812012841,-1.0
@@ -17711,22 +17727,6 @@ PRIMEPRO,Sentiment,Institutional 13F trend,0,zero,,,
 PRIMEPRO,Sentiment,Insider buys vs sells,,n/a,,,
 PRIMEPRO,Earnings,Latest earnings vs estimate,,n/a,,,
 PRIMEPRO,Sector,"Sector vs S&P 500, 3 months",0,zero,-20.6,,
-RENTOMOJO,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
-RENTOMOJO,Technical,Oscillator (RSI-14),0,zero,55.7,,
-RENTOMOJO,Financials,Forward P/E (lower is better),,n/a,,,
-RENTOMOJO,Financials,Trailing P/E (lower is better),,n/a,,,
-RENTOMOJO,Financials,Price / sales (lower is better),1,plus 1,17.365806997152777,32.109504960691176,-1.0
-RENTOMOJO,Financials,Debt / equity (lower is better),1,plus 1,0.788105082029837,2.4257522028324376,-1.0
-RENTOMOJO,Financials,Price / free cash flow (lower is better),,n/a,,,
-RENTOMOJO,Financials,Revenue growth (higher is better),-1,minus 1,39.48,48.9,1.0
-RENTOMOJO,Financials,EPS growth (higher is better),,n/a,,,
-RENTOMOJO,Financials,Return on equity (higher is better),1,plus 1,35.26,19.79,1.0
-RENTOMOJO,Financials,Dividend yield (higher is better),0,zero,0.0,0.0,0.0
-RENTOMOJO,Sentiment,Analyst rating,,n/a,,,
-RENTOMOJO,Sentiment,Institutional 13F trend,,n/a,,,
-RENTOMOJO,Sentiment,Insider buys vs sells,,n/a,,,
-RENTOMOJO,Earnings,Latest earnings vs estimate,,n/a,,,
-RENTOMOJO,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,,,
 SITINET,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 SITINET,Technical,Oscillator (RSI-14),0,zero,46.9,,
 SITINET,Financials,Forward P/E (lower is better),,n/a,,,
@@ -18145,7 +18145,7 @@ PATSPINLTD,Earnings,Latest earnings vs estimate,,n/a,,,
 PATSPINLTD,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-0.75,,
 PERNIASPOP,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 PERNIASPOP,Technical,Oscillator (RSI-14),1,plus 1,62.7,,
-PERNIASPOP,Financials,Forward P/E (lower is better),,n/a,-85.67213,,1.0
+PERNIASPOP,Financials,Forward P/E (lower is better),,n/a,-91.80328,,1.0
 PERNIASPOP,Financials,Trailing P/E (lower is better),,n/a,,,
 PERNIASPOP,Financials,Price / sales (lower is better),1,plus 1,7.944567088527493,10.215109359166313,-1.0
 PERNIASPOP,Financials,Debt / equity (lower is better),,n/a,,4.372409411816977,
@@ -21233,7 +21233,7 @@ TRANSRAILL,Earnings,Latest earnings vs estimate,,n/a,,,
 TRANSRAILL,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-19.66,,
 UJJIVANSFB,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 UJJIVANSFB,Technical,Oscillator (RSI-14),0,zero,33.2,,
-UJJIVANSFB,Financials,Forward P/E (lower is better),,n/a,6.899246,,1.0
+UJJIVANSFB,Financials,Forward P/E (lower is better),,n/a,6.8061547,,1.0
 UJJIVANSFB,Financials,Trailing P/E (lower is better),,n/a,,,
 UJJIVANSFB,Financials,Price / sales (lower is better),1,plus 1,1.7821801004985136,2.6149163360911456,1.0
 UJJIVANSFB,Financials,Debt / equity (lower is better),-1,minus 1,0.4016949220051753,0.3813577132092705,-1.0
@@ -31601,7 +31601,7 @@ AEPL,Earnings,Latest earnings vs estimate,,n/a,,,
 AEPL,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-10.11,,
 AJAXENGG,Technical,Trend vs 20-day and 50-day,1,plus 1,,,
 AJAXENGG,Technical,Oscillator (RSI-14),1,plus 1,61.8,,
-AJAXENGG,Financials,Forward P/E (lower is better),,n/a,23.716188,,-1.0
+AJAXENGG,Financials,Forward P/E (lower is better),,n/a,23.716188,,0.0
 AJAXENGG,Financials,Trailing P/E (lower is better),,n/a,,,
 AJAXENGG,Financials,Price / sales (lower is better),1,plus 1,3.4283446161835607,4.516388930058485,-1.0
 AJAXENGG,Financials,Debt / equity (lower is better),1,plus 1,0.0011615042776866185,0.008901758347595988,1.0
@@ -38737,7 +38737,7 @@ MOLDTECH,Earnings,Latest earnings vs estimate,-1,minus 1,,,
 MOLDTECH,Sector,"Sector vs S&P 500, 3 months",-1,minus 1,-63.79,,
 OLECTRA,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 OLECTRA,Technical,Oscillator (RSI-14),0,zero,35.4,,
-OLECTRA,Financials,Forward P/E (lower is better),1,plus 1,23.71478,134.5581549586556,-1.0
+OLECTRA,Financials,Forward P/E (lower is better),1,plus 1,23.71478,134.5581549586556,0.0
 OLECTRA,Financials,Trailing P/E (lower is better),1,plus 1,42.77020890099909,134.5581549586556,-1.0
 OLECTRA,Financials,Price / sales (lower is better),1,plus 1,3.006710915554523,8.915694935707947,-1.0
 OLECTRA,Financials,Debt / equity (lower is better),-1,minus 1,0.21139531764451777,0.17809398397929546,1.0
@@ -55105,7 +55105,7 @@ TVVISION,Earnings,Latest earnings vs estimate,,n/a,,,
 TVVISION,Sector,"Sector vs S&P 500, 3 months",0,zero,-61.54,,
 VAML,Technical,Trend vs 20-day and 50-day,-1,minus 1,,,
 VAML,Technical,Oscillator (RSI-14),0,zero,37.8,,
-VAML,Financials,Forward P/E (lower is better),,n/a,6.7098165,,1.0
+VAML,Financials,Forward P/E (lower is better),,n/a,6.192594,,1.0
 VAML,Financials,Trailing P/E (lower is better),,n/a,,,
 VAML,Financials,Price / sales (lower is better),,n/a,,,
 VAML,Financials,Debt / equity (lower is better),,n/a,,,
