@@ -14,8 +14,8 @@
   "SUVID-RE": "2026-11-22",
   "ARTEMISMED": "2026-12-28",
   "SINGERIND": "2026-12-21",
-  "TCC": "2026-12-21",
-  "AARNAV": "2026-12-21",
+  "TCC": "2026-12-28",
+  "AARNAV": "2026-12-28",
   "DISAQ": "2026-12-21",
   "ELCIDIN": "2026-12-21",
   "GOLDENTOBC": "2026-12-21",
@@ -324,8 +324,8 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-20T19:15Z",
- "last_statements_ok": 60,
+ "last_batch_at": "2026-12-20T19:44Z",
+ "last_statements_ok": 65,
  "last_statements_fail": 0,
  "last_shareholding_ok": 185,
  "last_shareholding_fail": 0,
@@ -421,14 +421,14 @@
   },
   "TCC": {
    "count": 0,
-   "last_on": "2026-12-14",
-   "retry_after": "2026-12-21",
+   "last_on": "2026-12-21",
+   "retry_after": "2026-12-28",
    "note": "quote only, no results"
   },
   "AARNAV": {
    "count": 0,
-   "last_on": "2026-12-14",
-   "retry_after": "2026-12-21",
+   "last_on": "2026-12-21",
+   "retry_after": "2026-12-28",
    "note": "quote only, no results"
   },
   "DISAQ": {
