@@ -1,6 +1,14 @@
 {
  "incomplete": {
   "statements": [
+   "INDINFRA",
+   "HDFCVALUE",
+   "FRONTCORP",
+   "SINGERIND",
+   "GUJVICTORY",
+   "GOLDENTOBC",
+   "ELCIDIN",
+   "DISAQ",
    "AARNAV",
    "TCC",
    "ARTEMISMED",
@@ -192,15 +200,7 @@
    "ELMDIV",
    "EBANK10",
    "CONSUMAXIS",
-   "BIRLATOTAL",
-   "BANKCASE",
-   "ENCUBE",
-   "ESENSEX",
-   "BANKETF",
-   "SANCF",
-   "FMCGIETF",
-   "FMCGADD",
-   "FLEXIADD"
+   "BIRLATOTAL"
   ]
  },
  "needs_person": {},
@@ -211,8 +211,8 @@
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
-   "cooldown_until": "2026-12-20T20:53Z",
-   "fails": 120,
+   "cooldown_until": "2026-12-21T02:55Z",
+   "fails": 121,
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE results": {
@@ -875,12 +875,12 @@
   },
   "statements:DISAQ": {
    "kind": "statements",
-   "last_on": "2026-12-14",
+   "last_on": "2026-12-21",
    "note": "quote only, no results",
-   "retry_after": "2026-12-21",
+   "retry_after": "2026-12-28",
    "since": "2026-11-16",
    "ticker": "DISAQ",
-   "tries": 5
+   "tries": 6
   },
   "statements:DIVIDEND": {
    "kind": "statements",
@@ -929,12 +929,12 @@
   },
   "statements:ELCIDIN": {
    "kind": "statements",
-   "last_on": "2026-12-14",
+   "last_on": "2026-12-21",
    "note": "quote only, no results",
-   "retry_after": "2026-12-21",
+   "retry_after": "2026-12-28",
    "since": "2026-11-16",
    "ticker": "ELCIDIN",
-   "tries": 5
+   "tries": 6
   },
   "statements:ELMDIV": {
    "kind": "statements",
@@ -1091,21 +1091,21 @@
   },
   "statements:FRONTCORP": {
    "kind": "statements",
-   "last_on": "2026-12-14",
+   "last_on": "2026-12-21",
    "note": "quote only, no results",
-   "retry_after": "2026-12-21",
+   "retry_after": "2026-12-28",
    "since": "2026-11-17",
    "ticker": "FRONTCORP",
-   "tries": 4
+   "tries": 5
   },
   "statements:GOLDENTOBC": {
    "kind": "statements",
-   "last_on": "2026-12-14",
+   "last_on": "2026-12-21",
    "note": "quote only, no results",
-   "retry_after": "2026-12-21",
+   "retry_after": "2026-12-28",
    "since": "2026-11-16",
    "ticker": "GOLDENTOBC",
-   "tries": 5
+   "tries": 6
   },
   "statements:GROWWDEFNC": {
    "kind": "statements",
@@ -1151,6 +1151,15 @@
    "since": "2026-11-16",
    "ticker": "GUJRAFFIA",
    "tries": 6
+  },
+  "statements:GUJVICTORY": {
+   "kind": "statements",
+   "last_on": "2026-12-21",
+   "note": "quote only, no results",
+   "retry_after": "2026-12-28",
+   "since": "2026-12-21",
+   "ticker": "GUJVICTORY",
+   "tries": 1
   },
   "statements:HARCR": {
    "kind": "statements",
@@ -1307,12 +1316,12 @@
   },
   "statements:HDFCVALUE": {
    "kind": "statements",
-   "last_on": "2026-12-14",
+   "last_on": "2026-12-21",
    "note": "quote only, no results",
-   "retry_after": "2026-12-21",
+   "retry_after": "2026-12-28",
    "since": "2026-11-16",
    "ticker": "HDFCVALUE",
-   "tries": 4
+   "tries": 5
   },
   "statements:HEALTHADD": {
    "kind": "statements",
@@ -1424,12 +1433,12 @@
   },
   "statements:INDINFRA": {
    "kind": "statements",
-   "last_on": "2026-12-14",
+   "last_on": "2026-12-21",
    "note": "quote only, no results",
-   "retry_after": "2026-12-21",
+   "retry_after": "2026-12-28",
    "since": "2026-12-11",
    "ticker": "INDINFRA",
-   "tries": 4
+   "tries": 5
   },
   "statements:INFRA": {
    "kind": "statements",
@@ -2720,12 +2729,12 @@
   },
   "statements:SINGERIND": {
    "kind": "statements",
-   "last_on": "2026-12-14",
+   "last_on": "2026-12-21",
    "note": "quote only, no results",
-   "retry_after": "2026-12-21",
+   "retry_after": "2026-12-28",
    "since": "2026-11-16",
    "ticker": "SINGERIND",
-   "tries": 5
+   "tries": 6
   },
   "statements:SMALL250": {
    "kind": "statements",
