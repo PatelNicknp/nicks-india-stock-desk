@@ -21,8 +21,8 @@
   "GOLDENTOBC": "2026-12-28",
   "GUJRAFFIA": "2026-12-23",
   "IL&FSTRANS": "2026-12-23",
-  "LAKPRE": "2026-12-22",
-  "ORTEL": "2026-12-22",
+  "LAKPRE": "2026-12-29",
+  "ORTEL": "2026-12-29",
   "ZODIAC": "2026-12-23",
   "SHIVAM-RE1": "2026-11-23",
   "08AGG": "2026-12-23",
@@ -202,7 +202,7 @@
   "OILIETF": "2026-12-24",
   "OIVL": "2026-12-24",
   "ORIENTTR": "2026-12-24",
-  "RAJVIR": "2026-12-22",
+  "RAJVIR": "2026-12-29",
   "11QPR": "2026-12-22",
   "ABSLMSCIN": "2026-12-23",
   "KLIFESTYL": "2026-12-28",
@@ -277,7 +277,7 @@
   "TSIFDG": "2026-12-21",
   "IDFSENSEXE": "2026-12-24",
   "FRONTCORP": "2026-12-28",
-  "LOWVOL": "2026-12-22",
+  "LOWVOL": "2026-12-29",
   "BNKETFAXIS": "2026-12-18",
   "NATPLY": "2026-12-24",
   "ISIFHLSG": "2026-11-26",
@@ -295,7 +295,7 @@
   "ABCAP": "2026-12-27",
   "08QPR": "2026-12-24",
   "INDINFRA": "2026-12-28",
-  "MATANGI": "2026-12-22",
+  "MATANGI": "2026-12-29",
   "MONOMARK": "2026-12-23",
   "SWARA": "2026-12-23",
   "ANANTHBIO": "2026-12-23",
@@ -306,7 +306,9 @@
   "TRAVELPLUS": "2026-12-25",
   "GUJVICTORY": "2026-12-28",
   "RDRL": "2026-12-28",
-  "IVZBSEBK10": "2026-12-28"
+  "IVZBSEBK10": "2026-12-28",
+  "MEHTAHITEC": "2026-12-29",
+  "MILEGEARS": "2026-12-29"
  },
  "shareholding_retry_after": {
   "08AGG": "2026-10-27",
@@ -327,43 +329,43 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-21T17:14Z",
- "last_statements_ok": 0,
+ "last_batch_at": "2026-12-21T19:07Z",
+ "last_statements_ok": 83,
  "last_statements_fail": 0,
  "last_shareholding_ok": 186,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
-  "BIRET": "2026-12-21",
-  "EMBASSY": "2026-12-21",
-  "BAGMANE": "2026-12-21",
+  "BIRET": "2026-12-22",
+  "EMBASSY": "2026-12-22",
+  "BAGMANE": "2026-12-22",
   "DUMMYHEG": "2026-11-27",
   "DUMMYINGL1": "2026-11-04",
   "DUMMYINGL2": "2026-11-04",
-  "DUMMYINXGN": "2026-12-21",
+  "DUMMYINXGN": "2026-12-22",
   "OLAELEC-RE": "2026-10-27",
-  "APLABPP": "2026-12-21",
+  "APLABPP": "2026-12-22",
   "ATLPP": "2026-12-21",
-  "GSAILPP": "2026-12-21",
-  "JAYKAYPP": "2026-12-21",
+  "GSAILPP": "2026-12-22",
+  "JAYKAYPP": "2026-12-22",
   "QDLCCPS": "2026-12-11",
-  "SURAJINDPP": "2026-12-21",
-  "VERTEXPP": "2026-12-21",
+  "SURAJINDPP": "2026-12-22",
+  "VERTEXPP": "2026-12-22",
   "ICICIPRULI": "2026-10-27",
   "ACESEPP": "2026-11-20",
   "SHIVAM-RE1": "2026-11-16",
   "ANIRITPP": "2026-12-11",
   "CENTEXTPP": "2026-12-21",
-  "OLAPP": "2026-12-21",
+  "OLAPP": "2026-12-22",
   "SUVID-RE": "2026-11-17",
   "PRAXIS-RE3": "2026-12-01",
-  "FRATELLIPP": "2026-12-21",
-  "INDRAYANIPP": "2026-12-21",
+  "FRATELLIPP": "2026-12-22",
+  "INDRAYANIPP": "2026-12-22",
   "SMLMAH-RE": "2026-12-07",
   "SHRADDHAPP": "2026-12-16",
   "BONLON-RE": "2026-12-11",
   "ROML": "2026-12-07",
-  "EVONILEPP": "2026-12-21",
-  "MIHIKAPP": "2026-12-21"
+  "EVONILEPP": "2026-12-22",
+  "MIHIKAPP": "2026-12-22"
  },
  "last_shareholding_empty": 14,
  "last_shareholding_skipped": 0,
@@ -466,14 +468,14 @@
   },
   "LAKPRE": {
    "count": 0,
-   "last_on": "2026-12-15",
-   "retry_after": "2026-12-22",
+   "last_on": "2026-12-22",
+   "retry_after": "2026-12-29",
    "note": "quote only, no results"
   },
   "ORTEL": {
    "count": 0,
-   "last_on": "2026-12-15",
-   "retry_after": "2026-12-22",
+   "last_on": "2026-12-22",
+   "retry_after": "2026-12-29",
    "note": "quote only, no results"
   },
   "ZODIAC": {
@@ -1552,8 +1554,8 @@
   },
   "RAJVIR": {
    "count": 0,
-   "last_on": "2026-12-15",
-   "retry_after": "2026-12-22",
+   "last_on": "2026-12-22",
+   "retry_after": "2026-12-29",
    "note": "quote only, no results"
   },
   "11QPR": {
@@ -2002,8 +2004,8 @@
   },
   "LOWVOL": {
    "count": 0,
-   "last_on": "2026-12-15",
-   "retry_after": "2026-12-22",
+   "last_on": "2026-12-22",
+   "retry_after": "2026-12-29",
    "note": "quote only, no results"
   },
   "BNKETFAXIS": {
@@ -2110,8 +2112,8 @@
   },
   "MATANGI": {
    "count": 0,
-   "last_on": "2026-12-15",
-   "retry_after": "2026-12-22",
+   "last_on": "2026-12-22",
+   "retry_after": "2026-12-29",
    "note": "quote only, no results"
   },
   "MONOMARK": {
@@ -2178,6 +2180,18 @@
    "count": 0,
    "last_on": "2026-12-21",
    "retry_after": "2026-12-28",
+   "note": "quote only, no results"
+  },
+  "MEHTAHITEC": {
+   "count": 0,
+   "last_on": "2026-12-22",
+   "retry_after": "2026-12-29",
+   "note": "quote only, no results"
+  },
+  "MILEGEARS": {
+   "count": 0,
+   "last_on": "2026-12-22",
+   "retry_after": "2026-12-29",
    "note": "quote only, no results"
   }
  },

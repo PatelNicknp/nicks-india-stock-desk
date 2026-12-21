@@ -1,6 +1,13 @@
 {
  "incomplete": {
   "statements": [
+   "LOWVOL",
+   "RAJVIR",
+   "ORTEL",
+   "MILEGEARS",
+   "MEHTAHITEC",
+   "MATANGI",
+   "LAKPRE",
    "RRPDEFENSE",
    "KLIFESTYL",
    "CONTCHM",
@@ -193,14 +200,7 @@
    "HDFCNIFBAN",
    "HDFCNIF100",
    "HDFCNEXT50",
-   "HDFCMOMENT",
-   "HDFCMID150",
-   "HDFCGROWTH",
-   "HDFCBSE500",
-   "HARCR",
-   "GROWWRAIL",
-   "GROWWPOWER",
-   "GROWWHOSPI"
+   "HDFCMOMENT"
   ]
  },
  "needs_person": {},
@@ -216,8 +216,8 @@
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE results": {
-   "cooldown_until": "",
-   "fails": 2,
+   "cooldown_until": "2026-12-22T00:50Z",
+   "fails": 3,
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE shareholding": {
@@ -1631,12 +1631,12 @@
   },
   "statements:LAKPRE": {
    "kind": "statements",
-   "last_on": "2026-12-15",
+   "last_on": "2026-12-22",
    "note": "quote only, no results",
-   "retry_after": "2026-12-22",
+   "retry_after": "2026-12-29",
    "since": "2026-11-16",
    "ticker": "LAKPRE",
-   "tries": 5
+   "tries": 6
   },
   "statements:LARGEMID50": {
    "kind": "statements",
@@ -1685,12 +1685,12 @@
   },
   "statements:LOWVOL": {
    "kind": "statements",
-   "last_on": "2026-12-15",
+   "last_on": "2026-12-22",
    "note": "quote only, no results",
-   "retry_after": "2026-12-22",
+   "retry_after": "2026-12-29",
    "since": "2026-11-17",
    "ticker": "LOWVOL",
-   "tries": 4
+   "tries": 5
   },
   "statements:LOWVOLIETF": {
    "kind": "statements",
@@ -1757,11 +1757,20 @@
   },
   "statements:MATANGI": {
    "kind": "statements",
-   "last_on": "2026-12-15",
+   "last_on": "2026-12-22",
    "note": "quote only, no results",
-   "retry_after": "2026-12-22",
+   "retry_after": "2026-12-29",
    "since": "2026-12-15",
    "ticker": "MATANGI",
+   "tries": 2
+  },
+  "statements:MEHTAHITEC": {
+   "kind": "statements",
+   "last_on": "2026-12-22",
+   "note": "quote only, no results",
+   "retry_after": "2026-12-29",
+   "since": "2026-12-22",
+   "ticker": "MEHTAHITEC",
    "tries": 1
   },
   "statements:METAL": {
@@ -1871,6 +1880,15 @@
    "since": "2026-11-16",
    "ticker": "MIDSMALL",
    "tries": 5
+  },
+  "statements:MILEGEARS": {
+   "kind": "statements",
+   "last_on": "2026-12-22",
+   "note": "quote only, no results",
+   "retry_after": "2026-12-29",
+   "since": "2026-12-22",
+   "ticker": "MILEGEARS",
+   "tries": 1
   },
   "statements:MOCAPITAL": {
    "kind": "statements",
@@ -2315,12 +2333,12 @@
   },
   "statements:ORTEL": {
    "kind": "statements",
-   "last_on": "2026-12-15",
+   "last_on": "2026-12-22",
    "note": "quote only, no results",
-   "retry_after": "2026-12-22",
+   "retry_after": "2026-12-29",
    "since": "2026-11-16",
    "ticker": "ORTEL",
-   "tries": 5
+   "tries": 6
   },
   "statements:PHARMABEES": {
    "kind": "statements",
@@ -2441,12 +2459,12 @@
   },
   "statements:RAJVIR": {
    "kind": "statements",
-   "last_on": "2026-12-15",
+   "last_on": "2026-12-22",
    "note": "quote only, no results",
-   "retry_after": "2026-12-22",
+   "retry_after": "2026-12-29",
    "since": "2026-11-16",
    "ticker": "RAJVIR",
-   "tries": 5
+   "tries": 6
   },
   "statements:RALEGRA": {
    "kind": "statements",
