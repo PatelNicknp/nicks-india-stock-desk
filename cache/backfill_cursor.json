@@ -68,7 +68,7 @@
   "CONSUMAXIS": "2026-12-24",
   "CONSUMER": "2026-12-23",
   "CONSUMIETF": "2026-12-23",
-  "CONTCHM": "2026-12-21",
+  "CONTCHM": "2026-12-28",
   "CPSEETF": "2026-12-23",
   "DEFENCE": "2026-12-23",
   "DIVIDEND": "2026-12-23",
@@ -205,7 +205,7 @@
   "RAJVIR": "2026-12-22",
   "11QPR": "2026-12-22",
   "ABSLMSCIN": "2026-12-23",
-  "KLIFESTYL": "2026-12-21",
+  "KLIFESTYL": "2026-12-28",
   "PHARMABEES": "2026-12-24",
   "PSUBANK": "2026-12-24",
   "PSUBANKADD": "2026-12-24",
@@ -217,12 +217,12 @@
   "QUAL30IETF": "2026-12-24",
   "RALEGRA": "2026-12-24",
   "RAMGOPOLY": "2026-12-24",
-  "RRPDEFENSE": "2026-12-21",
+  "RRPDEFENSE": "2026-12-28",
   "SBIMIDMOM": "2026-12-24",
   "SBISENSEX": "2026-12-24",
   "SBISMLETF": "2026-12-24",
   "SBIVALETF": "2026-12-24",
-  "SCBL": "2026-12-17",
+  "SCBL": "2026-12-28",
   "SCOOBEEDAY": "2026-12-24",
   "SECLEDBETA": "2026-12-24",
   "SEL": "2026-12-24",
@@ -304,7 +304,9 @@
   "TIERAMET": "2026-12-25",
   "TMCINDIA": "2026-12-25",
   "TRAVELPLUS": "2026-12-25",
-  "GUJVICTORY": "2026-12-28"
+  "GUJVICTORY": "2026-12-28",
+  "RDRL": "2026-12-28",
+  "IVZBSEBK10": "2026-12-28"
  },
  "shareholding_retry_after": {
   "08AGG": "2026-10-27",
@@ -325,10 +327,10 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-21T08:56Z",
- "last_statements_ok": 0,
+ "last_batch_at": "2026-12-21T16:36Z",
+ "last_statements_ok": 27,
  "last_statements_fail": 0,
- "last_shareholding_ok": 185,
+ "last_shareholding_ok": 186,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
   "BIRET": "2026-12-21",
@@ -339,7 +341,7 @@
   "DUMMYINGL2": "2026-11-04",
   "DUMMYINXGN": "2026-12-21",
   "OLAELEC-RE": "2026-10-27",
-  "APLABPP": "2026-12-17",
+  "APLABPP": "2026-12-21",
   "ATLPP": "2026-12-21",
   "GSAILPP": "2026-12-21",
   "JAYKAYPP": "2026-12-21",
@@ -363,7 +365,7 @@
   "EVONILEPP": "2026-12-21",
   "MIHIKAPP": "2026-12-21"
  },
- "last_shareholding_empty": 15,
+ "last_shareholding_empty": 14,
  "last_shareholding_skipped": 0,
  "statements_failures": {
   "BAGMANE": {
@@ -746,8 +748,8 @@
   },
   "CONTCHM": {
    "count": 0,
-   "last_on": "2026-12-14",
-   "retry_after": "2026-12-21",
+   "last_on": "2026-12-21",
+   "retry_after": "2026-12-28",
    "note": "quote only, no results"
   },
   "CPSEETF": {
@@ -1568,8 +1570,8 @@
   },
   "KLIFESTYL": {
    "count": 0,
-   "last_on": "2026-12-14",
-   "retry_after": "2026-12-21",
+   "last_on": "2026-12-21",
+   "retry_after": "2026-12-28",
    "note": "quote only, no results"
   },
   "PHARMABEES": {
@@ -1640,8 +1642,8 @@
   },
   "RRPDEFENSE": {
    "count": 0,
-   "last_on": "2026-12-14",
-   "retry_after": "2026-12-21",
+   "last_on": "2026-12-21",
+   "retry_after": "2026-12-28",
    "note": "quote only, no results"
   },
   "SBIMIDMOM": {
@@ -1670,8 +1672,8 @@
   },
   "SCBL": {
    "count": 0,
-   "last_on": "2026-12-10",
-   "retry_after": "2026-12-17",
+   "last_on": "2026-12-21",
+   "retry_after": "2026-12-28",
    "note": "quote only, no results"
   },
   "SCOOBEEDAY": {
@@ -2161,6 +2163,18 @@
    "note": "quote only, no results"
   },
   "GUJVICTORY": {
+   "count": 0,
+   "last_on": "2026-12-21",
+   "retry_after": "2026-12-28",
+   "note": "quote only, no results"
+  },
+  "RDRL": {
+   "count": 0,
+   "last_on": "2026-12-21",
+   "retry_after": "2026-12-28",
+   "note": "quote only, no results"
+  },
+  "IVZBSEBK10": {
    "count": 0,
    "last_on": "2026-12-21",
    "retry_after": "2026-12-28",

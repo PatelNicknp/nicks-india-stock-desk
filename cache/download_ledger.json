@@ -1,6 +1,12 @@
 {
  "incomplete": {
   "statements": [
+   "RRPDEFENSE",
+   "KLIFESTYL",
+   "CONTCHM",
+   "SCBL",
+   "IVZBSEBK10",
+   "RDRL",
    "INDINFRA",
    "HDFCVALUE",
    "FRONTCORP",
@@ -194,25 +200,19 @@
    "HARCR",
    "GROWWRAIL",
    "GROWWPOWER",
-   "GROWWHOSPI",
-   "GROWWDEFNC",
-   "EQUAL50",
-   "ELMDIV",
-   "EBANK10",
-   "CONSUMAXIS",
-   "BIRLATOTAL"
+   "GROWWHOSPI"
   ]
  },
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-12-21T00:57Z",
-   "fails": 61,
+   "cooldown_until": "2026-12-21T22:20Z",
+   "fails": 62,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
-   "cooldown_until": "2026-12-21T12:30Z",
-   "fails": 122,
+   "cooldown_until": "2026-12-21T22:20Z",
+   "fails": 123,
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE results": {
@@ -830,12 +830,12 @@
   },
   "statements:CONTCHM": {
    "kind": "statements",
-   "last_on": "2026-12-14",
+   "last_on": "2026-12-21",
    "note": "quote only, no results",
-   "retry_after": "2026-12-21",
+   "retry_after": "2026-12-28",
    "since": "2026-11-16",
    "ticker": "CONTCHM",
-   "tries": 4
+   "tries": 5
   },
   "statements:COSENER": {
    "kind": "statements",
@@ -1566,6 +1566,15 @@
    "ticker": "ITIETF",
    "tries": 5
   },
+  "statements:IVZBSEBK10": {
+   "kind": "statements",
+   "last_on": "2026-12-21",
+   "note": "quote only, no results",
+   "retry_after": "2026-12-28",
+   "since": "2026-12-21",
+   "ticker": "IVZBSEBK10",
+   "tries": 1
+  },
   "statements:IVZSENSEX": {
    "kind": "statements",
    "last_on": "2026-12-17",
@@ -1613,12 +1622,12 @@
   },
   "statements:KLIFESTYL": {
    "kind": "statements",
-   "last_on": "2026-12-14",
+   "last_on": "2026-12-21",
    "note": "quote only, no results",
-   "retry_after": "2026-12-21",
+   "retry_after": "2026-12-28",
    "since": "2026-11-16",
    "ticker": "KLIFESTYL",
-   "tries": 4
+   "tries": 5
   },
   "statements:LAKPRE": {
    "kind": "statements",
@@ -2457,14 +2466,23 @@
    "ticker": "RAMGOPOLY",
    "tries": 5
   },
+  "statements:RDRL": {
+   "kind": "statements",
+   "last_on": "2026-12-21",
+   "note": "quote only, no results",
+   "retry_after": "2026-12-28",
+   "since": "2026-12-21",
+   "ticker": "RDRL",
+   "tries": 1
+  },
   "statements:RRPDEFENSE": {
    "kind": "statements",
-   "last_on": "2026-12-14",
+   "last_on": "2026-12-21",
    "note": "quote only, no results",
-   "retry_after": "2026-12-21",
+   "retry_after": "2026-12-28",
    "since": "2026-11-16",
    "ticker": "RRPDEFENSE",
-   "tries": 4
+   "tries": 5
   },
   "statements:SANCF": {
    "kind": "statements",
@@ -2567,12 +2585,12 @@
   },
   "statements:SCBL": {
    "kind": "statements",
-   "last_on": "2026-12-10",
+   "last_on": "2026-12-21",
    "note": "quote only, no results",
-   "retry_after": "2026-12-17",
+   "retry_after": "2026-12-28",
    "since": "2026-11-16",
    "ticker": "SCBL",
-   "tries": 4
+   "tries": 5
   },
   "statements:SCOOBEEDAY": {
    "kind": "statements",
