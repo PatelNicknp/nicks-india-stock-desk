@@ -1,6 +1,51 @@
 {
  "incomplete": {
   "statements": [
+   "BHASKAGR",
+   "BFSI",
+   "BBNPNBETF",
+   "BARODARY",
+   "BANKPSU",
+   "BANKNIFTY1",
+   "BANKIETF",
+   "BANKETF",
+   "BANKBETF",
+   "BANKBETA",
+   "BANKBEES",
+   "BANKADD",
+   "BANK10BETF",
+   "BANK10ADD",
+   "AUTOIETF",
+   "AMBARPIL",
+   "ALPL30IETF",
+   "ALPHAETF",
+   "ALPHA",
+   "AGVENTURES",
+   "ABSLPSE",
+   "ABSLNN50ET",
+   "ABSLMSCIN",
+   "ABSLBANETF",
+   "11QPD",
+   "11MPR",
+   "11MPD",
+   "11GPG",
+   "11DPR",
+   "11DPD",
+   "11AQD",
+   "11AMD",
+   "11AGG",
+   "08MPD",
+   "08GPG",
+   "08AGG",
+   "ZODIAC",
+   "VERITASFIN",
+   "SWARA",
+   "MONOMARK",
+   "JKSHAH",
+   "INCRDFIN",
+   "IL&FSTRANS",
+   "GUJRAFFIA",
+   "ANANTHBIO",
    "ABSL10BANK",
    "LOWVOL",
    "RAJVIR",
@@ -155,59 +200,14 @@
    "MIDCAPBETA",
    "MIDCAPADD",
    "MIDBANKADD",
-   "MID150CASE",
-   "MID150BEES",
-   "METALIETF",
-   "METAL",
-   "MASPTOP50",
-   "MARIS",
-   "MANUFGBEES",
-   "MAKEINDIA",
-   "MAHKTECH",
-   "MAFANG",
-   "LOWVOLIETF",
-   "LICNMID100",
-   "LICNETFSEN",
-   "LICNETFN50",
-   "LARGEMID50",
-   "KIMIABL",
-   "JUNIORBEES",
-   "IVZSENSEX",
-   "ITIETF",
-   "ITETF",
-   "ITBEES",
-   "ITAXIS",
-   "ITADD",
-   "INTERNET",
-   "INSUREIETF",
-   "INSURADD",
-   "INFRAIETF",
-   "INFRABEES",
-   "INFRA",
-   "ICICIB22",
-   "HNGSNGBEES",
-   "HFTSEINDIA",
-   "HEALTHY",
-   "HEALTHIETF",
-   "HEALTHCARE",
-   "HEALTHADD",
-   "HDFCSML250",
-   "HDFCSENSEX",
-   "HDFCQUAL",
-   "HDFCPVTBAN",
-   "HDFCPSUBK",
-   "HDFCNIFTY",
-   "HDFCNIFIT",
-   "HDFCNIFBAN",
-   "HDFCNIF100",
-   "HDFCNEXT50"
+   "MID150CASE"
   ]
  },
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-12-22T17:50Z",
-   "fails": 63,
+   "cooldown_until": "2026-12-23T01:29Z",
+   "fails": 64,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
@@ -216,8 +216,8 @@
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE results": {
-   "cooldown_until": "2026-12-22T00:50Z",
-   "fails": 3,
+   "cooldown_until": "2026-12-23T01:29Z",
+   "fails": 4,
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE shareholding": {
@@ -335,30 +335,30 @@
   },
   "statements:08AGG": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "08AGG",
-   "tries": 5
+   "tries": 6
   },
   "statements:08GPG": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "08GPG",
-   "tries": 5
+   "tries": 6
   },
   "statements:08MPD": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "08MPD",
-   "tries": 5
+   "tries": 6
   },
   "statements:08QPR": {
    "kind": "statements",
@@ -371,84 +371,84 @@
   },
   "statements:11AGG": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "11AGG",
-   "tries": 5
+   "tries": 6
   },
   "statements:11AMD": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "11AMD",
-   "tries": 5
+   "tries": 6
   },
   "statements:11AQD": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "11AQD",
-   "tries": 5
+   "tries": 6
   },
   "statements:11DPD": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "11DPD",
-   "tries": 5
+   "tries": 6
   },
   "statements:11DPR": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "11DPR",
-   "tries": 5
+   "tries": 6
   },
   "statements:11GPG": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "11GPG",
-   "tries": 5
+   "tries": 6
   },
   "statements:11MPD": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "11MPD",
-   "tries": 5
+   "tries": 6
   },
   "statements:11MPR": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "11MPR",
-   "tries": 5
+   "tries": 6
   },
   "statements:11QPD": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "11QPD",
-   "tries": 5
+   "tries": 6
   },
   "statements:11QPR": {
    "kind": "statements",
@@ -488,93 +488,93 @@
   },
   "statements:ABSLBANETF": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "ABSLBANETF",
-   "tries": 5
+   "tries": 6
   },
   "statements:ABSLMSCIN": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "ABSLMSCIN",
-   "tries": 4
+   "tries": 5
   },
   "statements:ABSLNN50ET": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "ABSLNN50ET",
-   "tries": 5
+   "tries": 6
   },
   "statements:ABSLPSE": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "ABSLPSE",
-   "tries": 5
+   "tries": 6
   },
   "statements:AGVENTURES": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "AGVENTURES",
-   "tries": 5
+   "tries": 6
   },
   "statements:ALPHA": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "ALPHA",
-   "tries": 5
+   "tries": 6
   },
   "statements:ALPHAETF": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "ALPHAETF",
-   "tries": 5
+   "tries": 6
   },
   "statements:ALPL30IETF": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "ALPL30IETF",
-   "tries": 5
+   "tries": 6
   },
   "statements:AMBARPIL": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "AMBARPIL",
-   "tries": 5
+   "tries": 6
   },
   "statements:ANANTHBIO": {
    "kind": "statements",
-   "last_on": "2026-12-20",
-   "note": "no statement source answered",
-   "retry_after": "2026-12-23",
+   "last_on": "2026-12-23",
+   "note": "quote only, no results",
+   "retry_after": "2026-12-30",
    "since": "2026-12-16",
    "ticker": "ANANTHBIO",
-   "tries": 5
+   "tries": 6
   },
   "statements:ARTEMISMED": {
    "kind": "statements",
@@ -587,12 +587,12 @@
   },
   "statements:AUTOIETF": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "AUTOIETF",
-   "tries": 5
+   "tries": 6
   },
   "statements:BAGMANE": {
    "kind": "statements",
@@ -605,57 +605,57 @@
   },
   "statements:BANK10ADD": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "BANK10ADD",
-   "tries": 5
+   "tries": 6
   },
   "statements:BANK10BETF": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "BANK10BETF",
-   "tries": 5
+   "tries": 6
   },
   "statements:BANKADD": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "BANKADD",
-   "tries": 5
+   "tries": 6
   },
   "statements:BANKBEES": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "BANKBEES",
-   "tries": 5
+   "tries": 6
   },
   "statements:BANKBETA": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "BANKBETA",
-   "tries": 5
+   "tries": 6
   },
   "statements:BANKBETF": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "BANKBETF",
-   "tries": 5
+   "tries": 6
   },
   "statements:BANKCASE": {
    "kind": "statements",
@@ -668,75 +668,75 @@
   },
   "statements:BANKETF": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "BANKETF",
-   "tries": 5
+   "tries": 6
   },
   "statements:BANKIETF": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "BANKIETF",
-   "tries": 5
+   "tries": 6
   },
   "statements:BANKNIFTY1": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "BANKNIFTY1",
-   "tries": 5
+   "tries": 6
   },
   "statements:BANKPSU": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "BANKPSU",
-   "tries": 5
+   "tries": 6
   },
   "statements:BARODARY": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "BARODARY",
-   "tries": 5
+   "tries": 6
   },
   "statements:BBNPNBETF": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "BBNPNBETF",
-   "tries": 5
+   "tries": 6
   },
   "statements:BFSI": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "BFSI",
-   "tries": 5
+   "tries": 6
   },
   "statements:BHASKAGR": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "BHASKAGR",
-   "tries": 5
+   "tries": 6
   },
   "statements:BIRLATOTAL": {
    "kind": "statements",
@@ -1145,12 +1145,12 @@
   },
   "statements:GUJRAFFIA": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "GUJRAFFIA",
-   "tries": 6
+   "tries": 7
   },
   "statements:GUJVICTORY": {
    "kind": "statements",
@@ -1424,12 +1424,21 @@
   },
   "statements:IL&FSTRANS": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "IL&FSTRANS",
-   "tries": 6
+   "tries": 7
+  },
+  "statements:INCRDFIN": {
+   "kind": "statements",
+   "last_on": "2026-12-23",
+   "note": "quote only, no results",
+   "retry_after": "2026-12-30",
+   "since": "2026-12-23",
+   "ticker": "INCRDFIN",
+   "tries": 1
   },
   "statements:INDINFRA": {
    "kind": "statements",
@@ -1595,12 +1604,12 @@
   },
   "statements:JKSHAH": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-25",
    "ticker": "JKSHAH",
-   "tries": 4
+   "tries": 5
   },
   "statements:JUNIORBEES": {
    "kind": "statements",
@@ -2018,12 +2027,12 @@
   },
   "statements:MONOMARK": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-12-16",
    "ticker": "MONOMARK",
-   "tries": 1
+   "tries": 2
   },
   "statements:MONQ50": {
    "kind": "statements",
@@ -2873,12 +2882,12 @@
   },
   "statements:SWARA": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-12-16",
    "ticker": "SWARA",
-   "tries": 1
+   "tries": 2
   },
   "statements:TCC": {
    "kind": "statements",
@@ -3042,6 +3051,15 @@
    "ticker": "VALUEAXIS",
    "tries": 5
   },
+  "statements:VERITASFIN": {
+   "kind": "statements",
+   "last_on": "2026-12-23",
+   "note": "quote only, no results",
+   "retry_after": "2026-12-30",
+   "since": "2026-12-23",
+   "ticker": "VERITASFIN",
+   "tries": 1
+  },
   "statements:VIKASPROP": {
    "kind": "statements",
    "last_on": "2026-12-18",
@@ -3062,12 +3080,12 @@
   },
   "statements:ZODIAC": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-23",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2026-12-30",
    "since": "2026-11-16",
    "ticker": "ZODIAC",
-   "tries": 5
+   "tries": 6
   }
  }
 }
