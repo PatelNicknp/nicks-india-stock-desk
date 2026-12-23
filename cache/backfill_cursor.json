@@ -203,7 +203,7 @@
   "OIVL": "2026-12-24",
   "ORIENTTR": "2026-12-24",
   "RAJVIR": "2026-12-29",
-  "11QPR": "2026-12-22",
+  "11QPR": "2026-12-30",
   "ABSLMSCIN": "2026-12-30",
   "KLIFESTYL": "2026-12-28",
   "PHARMABEES": "2026-12-24",
@@ -262,7 +262,7 @@
   "ZMILGFIN": "2026-12-25",
   "BIRLATOTAL": "2026-12-24",
   "LICNETFSEN": "2026-12-24",
-  "MSCIADD": "2026-12-21",
+  "MSCIADD": "2026-12-30",
   "SBIDEFETF": "2026-12-24",
   "DATIWARE": "2026-12-18",
   "EBANK10": "2026-12-24",
@@ -312,7 +312,9 @@
   "INCRDFIN": "2026-12-30",
   "VERITASFIN": "2026-12-30",
   "MOMID100": "2026-12-30",
-  "MONIFTY": "2026-12-30"
+  "MONIFTY": "2026-12-30",
+  "SBIBSE100": "2026-12-24",
+  "SBISENXT50": "2026-12-24"
  },
  "shareholding_retry_after": {
   "08AGG": "2026-10-27",
@@ -333,10 +335,10 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-23T11:12Z",
- "last_statements_ok": 0,
- "last_statements_fail": 0,
- "last_shareholding_ok": 185,
+ "last_batch_at": "2026-12-23T16:41Z",
+ "last_statements_ok": 3,
+ "last_statements_fail": 2,
+ "last_shareholding_ok": 184,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
   "BIRET": "2026-12-23",
@@ -369,9 +371,11 @@
   "BONLON-RE": "2026-12-11",
   "ROML": "2026-12-07",
   "EVONILEPP": "2026-12-23",
-  "MIHIKAPP": "2026-12-23"
+  "MIHIKAPP": "2026-12-23",
+  "SILLVERTON": "2026-12-23",
+  "SVATANTRA": "2026-12-23"
  },
- "last_shareholding_empty": 15,
+ "last_shareholding_empty": 16,
  "last_shareholding_skipped": 0,
  "statements_failures": {
   "BAGMANE": {
@@ -1564,8 +1568,8 @@
   },
   "11QPR": {
    "count": 0,
-   "last_on": "2026-12-15",
-   "retry_after": "2026-12-22",
+   "last_on": "2026-12-23",
+   "retry_after": "2026-12-30",
    "note": "quote only, no results"
   },
   "ABSLMSCIN": {
@@ -1918,8 +1922,8 @@
   },
   "MSCIADD": {
    "count": 0,
-   "last_on": "2026-12-14",
-   "retry_after": "2026-12-21",
+   "last_on": "2026-12-23",
+   "retry_after": "2026-12-30",
    "note": "quote only, no results"
   },
   "SBIDEFETF": {
@@ -2221,6 +2225,18 @@
    "last_on": "2026-12-23",
    "retry_after": "2026-12-30",
    "note": "quote only, no results"
+  },
+  "SBIBSE100": {
+   "count": 1,
+   "last_on": "2026-12-23",
+   "retry_after": "2026-12-24",
+   "note": "no statement source answered"
+  },
+  "SBISENXT50": {
+   "count": 1,
+   "last_on": "2026-12-23",
+   "retry_after": "2026-12-24",
+   "note": "no statement source answered"
   }
  },
  "shareholding_failures": {
