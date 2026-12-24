@@ -218,43 +218,43 @@
   "RALEGRA": "2026-12-31",
   "RAMGOPOLY": "2026-12-31",
   "RRPDEFENSE": "2026-12-28",
-  "SBIMIDMOM": "2026-12-24",
-  "SBISENSEX": "2026-12-24",
-  "SBISMLETF": "2026-12-24",
-  "SBIVALETF": "2026-12-24",
+  "SBIMIDMOM": "2026-12-31",
+  "SBISENSEX": "2026-12-31",
+  "SBISMLETF": "2026-12-31",
+  "SBIVALETF": "2026-12-31",
   "SCBL": "2026-12-28",
-  "SCOOBEEDAY": "2026-12-24",
-  "SECLEDBETA": "2026-12-24",
-  "SEL": "2026-12-24",
+  "SCOOBEEDAY": "2026-12-31",
+  "SECLEDBETA": "2026-12-31",
+  "SEL": "2026-12-31",
   "SELECTIPO": "2026-12-24",
-  "SENSEX1": "2026-12-24",
-  "SENSEXADD": "2026-12-24",
-  "SENSEXAXIS": "2026-12-24",
-  "SENSEXBEES": "2026-12-24",
-  "SENSEXBETA": "2026-12-24",
-  "SENSEXETF": "2026-12-24",
-  "SENSEXIETF": "2026-12-24",
+  "SENSEX1": "2026-12-31",
+  "SENSEXADD": "2026-12-31",
+  "SENSEXAXIS": "2026-12-31",
+  "SENSEXBEES": "2026-12-31",
+  "SENSEXBETA": "2026-12-31",
+  "SENSEXETF": "2026-12-31",
+  "SENSEXIETF": "2026-12-31",
   "SETFBSE100": "2026-12-24",
   "SETFSN50": "2026-12-24",
-  "SHARIABEES": "2026-12-24",
-  "SICAPIT": "2026-12-24",
+  "SHARIABEES": "2026-12-31",
+  "SICAPIT": "2026-12-31",
   "SILVERO": "2026-12-24",
-  "SMALL250": "2026-12-24",
-  "SMALLADD": "2026-12-24",
-  "SMALLCAP": "2026-12-24",
-  "SMALLIETF": "2026-12-24",
-  "SML100CASE": "2026-12-24",
-  "SNXT30BEES": "2026-12-24",
-  "SNXT50BEES": "2026-12-24",
-  "SNXT50BETA": "2026-12-24",
-  "STDSFAC": "2026-12-24",
-  "TECH": "2026-12-24",
-  "TELECANOR": "2026-12-24",
-  "TOP100CASE": "2026-12-24",
-  "TOP10ADD": "2026-12-24",
-  "TOP15IETF": "2026-12-24",
-  "TOP20": "2026-12-24",
-  "TPINDIA": "2026-12-24",
+  "SMALL250": "2026-12-31",
+  "SMALLADD": "2026-12-31",
+  "SMALLCAP": "2026-12-31",
+  "SMALLIETF": "2026-12-31",
+  "SML100CASE": "2026-12-31",
+  "SNXT30BEES": "2026-12-31",
+  "SNXT50BEES": "2026-12-31",
+  "SNXT50BETA": "2026-12-31",
+  "STDSFAC": "2026-12-31",
+  "TECH": "2026-12-31",
+  "TELECANOR": "2026-12-31",
+  "TOP100CASE": "2026-12-31",
+  "TOP10ADD": "2026-12-31",
+  "TOP15IETF": "2026-12-31",
+  "TOP20": "2026-12-31",
+  "TPINDIA": "2026-12-31",
   "VAL30IETF": "2026-12-25",
   "VALUE": "2026-12-25",
   "VALUEAXIS": "2026-12-25",
@@ -269,10 +269,10 @@
   "JAYTEX": "2026-11-24",
   "PHARMAIETF": "2026-12-31",
   "SBIBANKNIF": "2026-12-31",
-  "SBIEQLWT50": "2026-12-24",
-  "SBIMID150": "2026-12-24",
-  "SBINIFTY50": "2026-12-24",
-  "SBIPSUBNK": "2026-12-24",
+  "SBIEQLWT50": "2026-12-31",
+  "SBIMID150": "2026-12-31",
+  "SBINIFTY50": "2026-12-31",
+  "SBIPSUBNK": "2026-12-31",
   "BANKCASE": "2026-12-24",
   "TSIFDG": "2026-12-21",
   "IDFSENSEXE": "2026-12-24",
@@ -337,8 +337,8 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-23T22:56Z",
- "last_statements_ok": 140,
+ "last_batch_at": "2026-12-24T02:03Z",
+ "last_statements_ok": 81,
  "last_statements_fail": 0,
  "last_shareholding_ok": 185,
  "last_shareholding_fail": 0,
@@ -1659,26 +1659,26 @@
   },
   "SBIMIDMOM": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "SBISENSEX": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "SBISMLETF": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "SBIVALETF": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "SCBL": {
@@ -1689,20 +1689,20 @@
   },
   "SCOOBEEDAY": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "SECLEDBETA": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "SEL": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "SELECTIPO": {
@@ -1713,44 +1713,44 @@
   },
   "SENSEX1": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "SENSEXADD": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "SENSEXAXIS": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "SENSEXBEES": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "SENSEXBETA": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "SENSEXETF": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "SENSEXIETF": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "SETFBSE100": {
@@ -1767,14 +1767,14 @@
   },
   "SHARIABEES": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "SICAPIT": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "SILVERO": {
@@ -1785,98 +1785,98 @@
   },
   "SMALL250": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "SMALLADD": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "SMALLCAP": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "SMALLIETF": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "SML100CASE": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "SNXT30BEES": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "SNXT50BEES": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "SNXT50BETA": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "STDSFAC": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "TECH": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "TELECANOR": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "TOP100CASE": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "TOP10ADD": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "TOP15IETF": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "TOP20": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "TPINDIA": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "VAL30IETF": {
@@ -1965,26 +1965,26 @@
   },
   "SBIEQLWT50": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "SBIMID150": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "SBINIFTY50": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "SBIPSUBNK": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "BANKCASE": {
