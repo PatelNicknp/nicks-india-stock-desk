@@ -291,7 +291,7 @@
   "RAIDEEPIND": "2026-12-25",
   "TSIFRG": "2026-12-10",
   "IGLFXPL-B": "2026-12-22",
-  "HEGRAPHITE": "2026-12-25",
+  "HEGRAPHITE": "2026-12-26",
   "ABCAP": "2026-12-27",
   "08QPR": "2026-12-31",
   "INDINFRA": "2026-12-28",
@@ -300,7 +300,7 @@
   "SWARA": "2026-12-30",
   "ANANTHBIO": "2026-12-30",
   "ENCUBE": "2026-12-31",
-  "INTEGRIS": "2026-12-25",
+  "INTEGRIS": "2026-12-26",
   "TIERAMET": "2026-12-25",
   "TMCINDIA": "2026-12-25",
   "TRAVELPLUS": "2026-12-25",
@@ -313,11 +313,12 @@
   "VERITASFIN": "2026-12-30",
   "MOMID100": "2026-12-30",
   "MONIFTY": "2026-12-30",
-  "SBIBSE100": "2026-12-25",
-  "SBISENXT50": "2026-12-25",
+  "SBIBSE100": "2026-12-26",
+  "SBISENXT50": "2026-12-26",
   "FIBE": "2026-12-31",
   "LALBABA": "2026-12-31",
-  "BIRLACAP": "2026-12-25"
+  "BIRLACAP": "2026-12-26",
+  "ATOMBERG": "2026-12-26"
  },
  "shareholding_retry_after": {
   "08AGG": "2026-10-27",
@@ -338,47 +339,46 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-24T18:03Z",
+ "last_batch_at": "2026-12-24T21:41Z",
  "last_statements_ok": 0,
- "last_statements_fail": 0,
- "last_shareholding_ok": 185,
+ "last_statements_fail": 6,
+ "last_shareholding_ok": 186,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
-  "BIRET": "2026-12-24",
-  "EMBASSY": "2026-12-24",
-  "BAGMANE": "2026-12-24",
+  "BIRET": "2026-12-25",
+  "EMBASSY": "2026-12-25",
+  "BAGMANE": "2026-12-25",
   "DUMMYHEG": "2026-11-27",
   "DUMMYINGL1": "2026-11-04",
   "DUMMYINGL2": "2026-11-04",
-  "DUMMYINXGN": "2026-12-24",
+  "DUMMYINXGN": "2026-12-25",
   "OLAELEC-RE": "2026-10-27",
-  "APLABPP": "2026-12-24",
-  "ATLPP": "2026-12-24",
-  "GSAILPP": "2026-12-24",
-  "JAYKAYPP": "2026-12-24",
+  "APLABPP": "2026-12-25",
+  "ATLPP": "2026-12-25",
+  "GSAILPP": "2026-12-25",
+  "JAYKAYPP": "2026-12-25",
   "QDLCCPS": "2026-12-11",
-  "SURAJINDPP": "2026-12-24",
-  "VERTEXPP": "2026-12-24",
+  "SURAJINDPP": "2026-12-25",
+  "VERTEXPP": "2026-12-25",
   "ICICIPRULI": "2026-10-27",
   "ACESEPP": "2026-11-20",
   "SHIVAM-RE1": "2026-11-16",
   "ANIRITPP": "2026-12-11",
   "CENTEXTPP": "2026-12-21",
-  "OLAPP": "2026-12-24",
+  "OLAPP": "2026-12-25",
   "SUVID-RE": "2026-11-17",
   "PRAXIS-RE3": "2026-12-01",
-  "FRATELLIPP": "2026-12-24",
+  "FRATELLIPP": "2026-12-25",
   "INDRAYANIPP": "2026-12-23",
   "SMLMAH-RE": "2026-12-07",
   "SHRADDHAPP": "2026-12-16",
   "BONLON-RE": "2026-12-11",
   "ROML": "2026-12-07",
-  "EVONILEPP": "2026-12-24",
+  "EVONILEPP": "2026-12-25",
   "MIHIKAPP": "2026-12-24",
-  "APPLCONTNR": "2026-12-24",
-  "HOTELPOLO": "2026-12-24"
+  "HOTELPOLO": "2026-12-25"
  },
- "last_shareholding_empty": 15,
+ "last_shareholding_empty": 14,
  "last_shareholding_skipped": 0,
  "statements_failures": {
   "BAGMANE": {
@@ -2098,10 +2098,10 @@
    "note": "quote only, no results"
   },
   "HEGRAPHITE": {
-   "count": 0,
-   "last_on": "2026-12-18",
-   "retry_after": "2026-12-25",
-   "note": "quote only, no results"
+   "count": 1,
+   "last_on": "2026-12-25",
+   "retry_after": "2026-12-26",
+   "note": "no statement source answered"
   },
   "ABCAP": {
    "count": 0,
@@ -2152,10 +2152,10 @@
    "note": "quote only, no results"
   },
   "INTEGRIS": {
-   "count": 0,
-   "last_on": "2026-12-18",
-   "retry_after": "2026-12-25",
-   "note": "quote only, no results"
+   "count": 1,
+   "last_on": "2026-12-25",
+   "retry_after": "2026-12-26",
+   "note": "no statement source answered"
   },
   "TIERAMET": {
    "count": 0,
@@ -2230,15 +2230,15 @@
    "note": "quote only, no results"
   },
   "SBIBSE100": {
-   "count": 2,
-   "last_on": "2026-12-24",
-   "retry_after": "2026-12-25",
+   "count": 3,
+   "last_on": "2026-12-25",
+   "retry_after": "2026-12-26",
    "note": "no statement source answered"
   },
   "SBISENXT50": {
-   "count": 2,
-   "last_on": "2026-12-24",
-   "retry_after": "2026-12-25",
+   "count": 3,
+   "last_on": "2026-12-25",
+   "retry_after": "2026-12-26",
    "note": "no statement source answered"
   },
   "FIBE": {
@@ -2254,9 +2254,15 @@
    "note": "quote only, no results"
   },
   "BIRLACAP": {
+   "count": 2,
+   "last_on": "2026-12-25",
+   "retry_after": "2026-12-26",
+   "note": "no statement source answered"
+  },
+  "ATOMBERG": {
    "count": 1,
-   "last_on": "2026-12-24",
-   "retry_after": "2026-12-25",
+   "last_on": "2026-12-25",
+   "retry_after": "2026-12-26",
    "note": "no statement source answered"
   }
  },

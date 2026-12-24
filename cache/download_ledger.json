@@ -242,8 +242,8 @@
   },
   "Yahoo NS": {
    "cooldown_until": "",
-   "fails": 0,
-   "last_error": ""
+   "fails": 1,
+   "last_error": "skipped after repeated failures in this run"
   }
  },
  "stalls": {
@@ -257,7 +257,7 @@
   },
   "statements": {
    "cooldown_until": "",
-   "runs": 0
+   "runs": 1
   }
  },
  "unavailable": {
@@ -585,6 +585,15 @@
    "ticker": "ARTEMISMED",
    "tries": 6
   },
+  "statements:ATOMBERG": {
+   "kind": "statements",
+   "last_on": "2026-12-25",
+   "note": "no statement source answered",
+   "retry_after": "2026-12-26",
+   "since": "2026-12-25",
+   "ticker": "ATOMBERG",
+   "tries": 1
+  },
   "statements:AUTOIETF": {
    "kind": "statements",
    "last_on": "2026-12-23",
@@ -740,12 +749,12 @@
   },
   "statements:BIRLACAP": {
    "kind": "statements",
-   "last_on": "2026-12-24",
+   "last_on": "2026-12-25",
    "note": "no statement source answered",
-   "retry_after": "2026-12-25",
+   "retry_after": "2026-12-26",
    "since": "2026-12-24",
    "ticker": "BIRLACAP",
-   "tries": 1
+   "tries": 2
   },
   "statements:BIRLATOTAL": {
    "kind": "statements",
@@ -1388,12 +1397,12 @@
   },
   "statements:HEGRAPHITE": {
    "kind": "statements",
-   "last_on": "2026-12-18",
-   "note": "quote only, no results",
-   "retry_after": "2026-12-25",
+   "last_on": "2026-12-25",
+   "note": "no statement source answered",
+   "retry_after": "2026-12-26",
    "since": "2026-12-04",
    "ticker": "HEGRAPHITE",
-   "tries": 3
+   "tries": 4
   },
   "statements:HFTSEINDIA": {
    "kind": "statements",
@@ -1514,12 +1523,12 @@
   },
   "statements:INTEGRIS": {
    "kind": "statements",
-   "last_on": "2026-12-18",
-   "note": "quote only, no results",
-   "retry_after": "2026-12-25",
+   "last_on": "2026-12-25",
+   "note": "no statement source answered",
+   "retry_after": "2026-12-26",
    "since": "2026-12-18",
    "ticker": "INTEGRIS",
-   "tries": 1
+   "tries": 2
   },
   "statements:INTERNET": {
    "kind": "statements",
@@ -2576,12 +2585,12 @@
   },
   "statements:SBIBSE100": {
    "kind": "statements",
-   "last_on": "2026-12-24",
+   "last_on": "2026-12-25",
    "note": "no statement source answered",
-   "retry_after": "2026-12-25",
+   "retry_after": "2026-12-26",
    "since": "2026-12-23",
    "ticker": "SBIBSE100",
-   "tries": 2
+   "tries": 3
   },
   "statements:SBIDEFETF": {
    "kind": "statements",
@@ -2648,12 +2657,12 @@
   },
   "statements:SBISENXT50": {
    "kind": "statements",
-   "last_on": "2026-12-24",
+   "last_on": "2026-12-25",
    "note": "no statement source answered",
-   "retry_after": "2026-12-25",
+   "retry_after": "2026-12-26",
    "since": "2026-12-23",
    "ticker": "SBISENXT50",
-   "tries": 2
+   "tries": 3
   },
   "statements:SBISMLETF": {
    "kind": "statements",
