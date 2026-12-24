@@ -127,7 +127,7 @@
   "ITADD": "2026-12-31",
   "ITAXIS": "2026-12-31",
   "ITBEES": "2026-12-31",
-  "ITBETA": "2026-12-25",
+  "ITBETA": "2027-01-01",
   "ITETF": "2026-12-31",
   "ITIETF": "2026-12-31",
   "IVZSENSEX": "2026-12-31",
@@ -135,7 +135,7 @@
   "KIMIABL": "2026-12-31",
   "LARGEMID50": "2026-12-31",
   "LICNETFN50": "2026-12-31",
-  "LICNFNHGP": "2026-12-25",
+  "LICNFNHGP": "2027-01-01",
   "LICNMID100": "2026-12-31",
   "LOWVOLIETF": "2026-12-31",
   "MAFANG": "2026-12-31",
@@ -178,7 +178,7 @@
   "MSCI360": "2026-12-31",
   "MULTICAP": "2026-12-31",
   "NETF": "2026-12-31",
-  "NEXT30ADD": "2026-12-25",
+  "NEXT30ADD": "2027-01-01",
   "NEXT50": "2026-12-31",
   "NEXT50ADD": "2026-12-31",
   "NEXT50BETA": "2026-12-31",
@@ -255,11 +255,11 @@
   "TOP15IETF": "2026-12-31",
   "TOP20": "2026-12-31",
   "TPINDIA": "2026-12-31",
-  "VAL30IETF": "2026-12-25",
-  "VALUE": "2026-12-25",
-  "VALUEAXIS": "2026-12-25",
-  "VIKASPROP": "2026-12-25",
-  "ZMILGFIN": "2026-12-25",
+  "VAL30IETF": "2027-01-01",
+  "VALUE": "2027-01-01",
+  "VALUEAXIS": "2027-01-01",
+  "VIKASPROP": "2027-01-01",
+  "ZMILGFIN": "2027-01-01",
   "BIRLATOTAL": "2026-12-31",
   "LICNETFSEN": "2026-12-31",
   "MSCIADD": "2026-12-30",
@@ -288,7 +288,7 @@
   "BONLON-RE": "2026-12-16",
   "COSENER": "2026-12-03",
   "FOODLINK": "2026-12-27",
-  "RAIDEEPIND": "2026-12-25",
+  "RAIDEEPIND": "2027-01-01",
   "TSIFRG": "2026-12-10",
   "IGLFXPL-B": "2026-12-22",
   "HEGRAPHITE": "2026-12-26",
@@ -301,9 +301,9 @@
   "ANANTHBIO": "2026-12-30",
   "ENCUBE": "2026-12-31",
   "INTEGRIS": "2026-12-26",
-  "TIERAMET": "2026-12-25",
-  "TMCINDIA": "2026-12-25",
-  "TRAVELPLUS": "2026-12-25",
+  "TIERAMET": "2027-01-01",
+  "TMCINDIA": "2027-01-01",
+  "TRAVELPLUS": "2027-01-01",
   "GUJVICTORY": "2026-12-28",
   "RDRL": "2026-12-28",
   "IVZBSEBK10": "2026-12-28",
@@ -318,7 +318,8 @@
   "FIBE": "2026-12-31",
   "LALBABA": "2026-12-31",
   "BIRLACAP": "2026-12-26",
-  "ATOMBERG": "2026-12-26"
+  "ATOMBERG": "2026-12-26",
+  "PRISMOYO": "2027-01-01"
  },
  "shareholding_retry_after": {
   "08AGG": "2026-10-27",
@@ -339,9 +340,9 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-24T21:41Z",
- "last_statements_ok": 0,
- "last_statements_fail": 6,
+ "last_batch_at": "2026-12-24T22:06Z",
+ "last_statements_ok": 58,
+ "last_statements_fail": 0,
  "last_shareholding_ok": 186,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
@@ -1115,8 +1116,8 @@
   },
   "ITBETA": {
    "count": 0,
-   "last_on": "2026-12-18",
-   "retry_after": "2026-12-25",
+   "last_on": "2026-12-25",
+   "retry_after": "2027-01-01",
    "note": "quote only, no results"
   },
   "ITETF": {
@@ -1163,8 +1164,8 @@
   },
   "LICNFNHGP": {
    "count": 0,
-   "last_on": "2026-12-18",
-   "retry_after": "2026-12-25",
+   "last_on": "2026-12-25",
+   "retry_after": "2027-01-01",
    "note": "quote only, no results"
   },
   "LICNMID100": {
@@ -1421,8 +1422,8 @@
   },
   "NEXT30ADD": {
    "count": 0,
-   "last_on": "2026-12-18",
-   "retry_after": "2026-12-25",
+   "last_on": "2026-12-25",
+   "retry_after": "2027-01-01",
    "note": "quote only, no results"
   },
   "NEXT50": {
@@ -1883,32 +1884,32 @@
   },
   "VAL30IETF": {
    "count": 0,
-   "last_on": "2026-12-18",
-   "retry_after": "2026-12-25",
+   "last_on": "2026-12-25",
+   "retry_after": "2027-01-01",
    "note": "quote only, no results"
   },
   "VALUE": {
    "count": 0,
-   "last_on": "2026-12-18",
-   "retry_after": "2026-12-25",
+   "last_on": "2026-12-25",
+   "retry_after": "2027-01-01",
    "note": "quote only, no results"
   },
   "VALUEAXIS": {
    "count": 0,
-   "last_on": "2026-12-18",
-   "retry_after": "2026-12-25",
+   "last_on": "2026-12-25",
+   "retry_after": "2027-01-01",
    "note": "quote only, no results"
   },
   "VIKASPROP": {
    "count": 0,
-   "last_on": "2026-12-18",
-   "retry_after": "2026-12-25",
+   "last_on": "2026-12-25",
+   "retry_after": "2027-01-01",
    "note": "quote only, no results"
   },
   "ZMILGFIN": {
    "count": 0,
-   "last_on": "2026-12-18",
-   "retry_after": "2026-12-25",
+   "last_on": "2026-12-25",
+   "retry_after": "2027-01-01",
    "note": "quote only, no results"
   },
   "BIRLATOTAL": {
@@ -2081,8 +2082,8 @@
   },
   "RAIDEEPIND": {
    "count": 0,
-   "last_on": "2026-12-18",
-   "retry_after": "2026-12-25",
+   "last_on": "2026-12-25",
+   "retry_after": "2027-01-01",
    "note": "quote only, no results"
   },
   "TSIFRG": {
@@ -2159,20 +2160,20 @@
   },
   "TIERAMET": {
    "count": 0,
-   "last_on": "2026-12-18",
-   "retry_after": "2026-12-25",
+   "last_on": "2026-12-25",
+   "retry_after": "2027-01-01",
    "note": "quote only, no results"
   },
   "TMCINDIA": {
    "count": 0,
-   "last_on": "2026-12-18",
-   "retry_after": "2026-12-25",
+   "last_on": "2026-12-25",
+   "retry_after": "2027-01-01",
    "note": "quote only, no results"
   },
   "TRAVELPLUS": {
    "count": 0,
-   "last_on": "2026-12-18",
-   "retry_after": "2026-12-25",
+   "last_on": "2026-12-25",
+   "retry_after": "2027-01-01",
    "note": "quote only, no results"
   },
   "GUJVICTORY": {
@@ -2264,6 +2265,12 @@
    "last_on": "2026-12-25",
    "retry_after": "2026-12-26",
    "note": "no statement source answered"
+  },
+  "PRISMOYO": {
+   "count": 0,
+   "last_on": "2026-12-25",
+   "retry_after": "2027-01-01",
+   "note": "quote only, no results"
   }
  },
  "shareholding_failures": {
