@@ -1,8 +1,8 @@
 ticker,line,source,as_of
 08GPG,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 08MPD,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
+08QPR,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 11AGG,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
-11AMD,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 11AQD,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 11DPD,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 11DPR,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
@@ -10,7 +10,6 @@ ticker,line,source,as_of
 11MPD,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 11MPR,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 11QPD,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
-11QPR,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 1STCUS,Provides securities brokerage services in India.,Yahoo,2026-10-26
 20MICRONS,Makes and sells micronized industrial minerals and specialty chemicals in India and abroad.,Yahoo,2026-12-23
 21STCENMGM,Works in the investment business in India.,Yahoo,2026-12-23
@@ -61,7 +60,6 @@ ABHICAP,A non-banking finance company.,Yahoo,2026-10-26
 ABHIFIN,A non-deposit taking core investment company in India.,Yahoo,2026-10-26
 ABHIINFRA,Works in the construction and infrastructure project-related activities in India.,Yahoo,2026-11-15
 ABINFRA,Works in the civil construction business in India.,Yahoo,2026-12-23
-ABIRAFN,Works in the hire purchase business.,Yahoo,2026-12-23
 ABLBL,Works in the retail of garments and accessories in India and the Middle East.,Yahoo,2026-12-23
 ABMINTLLTD,Works in the importing and trading of plastic raw materials in India.,Yahoo,2026-12-23
 ABMKNO,"Provides e-governance information security, technology-enabled applications through cloud services, and other software services in India.",Yahoo,2026-12-23
@@ -89,7 +87,6 @@ ACKNIT,Makes and sells industrial gloves and garments in India.,Yahoo,2026-12-23
 ACL,Makes and sells cement worldwide.,Yahoo,2026-12-23
 ACME,A non-banking financial company in India.,Yahoo,2026-10-26
 ACMESOLAR,"Works in the develops, constructs, owns, operates, and maintains grid-connected renewable energy projects in India.",Yahoo,2026-12-23
-ACROW,"Works in the cotton, clothing, and yarn business in India.",Yahoo,2026-10-26
 ACSTECH,"Provides system integration, security and surveillance, IOT solutions, and software products and services in India and abroad.",Yahoo,2026-12-23
 ACTIVE,"Designs, develops, manufactures, wholesales, and retails ready-made garments for men, women, kids, and babywear in India.",Yahoo,2026-10-26
 ACUTAAS,"Works in the research and development, manufacture, and sale of pharmaceutical intermediates in India and abroad.",Yahoo,2026-12-23
@@ -104,8 +101,8 @@ ADCON,Provides loans and advances in India.,Yahoo,2026-10-26
 ADDIND,Makes and sells knitwear fabrics and readymade garments in India.,Yahoo,2026-12-23
 ADFFOODS,Makes and exports ethnic and convenience food products in India and abroad.,Yahoo,2026-12-23
 ADHBHUTIN,Works in the real estate business in India.,Yahoo,2026-10-26
-ADINATH,Works in the leasing business in India.,Yahoo,2026-12-23
 ADITYA,Makes and sells bright steel bars and wires in India.,Yahoo,2026-10-26
+ADITYASP,Makes and sells blended yarn products in India.,Yahoo,2026-12-24
 ADL,Makes and sells wood-based products in India and abroad.,Yahoo,2026-12-23
 ADMANUM,Provides non-banking financial services and engages in wind power generation in India.,Yahoo,2026-10-26
 ADOR,"Makes and supplies welding equipment, consumables, and automation solutions in India and abroad.",Yahoo,2026-12-23
@@ -120,6 +117,7 @@ ADVANIHOTR,Works in the hotel business in India.,Yahoo,2026-12-23
 ADVENTHTL,A hospitality company in India.,Yahoo,2026-12-23
 ADVENZYMES,"Works in the research, development, manufacture, and marketing of enzymes and probiotics.",Yahoo,2026-12-23
 ADVIKCA,Works in financial activities in India.,Yahoo,2026-12-23
+ADVLIFE,"Focuses on mining and trading bullion and precious metals, as well as mining, exploration, extraction, processing and more.",Yahoo,2026-10-28
 ADVMULT,Makes and sells rubber products in India.,Yahoo,2026-11-25
 ADVPETR-B,Makes and sells petroleum products in India.,Yahoo,2026-10-26
 AEGISLOG,"An oil, gas, and chemical logistics company in India.",Yahoo,2026-12-23
@@ -146,6 +144,7 @@ AGARWALEYE,"Works in running, owning, and managing eye care hospitals, opticals,
 AGASTYAEN,"Runs as renewable energy and infrastructure company and is engages in the engineering, procurement, construction, manufacturing and more.",Yahoo,2026-12-23
 AGI,A packaging products company in India.,Yahoo,2026-12-23
 AGIIL,Works in the real estate and construction businesses in India.,Yahoo,2026-12-23
+AGIOPAPER,Makes and sells writing and printing paper products in India.,Yahoo,2026-10-26
 AGL,A logistics company in India and abroad.,Yahoo,2026-12-21
 AGOL,"Works in the manufacture, wholesale, and sale of gold jewelry in India.",Yahoo,2026-12-23
 AGRIBIO,Trades commodities in India.,Yahoo,2026-12-23
@@ -218,6 +217,7 @@ AMAL,Makes and sells bulk chemicals in India.,Yahoo,2026-12-23
 AMANTA,"A pharmaceutical company engaged in developing, manufacturing and marketing a diverse range of sterile liquid products and parenteral products.",Yahoo,2026-12-23
 AMARJOTHI,Makes and processes yarns and fibers in India.,Yahoo,2026-12-23
 AMBALALSA,"Makes and sells pharmaceutical, molecular diagnostics, and electronic products in India and abroad.",Yahoo,2026-12-23
+AMBARPIL,Makes and sells edible oils.,Yahoo,2026-12-23
 AMBER,Works in the room air conditioners industry in India.,Yahoo,2026-12-23
 AMBICAAGAR,Makes and sells incense sticks in India and abroad.,Yahoo,2026-12-23
 AMBIKCO,"Makes and sells cotton yarns, waste cotton, and knitted fabrics in India, Europe, Africa, North America, and other Asian countries.",Yahoo,2026-11-23
@@ -288,6 +288,7 @@ APOLLOPIPE,Makes and sells polyvinyl chloride pipes and fittings in India.,Yahoo
 APOLLOTYRE,"Makes and sells automotive tires, tubes, and flaps in India and abroad.",Yahoo,2026-11-12
 APOLSINHOT,A hospitality service management and support services company in India.,Yahoo,2026-11-23
 APOORVA,Trades shares in India.,Yahoo,2026-10-26
+APPLCONTNR,Engaged in manufacturing of shipping containers.,Yahoo,2026-12-24
 APTECHT,A learning solutions company in India and abroad.,Yahoo,2026-10-26
 APTPACK,Makes and sells co-extruded tubes and related activities in India and abroad.,Yahoo,2026-10-26
 APTUS,Provides housing finance solutions against immovable properties in India.,Yahoo,2026-11-16
@@ -304,6 +305,7 @@ ARCOTECH,Works in manufacturing non-ferrous semis.,Screener About,2026-12-16
 ARDEE,Works in the recovery and recycling of end-of-life energy storage products and non-ferrous scrap while claiming resources from waste streams.,Yahoo,2026-12-21
 ARE&M,Makes and sells lead-acid storage batteries for industrial and automotive applications in India and abroad.,Yahoo,2026-11-16
 ARENTERP,"Trades quartz grit and powder, and consumables n commission basis in India.",Yahoo,2026-11-23
+AREXMIS,Makes and sells many woven and printed labels in India and abroad.,Yahoo,2026-10-26
 ARFIN,Makes and sells ferrous and non-ferrous metals in India.,Yahoo,2026-11-16
 ARHAM,Makes and sells LED smart televisions in India.,Yahoo,2026-12-21
 ARIES,Makes and sells micronutrients and other nutritional products for plants and animals.,Yahoo,2026-11-23
@@ -333,7 +335,6 @@ ARVEE,Makes and sells many specialized chemicals in India.,Yahoo,2026-10-26
 ARVIND,"Makes and sells, retails, supplies, and exports textiles in India and abroad.",Yahoo,2026-10-26
 ARVINDFASN,Works in the wholesale and retail trading of ready-made garments and accessories in India and abroad.,Yahoo,2026-11-16
 ARVSMART,Develops real estate projects in India.,Yahoo,2026-11-16
-ARYACAPM,Sells Limited carries out many fund-based and secondary-market activities in India.,Yahoo,2026-10-26
 ARYAMAN,Provides merchant banking services in India.,Yahoo,2026-10-26
 ARYAN,Works in the stock broking business in India.,Yahoo,2026-11-26
 ASAHIINDIA,Makes and sells glass products in India and abroad.,Yahoo,2026-11-16
@@ -353,6 +354,7 @@ ASHNOOR,Makes and sells terry towels in India and abroad.,Yahoo,2026-11-25
 ASHOKA,Works in the construction business in India.,Yahoo,2026-11-16
 ASHOKAMET,"Trades steel, goods, and other products in India.",Yahoo,2026-10-26
 ASHOKLEY,Makes and sells commercial vehicles in India.,Yahoo,2026-11-19
+ASHRAM,Works in the trading and marketing of a diverse range of traditional and spiritual products in India.,Yahoo,2026-12-24
 ASHSI,Works in the investment and lending business in India.,Yahoo,2026-11-25
 ASHUTPM,"Works in the shares trading, financial services, and investment activities in India.",Yahoo,2026-12-11
 ASIAN,Provides warehousing services for agricultural products in India.,Yahoo,2026-10-26
@@ -419,6 +421,7 @@ AVALON,"Provides integrated electronic manufacturing services in India, the Unit
 AVANCE,Trades IT products in India.,Yahoo,2026-11-16
 AVANTEL,Makes wireless communications products in India.,Yahoo,2026-11-16
 AVANTIFEED,"Makes and sells shrimp feeds in India, the United States, and abroad.",Yahoo,2026-11-16
+AVEER,Makes and sells processed food.,Yahoo,2026-10-26
 AVG,Provides logistics services in India.,Yahoo,2026-10-26
 AVL,Works in the retail business of consumer durables and electronics in India.,Yahoo,2026-11-16
 AVONMORE,Provides non-banking financial and sub-broker advisory services in India.,Yahoo,2026-10-26
@@ -487,6 +490,7 @@ BANKBARODA,"Provides many banking products and services to individuals, governme
 BANKBEES,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 BANKBETA,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 BANKBETF,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
+BANKCASE,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 BANKETF,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 BANKIETF,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 BANKINDIA,Provides many banking products and services in India and abroad.,Yahoo,2026-11-16
@@ -494,6 +498,7 @@ BANKNIFTY1,"A fund, such as an ETF, that trades on the stock exchange.",Industry
 BANKPSU,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 BANSALWIRE,Makes and sells steel wires worldwide.,Yahoo,2026-11-16
 BANSWRAS,Makes and sells textile products in India and abroad.,Yahoo,2026-10-26
+BAPACK,"Makes and sells paper sacks, flexi-packaging products and trading of packet tea in India.",Yahoo,2026-12-23
 BARODARY,Develops real estate properties in India.,Yahoo,2026-12-23
 BAROEXT,Makes and sells extrusion products in India.,Yahoo,2026-10-26
 BASANTGL,Makes and sells farm inputs in India.,Yahoo,2026-11-25
@@ -537,7 +542,6 @@ BERLDRG,Makes and sells pharmaceutical products in India.,Yahoo,2026-10-26
 BERVINL,A non-banking financial company in India.,Yahoo,2026-11-25
 BERYLSE,A loan and investment company in India.,Yahoo,2026-10-26
 BESTAGRO,Makes and sells agrochemical products in India and abroad.,Yahoo,2026-11-23
-BESTEAST,Owns and operates hotels and resorts in India.,Yahoo,2026-11-25
 BETA,"Develops, manufactures, and sells anti-cancer bulk drugs and finished dosages in India.",Yahoo,2026-10-26
 BETALA,A trading member and provides brokerage services.,Yahoo,2026-11-16
 BETXIND,Works in textile processing business in India.,Yahoo,2026-10-26
@@ -578,19 +582,19 @@ BIKAJI,"Makes, purchases, and sells snack food products in India and abroad.",Ya
 BIL,Makes and sells leather and textile products in India.,Yahoo,2026-11-23
 BILVYAPAR,Does not have significant operations.,Yahoo,2026-10-26
 BIMETAL,"Makes and sells engine bearings, bushings, thrust washers, alloy powder, and bimetallic strips in India and abroad.",Yahoo,2026-10-26
+BINNYMILLS,"Works in renting, and trading business in India.",Yahoo,2026-12-07
 BIOCON,"Makes biotechnology products and offers research services in India, the United States, Ireland, rest of the European Union, and abroad.",Yahoo,2026-11-16
 BIOFILCHEM,Makes and sells pharmaceutical products in India.,Yahoo,2026-10-26
 BIOGEN,Trades shares and securities in present and future market.,Yahoo,2026-10-26
 BIRET,An India-based commercial real estate vehicle.,Screener About,2026-10-26
 BIRLACABLE,Makes and sells cables in India and abroad.,Yahoo,2026-11-16
+BIRLACAP,Works in providing innovative financial solutions.,Screener About,2026-12-24
 BIRLACORPN,Makes and sells cement and clinker in India and abroad.,Yahoo,2026-11-16
 BIRLACOT,"Makes and sells cotton ring spun yarn, open end yarn, and synthetic blended yarn in India.",Yahoo,2026-12-23
 BIRLAMONEY,Provides financial services in India.,Yahoo,2026-11-23
 BIRLANU,"Makes and sells home and building products and services in India, Europe, and abroad.",Yahoo,2026-11-16
 BIRLAPREC,"Makes and sells machine tools and accessories, precision and automotive components, and castings.",Yahoo,2026-11-23
-BIRLATOTAL,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 BITS,Provides educational services in India and abroad.,Yahoo,2026-10-26
-BKV,Works in leasing farm business in India.,Yahoo,2026-12-23
 BLACKBUCK,"Provides payments, telematics, loads marketplace, and vehicle financing services in India.",Yahoo,2026-10-26
 BLACKROSE,"Works in the import, distribution, and export of specialty and performance chemicals in India and abroad.",Yahoo,2026-11-23
 BLAL,Works in real estate business in India.,Yahoo,2026-11-23
@@ -643,6 +647,7 @@ BPLPHARMA,"Works in the research, development, manufacturing, marketing, sourcin
 BRADYM,Makes and sells cranes and material handling equipment in India.,Yahoo,2026-10-26
 BRAHMINFRA,An infrastructure company in India.,Yahoo,2026-10-26
 BRAHMVIRAT,"Makes and sells dress and sports socks for men, ladies, and children in India.",Yahoo,2026-12-24
+BRAWN,Trades pharmaceutical products in India.,Yahoo,2026-10-28
 BRIGADE,"Provides real estate development, leasing, and related services in India.",Yahoo,2026-10-29
 BRIGHOTEL,Works in the development and operation of hotels in India.,Yahoo,2026-11-16
 BRIGHTBR,Makes and sells injection moulded plastic products for supplying to original equipment manufacturers for consumer durables industry in India.,Yahoo,2026-11-16
@@ -687,10 +692,10 @@ CAPLIPOINT,"Works in the development, production, marketing, and export of gener
 CAPPIPES,Makes and sells uPVC pipes and fittings in India.,Yahoo,2026-10-26
 CAPRICORN,Provides software development services.,Yahoo,2026-10-26
 CAPRIHANS,Works in the pharmaceutical packaging business in India and abroad.,Yahoo,2026-11-16
-CAPRO,Makes and sells chemicals in India.,Yahoo,2026-12-23
 CAPTRUST,Provides structured business loans to shopkeepers and traders in India.,Yahoo,2026-11-23
 CARBORUNIV,"Makes and sells abrasives, ceramics, and electrominerals in India and abroad.",Yahoo,2026-11-16
 CARERATING,Provides many rating and related services in India and abroad.,Yahoo,2026-11-16
+CARLINDIA,"A brewery group, producing and distributing beer and other beverages.",Yahoo,2026-12-24
 CARRARO,"Makes and sells automotive equipment, parts, and components in India and abroad.",Yahoo,2026-10-26
 CARTRADE,Runs digital automotive marketplaces and related technology platforms in India and abroad.,Yahoo,2026-11-16
 CARYSIL,"Makes and sells quartz kitchen and stainless steel kitchen sinks, bath products, tiles, kitchen appliances, and accessories in India.",Yahoo,2026-11-16
@@ -707,6 +712,7 @@ CCLINTER,Works in executing civil engineering works in India.,Yahoo,2026-12-23
 CCME,Does not have significant operations.,Yahoo,2026-10-26
 CDSL,Provides depository services in India.,Yahoo,2026-10-26
 CEATLTD,"Makes automotive tyres, tubes, and flaps in India and abroad.",Yahoo,2026-11-16
+CEEJAY,Provides automobile financing in India.,Yahoo,2026-11-26
 CEENIK,"Works in the real estate development, redevelopment, construction, infrastructure development, and allied activities in India.",Yahoo,2026-10-26
 CEETAIN,Makes and sells packaged food products in India.,Yahoo,2026-12-23
 CEIGALL,"Works in the engineering, procurement, and construction businesses in India.",Yahoo,2026-11-16
@@ -760,11 +766,11 @@ CHOLAHLDNG,Provides financial services in India.,Yahoo,2026-11-06
 CHORDIA,Works in the food infrastructure and food business in India.,Yahoo,2026-11-25
 CHOWGULSTM,A shipping company in India.,Yahoo,2026-11-16
 CHROME,Makes ferro alloys in India.,Yahoo,2026-10-26
-CHRTEDCA,Provides consultancy and merchant banking services in India.,Yahoo,2026-11-26
 CIANAGRO,"Works in the agro, healthcare, and infrastructure businesses in India and abroad.",Yahoo,2026-12-23
 CIEINDIA,"Makes and sells automotive components to original equipment manufacturers and other customers in India, Europe, and abroad.",Yahoo,2026-11-16
 CIFL,Works in the lending and forex businesses in India.,Yahoo,2026-11-23
 CILSEC,Provides diversified financial services in India.,Yahoo,2026-11-25
+CINDHO,"Works in the hospitality, travel, and tourism business in India.",Yahoo,2026-10-27
 CINELINE,Works in the theatrical exhibition and allied activities business under the Movie MAX brand name in India.,Yahoo,2026-11-16
 CINEVISTA,"Works in the production and distribution of television programmes, ad commercials, and feature films in India and abroad.",Yahoo,2026-10-26
 CIPLA,"Makes, develops, sells, and distributes pharmaceutical products in India, the United States, South Africa, and abroad.",Yahoo,2026-11-16
@@ -772,11 +778,13 @@ CISTRO,Works in the telecommunication services in India.,Yahoo,2026-12-24
 CITADEL,"Works in the business of construction, development, and sale of residential real estate projects in India.",Yahoo,2026-11-16
 CITIPOR,A company in Credit Services (Financial Services sector).,Industry fallback,2026-12-24
 CITIZEN,Trades solar panels and allied products in India.,Yahoo,2026-10-26
+CITYMAN,Makes and sells readymade garments in India.,Yahoo,2026-10-27
 CJGEL,Makes and sells gelatine and related products in India.,Yahoo,2026-12-23
 CLCIND,Makes and sells synthetic and cotton yarns in India.,Yahoo,2026-10-26
 CLEAN,"Makes fine and specialty chemicals in India, China, the United States, Europe, and abroad.",Yahoo,2026-11-23
 CLEANMAX,Works in development and maintenance of renewable energy projects and more.,Yahoo,2026-10-26
 CLEDUCATE,Provides education and test preparation training programmes in India and abroad.,Yahoo,2026-11-23
+CLFL,Works in leasing and financing activities in India.,Yahoo,2026-12-24
 CLIOINFO,"Provides software solutions and IT services for the insurance, capital market, and asset and wealth management industries in India.",Yahoo,2026-10-26
 CLSEL,Makes and sells rice in India.,Yahoo,2026-10-26
 CMBL,Works in the trading and investment in shares in India.,Yahoo,2026-11-16
@@ -792,11 +800,13 @@ COARO,Provides road transportation of goods and logistics services in India.,Yah
 COASTCORP,"Works in the process, production, and distribution of sea food products in India.",Yahoo,2026-10-26
 COCHINM,"Works in the manufacturing, marketing, and research activities in the mineral processing sector in India.",Yahoo,2026-12-23
 COCHINSHIP,Works in the building and repair of ships and offshore structures in India and abroad.,Yahoo,2026-11-16
+COCHMAL,The Cochin Malabar Estates And Industries Limited does not have significant operations.,Yahoo,2026-10-26
 COCKERILL,"Works in design, engineering, manufacturing, and installation of components of cold rolling mill complexes, processing lines and more.",Yahoo,2026-11-30
 COFFEEDAY,"Runs Café Coffee Day outlets in India, Europe, and abroad.",Yahoo,2026-11-16
 COFI,"Provides financing, investment, and related financial services as a non-banking financial company in India.",Yahoo,2026-12-21
 COFORGE,Provides information technology and IT-enabled services.,Yahoo,2026-10-26
 COHANCE,"Works in the contract research, development, and manufacturing of new chemical entity based intermediates, active pharmaceutical ingredients and more.",Yahoo,2026-11-16
+COLINZ,Makes and sells pharmaceutical formulations in India.,Yahoo,2026-10-26
 COLORCHIPS,"Works in the film production, exploitation, and distribution business in India.",Yahoo,2026-10-26
 COLPAL,Makes and sells personal and oral care products in India.,Yahoo,2026-10-26
 COMCL,Works in the commodity broking business in India.,Yahoo,2026-12-23
@@ -818,7 +828,6 @@ CONSUMAXIS,"A fund, such as an ETF, that trades on the stock exchange.",Industry
 CONSUMER,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 CONSUMIETF,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 CONTAINER,Trades aluminum products in India.,Yahoo,2026-11-25
-CONTCHM,"Works in sale, purchase and licensing of Software in India and abroad.",Yahoo,2026-12-21
 CONTICON,Provides advisory services on real estate and technology-driven activities in India.,Yahoo,2026-12-23
 CONTILI,"Works in the sourcing, processing, packaging, and export/trading of food and grocery products in India.",Yahoo,2026-11-25
 CONTPTR,"Makes and sells lubricating oils, greases, specialty oils, SBP-solvents, transformer oils, fuels, and other products for automotive and industrial applications.",Yahoo,2026-10-26
@@ -898,7 +907,6 @@ DARSHANORNA,Trades gold and silver jewelry and ornaments in India.,Yahoo,2026-11
 DATAKOSA,Provides information technology and IT enabling services in India.,Yahoo,2026-11-16
 DATAMATICS,"Provides intelligent solutions for data-driven businesses in the United States, the United Kingdom, Europe, and abroad.",Yahoo,2026-11-16
 DATAPATTNS,Provides defense and aerospace electronics solutions in India.,Yahoo,2026-10-26
-DAULAT,Provides stock broking services in India.,Yahoo,2026-10-26
 DAVANGERE,Makes and sells sugar and molasses in India.,Yahoo,2026-11-23
 DBCORP,"Works in publishing newspapers, radio broadcasting, and digital platforms for news, and event management in India and abroad.",Yahoo,2026-10-26
 DBEIL,An integrated engineering and construction company in India.,Yahoo,2026-10-26
@@ -922,6 +930,7 @@ DECCAN,"Provides nutritional, personal care, and food-based solutions.",Yahoo,20
 DECCANCE,Makes and sells cement in India.,Yahoo,2026-10-26
 DECIPHER,Makes and sells pharmaceutical drugs in India and abroad.,Yahoo,2026-10-26
 DECNGOLD,"Works in the exploration, development, extraction, processing, and sale of gold in India.",Yahoo,2026-10-26
+DECOMIC,Works in the decorative laminated sheet business in India and abroad.,Yahoo,2026-11-25
 DEEDEV,"Makes and sells prefabricated engineering products, pipe fittings, and piping systems in India and abroad.",Yahoo,2026-10-26
 DEEP,Makes and sells filler masterbatches in India.,Yahoo,2026-10-26
 DEEPA,"Works in designing, processing, and suppling of hallmarked gold and precious stone studded jewellery in India.",Yahoo,2026-12-21
@@ -930,6 +939,7 @@ DEEPAKFERT,"Works in the manufacture, trade, and sale of bulk chemicals in India
 DEEPAKNTR,Makes and sells chemical intermediates in India and abroad.,Yahoo,2026-10-29
 DEEPAKSP,Makes and sells synthetic staple and man-made fiber blended yarns in India and abroad.,Yahoo,2026-10-26
 DEEPINDS,Provides oil and gas field services in India.,Yahoo,2026-10-26
+DEFENCBEES,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 DEFENCE,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 DEL,"Works in the manufacture, supply, marketing, and sale of lighting products under the Rashmi brand in India.",Yahoo,2026-10-26
 DELHIVERY,Provides supply chain solutions in India.,Yahoo,2026-11-04
@@ -945,6 +955,7 @@ DEVINE,"Trades bullion, gems, jewellery, gold, and diamonds in India.",Yahoo,202
 DEVIT,"Provides information technology enabled services in India, Europe, and abroad.",Yahoo,2026-11-23
 DEVX,Develops and licenses fully serviced office space and allied services in India and abroad.,Yahoo,2026-10-26
 DEVYANI,"Develops, manages, and operates quick service restaurants and food courts in India, Nepal, Nigeria, Thailand, and abroad.",Yahoo,2026-11-16
+DFL,Works in the investment and finance business in India.,Yahoo,2026-10-26
 DGCONTENT,A digital media and content solutions company in India.,Yahoo,2026-11-16
 DHABRIYA,Works in the manufacture and supply of poly vinyl chloride and unplasticized poly vinyl chloride products in India.,Yahoo,2026-11-23
 DHAMPURE,"Works in manufacturing, processing, dealing, and selling of sugar and allied products in India.",Yahoo,2026-10-26
@@ -956,6 +967,7 @@ DHANUKA,An agro-chemical company in India.,Yahoo,2026-10-26
 DHARAN,"Works in the engineering, procurement, and construction business in India.",Yahoo,2026-12-21
 DHARFIN,Provides non-banking financial services in India.,Yahoo,2026-10-26
 DHARMAJ,"Works in manufacturing, distributing, and marketing of a range of agro chemical formulations in India.",Yahoo,2026-10-26
+DHARTI,"Works in the manufacturing, selling, and distributing of edible oils, non-edible oils, oil cakes, and other agro commodities.",Yahoo,2026-10-26
 DHATRE,Makes and sells iron and steel products in India.,Yahoo,2026-10-26
 DHENUBUILD,"Works in investment, financing, and trading in shares and securities in India.",Yahoo,2026-10-26
 DHINDIA,Makes welding electrodes in India.,Yahoo,2026-12-23
@@ -1062,7 +1074,6 @@ EKANSH,"Provides engineering, procurement, and construction services for infrast
 EKC,Makes and sells high-pressure seamless gas cylinders and other cylinders.,Yahoo,2026-10-26
 EKI,"Provides carbon credit offsetting and carbon advisory services, and implementation and development of carbon credit eligible projects.",Yahoo,2026-12-21
 ELAND,Makes and sells garments and its related products in India and abroad.,Yahoo,2026-10-26
-ELANGO,A power generation and distribution company in India.,Yahoo,2026-12-23
 ELANTAS,Makes and sells specialty chemicals for the electrical insulation and construction industries in India.,Yahoo,2026-10-26
 ELCIDIN,"Works in the investment in equity shares, securities, mutual funds and other financial instruments in India.",Yahoo,2026-12-21
 ELDEHSG,Develops real estate properties in India.,Yahoo,2026-10-26
@@ -1112,13 +1123,17 @@ ENKEIWHEL,Makes and sells aluminium alloy casting wheels for two-wheelers and fo
 ENNATURE,"Develops, and manufactures active pharmaceutical ingredients, branded nutraceutical ingredients, standardized botanical extracts, and nicotine derivatives.",Yahoo,2026-12-21
 ENRIN,Works in energy business.,Yahoo,2026-10-26
 ENTERO,Trades pharmaceutical and surgical products in India.,Yahoo,2026-10-26
+ENTRINT,Trades textile goods in India.,Yahoo,2026-12-22
+ENVAIREL,"Makes and sells clean air equipment, technical furniture, and hydraulic oil cleaners in India.",Yahoo,2026-12-18
 EPACK,Makes original design of room air conditioners in India.,Yahoo,2026-10-26
 EPACKPEB,Works in manufacturing Pre-engineered and Prefabricated Building Solutions and EPS Packaging.,Yahoo,2026-11-16
 EPIC,Provides energy solutions in India.,Yahoo,2026-10-26
 EPIGRAL,Makes and sells chlor-alkali and derivative products in India and abroad.,Yahoo,2026-10-26
 EPL,"Makes and sells plastic packaging materials in the Americas, Europe, Africa, the Middle East, South Asia, and East Asia Pacific.",Yahoo,2026-10-26
+EPSOMPRO,Epsom Properties Limited does not have significant operations.,Yahoo,2026-11-16
 EPUJA,A faith-tech platform company in India.,Yahoo,2026-11-25
 EQUAL200,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
+EQUAL50,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 EQUAL50ADD,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 EQUILATERA,"Trades gems and jewelry, and diamonds in India.",Yahoo,2026-10-29
 EQUIPPP,Provides IT solutions and services in India.,Yahoo,2026-10-26
@@ -1132,7 +1147,6 @@ ESCORTS,Makes and sells agricultural and construction equipment in India and abr
 ESDS,"A provider of cloud and data center services, offering integrated solutions across cloud infrastructure, managed services, and software platforms.",Yahoo,2026-12-21
 ESENSEX,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 ESFL,Makes and sells specialized plastic products in India and abroad.,Yahoo,2026-11-26
-ESG,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 ESHAMEDIA,"Provides media monitoring, social listening, and consumer intelligence solutions in India.",Yahoo,2026-10-26
 ESPIRE,Works in the hospitality business in India.,Yahoo,2026-12-23
 ESSARSHPNG,"Works in the fleet operating and chartering businesses in India, the United Arab Emirates, and Mauritius.",Yahoo,2026-10-26
@@ -1180,7 +1194,6 @@ FEDFINA,Provides financing services to individuals and businesses in India.,Yaho
 FEL,Works in the retail business in India.,Yahoo,2026-12-21
 FELDVR,Works in the retail business in India.,Yahoo,2026-12-21
 FERMENTA,"Makes and sells chemicals, bulk drugs, enzymes, pharmaceutical formulations, and environmental solution products.",Yahoo,2026-10-26
-FERVENTSYN,Works in food business in India.,Yahoo,2026-10-26
 FFPL,Foundry Fuel Products Limited does not have significant operations.,Yahoo,2026-10-26
 FGP,Provides business center facilities in India.,Yahoo,2026-11-25
 FIBE,A digital and consumer lending company.,Yahoo,2026-12-24
@@ -1219,7 +1232,6 @@ FOODLINK,Provides curated culinary services in India and abroad.,Yahoo,2026-12-2
 FOODSIN,"Makes and sells many processed fruits and vegetables, pulps, purees, spices, spray-dried powders, and frozen food in India and abroad.",Yahoo,2026-11-23
 FORBESCO,Works in the real estate development activities in India and abroad.,Yahoo,2026-10-26
 FORCEMOT,"Designs, develops, manufactures, and sells a range of automotive components, aggregates, and vehicles in India.",Yahoo,2026-10-26
-FORINTL,"Works in the production, storage, distribution, export, marketing, and securing of orders for sale of engineering goods and commodities.",Yahoo,2026-10-26
 FORTIS,A healthcare delivery service provider in India.,Yahoo,2026-11-13
 FORTISMLR,Provides health care services in India.,Yahoo,2026-10-26
 FOSECOC,"Makes and sells silicon carbide and clay graphite crucibles, and its accessories.",Yahoo,2026-10-26
@@ -1231,22 +1243,20 @@ FRATELLI,Makes and markets wine in India.,Yahoo,2026-10-26
 FRATELLIPP,Makes and markets wine in India.,Yahoo,2026-12-21
 FREDUN,"Makes and sells pharmaceutical formulations, dietary/herbal supplements, nutraceuticals, animal healthcare products, cosmeceuticals, mobility and rehabilitation products and more.",Yahoo,2026-11-23
 FRESITA,"Works in the sourcing, processing, trading, and distribution of agricultural products, edible oils, and other agri commodities.",Yahoo,2026-10-26
+FRONTCORP,Works in the transportation business in India.,Yahoo,2026-12-21
 FRONTSP,"Makes and sells L.H.B. springs, hot coiled compression springs, air springs, and forging items in India.",Yahoo,2026-10-26
+FRUTION,Invests in many commodities and trades in shares and securities in India.,Yahoo,2026-10-26
 FSL,"Provides technology-enabled business process services in Asia, the United Kingdom, the United States, and abroad.",Yahoo,2026-10-26
 FUNDVISER,An investment company in India.,Yahoo,2026-11-25
 FUSION,Provides micro finance and MSME lending services in India.,Yahoo,2026-10-26
 FUSIONCX,"Provides integrated customer experience services in India, the United States, the United Kingdom, Canada, Europe, and abroad.",Yahoo,2026-12-21
-FUTSOL,Provides futuristic solutions of arbitration cases and recovery of disputed debts in India.,Yahoo,2026-11-26
-FUTURSEC,Provides financial and related services in India.,Yahoo,2026-11-11
 FYNX,Works in the commercial finance business in India.,Yahoo,2026-11-16
 GABRIEL,"Makes and sells ride control products to the automotive industry in India, the Netherlands, and abroad.",Yahoo,2026-10-26
 GAEL,Works in the agro processing business in India and abroad.,Yahoo,2026-10-26
-GAGAN,Works in the bottling and selling of LPG for commercial and industrial use in the private sector and markets.,Yahoo,2026-10-26
 GAIL,A natural gas processing and distribution company in India and abroad.,Yahoo,2026-11-16
 GAJA,"A private equity and venture capital firm specializing in turnaround, series C and investments in smaller end of middle market.",Yahoo,2026-12-21
 GAJANANSEC,"Trades shares, securities, and derivatives in India.",Yahoo,2026-10-26
 GALACTICO,Makes and sells packaged drinking water in India.,Yahoo,2026-10-26
-GALADAFIN,Works in the lending business in India.,Yahoo,2026-12-23
 GALAGEX,Makes and sells automotive and industrial bearings and forged rings in India.,Yahoo,2026-10-26
 GALAPREC,Makes and sells precision components in India and abroad.,Yahoo,2026-10-26
 GALAXYSURF,Makes and sells surfactants and other specialty ingredients for the personal and home care industry in India and abroad.,Yahoo,2026-10-26
@@ -1315,10 +1325,12 @@ GICRE,Provides reinsurance services in India and abroad.,Yahoo,2026-10-26
 GILADAFINS,A non-banking financial company in India.,Yahoo,2026-12-23
 GILLANDERS,"Works in the textile, engineering, tea, and property businesses in India and abroad.",Yahoo,2026-11-23
 GILLETTE,Makes and sells grooming and oral care products in India and abroad.,Yahoo,2026-10-26
+GINISILK,Makes and sells shirting and suiting products under the GINI brand in India.,Yahoo,2026-11-25
 GINNIFILA,Makes and sells textile products in India and abroad.,Yahoo,2026-11-16
 GIPCL,"Works in the generation, transmission, and distribution of electricity to power purchasing companies in India.",Yahoo,2026-10-26
 GITARENEW,Works in the generation of electricity from non-conventional sources in India.,Yahoo,2026-11-25
 GKB,Makes and sells unfinished ophthalmic lenses in India and abroad.,Yahoo,2026-10-26
+GKCONS,A non-banking financial company in India.,Yahoo,2026-10-26
 GKENERGY,"Works in the design, manufacture, supply, transport, installation, testing, and commissioning of decentralized solar systems in India.",Yahoo,2026-11-16
 GKL,"Makes, wholesales, retails, and trades in gold and silver jewelry in India.",Yahoo,2026-10-26
 GKP,Makes and sells corrugated boxes in India.,Yahoo,2026-10-26
@@ -1367,16 +1379,17 @@ GOKEX,"Designs, manufactures, and sells a range of garments.",Yahoo,2026-10-26
 GOKUL,"Works in the seed processing, solvent extraction, and refining edible and non-edible industrial oils in India and abroad.",Yahoo,2026-11-23
 GOKULAGRO,"Works in the production and distribution of edible, non-edible oils and derivatives, and feed meals in India and abroad.",Yahoo,2026-10-26
 GOLDCOINHF,Works in dealing and trading in milk and other related materials in India.,Yahoo,2026-10-26
+GOLDENCREST,"Provides consultancy, financial, and other allied services in India.",Yahoo,2026-11-18
 GOLDENTOBC,"Works in the manufacturing, purchasing, processing, selling, and marketing tobacco and tobacco related products in India.",Yahoo,2026-12-21
 GOLDIAM,Makes and sells diamond-studded gold and silver jewelry products in India.,Yahoo,2026-10-26
 GOLDLEG,Works in payment gateway services in India.,Yahoo,2026-11-16
 GOLDTECH,"Provides business intelligence, data analytics, and information technology consulting services in India and abroad.",Yahoo,2026-10-26
-GOLECHA,Works in financing activities in India.,Yahoo,2026-10-26
 GOLKUNDIA,Makes and sells diamond studded jewellery in India and abroad.,Yahoo,2026-11-25
 GOODLUCK,Makes and supplies precision engineering and steel products in India and abroad.,Yahoo,2026-10-26
 GOODRICKE,Makes and sells tea in India and abroad.,Yahoo,2026-12-24
 GOODYEAR,"Makes and sells tyres, tubes, and flaps under the Goodyear brand in India.",Yahoo,2026-10-26
 GOPAL,"Makes and sells namkeen, gathiya, papad, and western snacks in India and abroad.",Yahoo,2026-10-26
+GORANIN,"Makes, manufactures, and deals in kitchen appliance and kitchenware in India.",Yahoo,2026-12-18
 GOTHIPL,Provides real estate and other related services in India.,Yahoo,2026-10-27
 GOURMET,"Works in the food and beverage industry in India, Sri Lanka, and Maldives.",Yahoo,2026-11-25
 GOWRALE,Works in investment and financing activities in India.,Yahoo,2026-11-16
@@ -1438,14 +1451,15 @@ GUFICBIO,"Makes and sells active pharmaceutical ingredients, generic pharmaceuti
 GUJALKALI,Makes and sells many chemical products in India.,Yahoo,2026-10-26
 GUJAPOLLO,"Makes and sells crushing and screening equipment for road and building construction, mining, and general infrastructure development.",Yahoo,2026-11-24
 GUJARATPOLY,Makes and sells ceramic capacitors in India and abroad.,Yahoo,2026-10-26
+GUJCONT,Makes and sells steel barrels in India.,Yahoo,2026-11-30
 GUJCOTEX,"Makes, bleaches, weaves, prints, and sells textile fabrics and other materials in India.",Yahoo,2026-11-25
 GUJCRAFT,"Makes, imports, and exports plastic packing materials in India and abroad.",Yahoo,2026-10-26
-GUJCRED,A real estate development company in India.,Yahoo,2026-10-26
 GUJENERGY,Sells natural gas in India.,Yahoo,2026-11-05
-GUJHOTE,Works in hotelier business in India.,Yahoo,2026-10-26
 GUJINJEC,A company in Biotechnology (Healthcare sector).,Industry fallback,2026-12-24
 GUJINTRX,"Makes and supplies stainless, non-alloy, and alloy steel castings in India.",Yahoo,2026-11-16
+GUJINV,"Works in the ginning, spinning, weaving, manufacture, and sale of raw fabrics and other fabric materials.",Yahoo,2026-10-26
 GUJJUBHAI,"Trades, retails, produces, and franchises dry fruits under the GujjuBhai Foods in India.",Yahoo,2026-11-25
+GUJPETR,Makes and sells plastic polymers and blends in India.,Yahoo,2026-12-24
 GUJRAFFIA,"Makes and sells HDPE tarpaulin, PP bags, and allied products in India.",Yahoo,2026-12-23
 GUJSTATFIN,Provides medium- and long-term credit to small and medium scale industries.,Yahoo,2026-11-16
 GUJTERC,"Develops, manufactures, markets, and distributes medicines and healthcare products in India and abroad.",Yahoo,2026-11-25
@@ -1474,12 +1488,14 @@ HARCR,Makes and sells auto ancillary products in India.,Yahoo,2026-12-24
 HARDCAS,Works in chemical activities in India.,Yahoo,2026-10-26
 HARDWYN,"Works in wholesale and retail trade of architectural hardware and glass fittings, kitchen hardware, accessories, and appliances in India.",Yahoo,2026-10-26
 HARIAAPL,Makes and sells textiles and fabrics in India.,Yahoo,2026-11-26
+HARIAEXPO,Trades textiles and fabrics in India.,Yahoo,2026-11-20
 HARIOMPIPE,Makes and sells iron and steel products in India.,Yahoo,2026-10-26
 HARISH,Makes textile machines in India.,Yahoo,2026-11-25
 HARLETH,"Makes and sells many performance chemicals for use in leather processing, footwear finishing, textile printing, pressure sensitive adhesives and more.",Yahoo,2026-10-26
 HARRMALAYA,Works in the plantations for tea and rubber in India and abroad.,Yahoo,2026-10-26
 HARSHA,Makes and sells precision bearing cages and high precision engineered components in India and abroad.,Yahoo,2026-10-26
 HARSHILAGR,Trades agriculture goods and commodity and agri materials in India.,Yahoo,2026-12-24
+HASTIFIN,Provides financial services in India.,Yahoo,2026-12-24
 HATHWAY,Provides cable television network and Internet services.,Yahoo,2026-10-26
 HATHWAYB,Provides cable television network services in India.,Yahoo,2026-12-24
 HATSUN,"Makes and sells milk, milk products, and cattle feed in India and abroad.",Yahoo,2026-10-26
@@ -1505,7 +1521,6 @@ HDFCBANK,"Provides banking and financial products and services to individuals an
 HDFCBSE500,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 HDFCGROWTH,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 HDFCLIFE,Provides individual and group insurance solutions in India.,Yahoo,2026-10-26
-HDFCLOWVOL,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 HDFCMID150,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 HDFCMOMENT,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 HDFCNEXT50,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
@@ -1523,13 +1538,11 @@ HDFIRE,Makes and supplies fire protection equipment and systems in India.,Yahoo,
 HDIL,"Works in the real estate construction, development, and other related activities in India.",Yahoo,2026-12-23
 HEADSUP,Runs fashion apparels and accessories business in India and abroad.,Yahoo,2026-10-26
 HEALTHADD,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
-HEALTHAXIS,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 HEALTHCARE,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 HEALTHIETF,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 HEALTHX,Runs a digital network of healthcare and portfolio management services in India.,Yahoo,2026-10-26
 HEALTHY,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 HECPROJECT,"Provides engineering, procurement, and construction for electro-mechanical projects in India.",Yahoo,2026-10-26
-HEERAISP,Heera Ispat Limited does not have significant operations.,Yahoo,2026-10-26
 HEGAM,"Works in the research and development of advanced battery materials, battery solutions.",Yahoo,2026-10-26
 HEGRAPHITE,Makes and sells graphite electrodes in India and abroad.,Yahoo,2026-12-18
 HEIDELBERG,Makes and sells cement in India.,Yahoo,2026-10-26
@@ -1546,6 +1559,7 @@ HEXATRADEX,"A dealer, trader, import and export agent, representative, contracto
 HEXT,"Provides information technology consulting, software development, and business process services worldwide.",Yahoo,2026-11-16
 HFCL,Makes and sells telecom products in India and abroad.,Yahoo,2026-10-26
 HFIL,"Mited, a food processing company, grows and processes mushrooms in India and abroad.",Yahoo,2026-10-26
+HFTSEINDIA,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 HGINFRA,"Provides engineering, procurement, and construction services in India.",Yahoo,2026-10-26
 HGM,"Provides software and IT enabled services in North America, Asia Pacific, and the Middle East.",Yahoo,2026-11-24
 HGS,"Works in technology, AI, and business services in the United States, Canada, the United Kingdom, Europe, India, and abroad.",Yahoo,2026-10-26
@@ -1579,6 +1593,7 @@ HINDZINC,"Explores for, extracts, and processes minerals in India, rest of Asia,
 HIPOLIN,Makes and sells detergents powder in India.,Yahoo,2026-11-25
 HIRECT,"Designs, develops, manufactures, and markets power semiconductors, power electronic equipment, and railway transportation equipment in India and abroad.",Yahoo,2026-10-26
 HISARMETAL,"Makes and sells cold rolled precision stainless steel strips, stainless steel welded tubes and pipes and more.",Yahoo,2026-11-24
+HISARSP,Makes and sells cotton blended yarns in India and abroad.,Yahoo,2026-12-24
 HITECH,Makes and sells steel in India.,Yahoo,2026-10-26
 HITECHGEAR,"Makes and sells auto components for automobile manufacturers in India, the United States, and abroad.",Yahoo,2026-10-26
 HITKITGLO,Works in the retail of vegetables and fruits.,Yahoo,2026-10-26
@@ -1597,6 +1612,7 @@ HONASA,A digital beauty and personal care company in India and abroad.,Yahoo,202
 HONAUT,Makes and sells industrial process control and automation systems in India and abroad.,Yahoo,2026-11-16
 HONDAPOWER,"Works in the manufacture, marketing, and sale of portable generators, water pumps, general purpose engines, lawn mowers and more.",Yahoo,2026-10-26
 HORIZONIND,"Horizon Industrial Parks Limited engaged in the business of developing, operating, and maintaining industrial and warehousing parks in India.",Yahoo,2026-12-21
+HOTELPOLO,"Develops, owns, operates, and manages a chain of hotels and resorts in India.",Yahoo,2026-12-24
 HOTLSILV,Works in the hotels and restaurants business in India.,Yahoo,2026-12-24
 HOWARHO,"Owns, operates, and manages hotels, palaces, and resorts in India.",Yahoo,2026-12-18
 HPAL,Makes and sells adhesives and sealants in India and abroad.,Yahoo,2026-11-24
@@ -1633,6 +1649,7 @@ IDBI,Provides banking and financial solutions to retail and corporate customers 
 IDEA,"Provides telecommunication services to individuals, communities, and businesses in India.",Yahoo,2026-11-20
 IDEAFORGE,Makes and sells unmanned aerial vehicle systems for security and surveillance applications in India and abroad.,Yahoo,2026-10-26
 IDFCFIRSTB,Provides many banking and financial services in India.,Yahoo,2026-11-16
+IDFSENSEXE,An exchange traded fund launched by IDFC Limited.,Yahoo,2026-12-24
 IDM,Limited does not have significant operations.,Yahoo,2026-11-30
 IECEDU,IEC Education Limited does not have any significant operations.,Yahoo,2026-10-26
 IEX,"Provides automated trading platform for physical delivery of electricity, renewable energy, and certificates.",Yahoo,2026-11-16
@@ -1672,10 +1689,10 @@ INCON,Makes and sells chemical process and agricultural equipment and related sp
 INCRDFIN,"Investment advisory, investment management, and finance arrangement services in India.",Yahoo,2026-12-23
 INCREDIBLE,Makes and sells iron and steel products in India.,Yahoo,2026-11-24
 INDAG,Makes and sells precured tread rubber and allied products in India and abroad.,Yahoo,2026-11-25
-INDAGIV,Provides installation and commissioning services for audiovisual system integration and distributes paint products in India.,Yahoo,2026-11-11
 INDBANK,"Provides merchant banking, stock broking, depository participant, and allied services in India.",Yahoo,2026-10-26
 INDBNK,Ind Bank Housing Limited does not have significant operations.,Yahoo,2026-10-26
 INDCEMCAP,Provides money changing services in India.,Yahoo,2026-10-26
+INDCTST,Works in the ship breaking of old and used ships in India.,Yahoo,2026-11-25
 INDERGR,Provides financial and investment services in India.,Yahoo,2026-12-24
 INDGELA,"Makes and sells chemical products in India, the Far East, Europe, and abroad.",Yahoo,2026-11-25
 INDGN,"A digital-first life sciences commercialization company in India, the United States, Europe, North America, and abroad.",Yahoo,2026-10-26
@@ -1729,9 +1746,11 @@ INDXTRA,"Makes and sells chemicals, pharmaceuticals, and drug intermediates.",Ya
 INFINIUM,"Works in the manufacture and supply of iodine, iodine derivatives, and active pharmaceutical ingredients in India and abroad.",Yahoo,2026-12-22
 INFOBEAN,"Designs, builds, and manages digital applications in the United States, Germany, India, the United Arab Emirates, and abroad.",Yahoo,2026-10-26
 INFOMEDIA,Does not have significant operations.,Yahoo,2026-11-16
+INFORTEC,Provides business process outsourcing services for the securities and financial research industry.,Yahoo,2026-12-18
 INFRA,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 INFRABEES,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 INFRAIETF,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
+INFRONICS,"Infronics Systems Limited, a technology-enabled IT and software development service in India.",Yahoo,2026-10-26
 INFY,"Provides consulting, technology, outsourcing, and digital services worldwide.",Yahoo,2026-10-26
 INGERRAND,Makes and sells industrial air compressors and related services in India.,Yahoo,2026-10-26
 INLCM,Works in the manufacturing and dealing in electronic products and components in India.,Yahoo,2026-12-24
@@ -1754,7 +1773,6 @@ INTEGFD,Works in the trading and processing of many oil seeds in India.,Yahoo,20
 INTEGHIT,"Develops income tax software and services in India, Singapore, and the United States.",Yahoo,2026-10-26
 INTEGRAEN,Makes machineries and components in India and abroad.,Yahoo,2026-11-25
 INTEGRIS,A diversified medical products and laboratory solutions company in India and globally.,Yahoo,2026-12-18
-INTEGSW,Makes and sells electrical switches and other electrical products in India.,Yahoo,2026-11-16
 INTELLECT,"Designs Arena Limited engages in the development, marketing, and sale of integrated banking software systems in India and abroad.",Yahoo,2026-10-26
 INTENTECH,Provides enterprise platform and IP-enabled service organization services in India.,Yahoo,2026-11-24
 INTERARCH,Provides pre-engineered steel construction solutions in India.,Yahoo,2026-10-26
@@ -1786,12 +1804,14 @@ ISFL,A non-banking finance company in India.,Yahoo,2026-10-26
 ISFT,Works in the development and delivery of e-commerce and e-cards through internet platforms in India and abroad.,Yahoo,2026-11-24
 ISGEC,Provides engineering solutions worldwide.,Yahoo,2026-10-26
 ISHANCH,"Makes and sells imports, and deals in chemicals used in dyes and pigments in India.",Yahoo,2026-11-16
+ISHITADR,"Makes and sells active pharma ingredients, fine chemicals, drug intermediates, and excipients in India and abroad.",Yahoo,2026-10-26
 ISLCONSUL,Works in the securities trading business in India.,Yahoo,2026-10-26
 ISTLTD,Makes and sells auto components in India.,Yahoo,2026-12-24
 ISTRNETWK,An internet and retail catalogue company in India.,Yahoo,2026-11-25
 ITADD,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 ITAXIS,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 ITBEES,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
+ITBETA,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 ITC,"Works in the fast-moving consumer goods, paperboards, paper and packaging, and agri businesses in India and abroad.",Yahoo,2026-11-16
 ITCHOTELS,"Owns, operates, and manages hotels and resorts in India and abroad.",Yahoo,2026-10-26
 ITDC,"Works in the travel, tourism, and hospitality industry in India.",Yahoo,2026-10-26
@@ -1803,13 +1823,13 @@ ITL,Makes and sells machines and machine parts in India.,Yahoo,2026-10-26
 IVALUE,An enterprise technology solutions provider in India and abroad.,Yahoo,2026-10-26
 IVC,"A private equity, venture capital, infrastructure and real estate investment firm specializing in seed capital, late venture and more.",Yahoo,2026-11-24
 IVP,Works in the manufacture and distributes chemicals in India.,Yahoo,2026-11-24
-IVZBSEBK10,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 IVZSENSEX,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 IWP,Makes and sells Katha in India.,Yahoo,2026-12-22
 IXIGO,Runs online travel agency platforms in India.,Yahoo,2026-10-26
 IZMO,Works in interactive marketing business in India and abroad.,Yahoo,2026-10-26
 J&KBANK,Provides many banking products and services.,Yahoo,2026-11-26
 JACKSON,Works in the finance and investment businesses in India.,Yahoo,2026-11-25
+JAFINANCE,Works in the financing business in India.,Yahoo,2026-10-26
 JAGAJITIND,Makes and sale of liquor products in India and abroad.,Yahoo,2026-12-24
 JAGANLAM,Makes and sells automotive bulbs and lights in India and abroad.,Yahoo,2026-12-24
 JAGJANANI,Trades many yarns and fabrics in India.,Yahoo,2026-10-26
@@ -1832,6 +1852,7 @@ JARO,Provides student enrolments and program management services in India.,Yahoo
 JASCH,"Makes and sells coated textiles and synthetic leathers in India, North America, South Africa, and Europe.",Yahoo,2026-10-26
 JASH,"Makes and sells in, and sells many engineering products for general engineering, water and wastewater, power plant and more.",Yahoo,2026-10-26
 JATTAINDUS,"Works in the import, purchase, trading, distribution, supply, sale, and export of agricultural products, edible oils, food products and more.",Yahoo,2026-10-26
+JAUSPOL,"Makes and sells polyethylene terephthalate jars, bottles, and caps in India.",Yahoo,2026-10-26
 JAYAGROGN,Makes and sells castor oil and its derivatives in India and abroad.,Yahoo,2026-11-24
 JAYBARMARU,Makes and sells auto components and assembly systems in India.,Yahoo,2026-10-26
 JAYCH,Works in the chemical trading business in India.,Yahoo,2026-12-24
@@ -1863,6 +1884,7 @@ JISLDVREQS,"Makes and sells precision-irrigation systems in India, Europe, North
 JISLJALEQS,"Makes and sells precision-irrigation systems in India, Europe, North America, and abroad.",Yahoo,2026-10-26
 JITFINFRA,Develops urban infrastructure and water infrastructure in India.,Yahoo,2026-10-26
 JJFINCOR,Works in the investment and other financing services in India.,Yahoo,2026-10-26
+JKAGRI,"Develops, produces, processes, and markets seeds in India and abroad.",Yahoo,2026-11-16
 JKCEMENT,Makes and sells cement and its related products in India and abroad.,Yahoo,2026-11-16
 JKIL,Works in the construction business in India.,Yahoo,2026-10-26
 JKIPL,Provides solutions for companies in the construction and mining equipment sector.,Yahoo,2026-12-22
@@ -1920,9 +1942,7 @@ JYOTIRES,Makes and sells synthetic wood adhesives and related products under the
 JYOTISTRUC,"Makes and sells transmission line towers, substation structures, tall antenna towers, and masts in India and abroad.",Yahoo,2026-10-26
 KABRAEXTRU,"Sells, and exports plastic extrusion machineries for the manufacture of pipes and films and more.",Yahoo,2026-10-26
 KABSON,Works in the bottling and sale of liquefied petroleum gas under the KABSONS brand in India.,Yahoo,2026-12-24
-KACHCHH,"Kachchh Minerals Limited extracts and processes many types of silica sand, China clay, and mineral raw materials in India.",Yahoo,2026-10-26
 KACL,Provides turnkey project management and engineering services in India and abroad.,Yahoo,2026-12-24
-KAIRA,"Makes and sells open top sanitary cans, lithographed and plain metal containers, and special containers in India and abroad.",Yahoo,2026-11-16
 KAIZENAGRO,Works in the construction and civil works.,Yahoo,2026-10-26
 KAJARIACER,"Makes and sells ceramic and vitrified wall and floor tiles under the Kajaria, GresBond, and Eternity brands.",Yahoo,2026-11-16
 KAJARIR,Makes and sells pig iron in India.,Yahoo,2026-12-24
@@ -1937,6 +1957,7 @@ KALYANCAP,Works in lending business in India.,Yahoo,2026-10-26
 KALYANI,"Trades heavy commercial vehicles, and three wheelers in India.",Yahoo,2026-10-26
 KALYANIFRG,"Makes and sells forged, machined, and assembled products in India.",Yahoo,2026-10-26
 KALYANKJIL,Works in the manufacture and retail of many gold and precious stone studded jewelry products in India and more.,Yahoo,2026-10-26
+KAMADGIRI,Makes and sells fabrics and ready to wear garments in India.,Yahoo,2026-10-26
 KAMAHOLD,"Works in technical textiles, chemicals and polymers, aluminum foils, and packaging film businesses.",Yahoo,2026-11-16
 KAMANWALA,Works in the real estate development business in India.,Yahoo,2026-12-22
 KAMATHOTEL,Works in the hospitality business in India.,Yahoo,2026-10-26
@@ -1946,6 +1967,7 @@ KAMOPAINTS,Makes and supplies paint products in India.,Yahoo,2026-11-16
 KANANIIND,Makes and sells diamond studded jewellery in India.,Yahoo,2026-10-26
 KANCHI,Makes and sells camphor and allied products in India.,Yahoo,2026-10-26
 KANCOTEA,"Works in the plantation, manufacture, and sale of black tea in India.",Yahoo,2026-12-22
+KANDAGIRI,Trades cotton yarn in India.,Yahoo,2026-10-26
 KANELIND,Does not have significant operations.,Yahoo,2026-10-26
 KANOHAR,"Works in the transformer manufacturing business for industries including power transmission, railways, renewable energy, and power distribution in India.",Yahoo,2026-12-21
 KANORICHEM,Makes and sells Industrial Chemicals in India.,Yahoo,2026-10-26
@@ -1956,10 +1978,12 @@ KANUNGO,Works in the investment business in India.,Yahoo,2026-10-26
 KAPILRAJ,Works in financing and investment activities for corporate sectors in India.,Yahoo,2026-12-24
 KAPSTON,A human capital solutions provider company in India.,Yahoo,2026-10-26
 KARAMTARA,Makes and sells solar mounting structures and tracker components for the solar and transmission sectors.,Yahoo,2026-12-21
+KARANWO,Works in the real estate and civil construction businesses in India.,Yahoo,2026-12-22
 KARMAENG,Generates and sells power from renewable sources in India.,Yahoo,2026-11-24
 KARNAVATI,Provides many financial services.,Yahoo,2026-10-26
 KARURVYSYA,Provides many banking and financial services for personal and corporate customers in India.,Yahoo,2026-12-21
 KATIPATANG,Works in the manufacture and sale beer under the Katti Patang brand.,Yahoo,2026-10-26
+KATRSPG,Makes and sells cotton yarn in India.,Yahoo,2026-12-22
 KAUSHALYA,Works in executing construction contracts relating to infrastructure and real estate developments in India.,Yahoo,2026-10-26
 KAVDEFENCE,"Works in the design, development, and manufacture subsystem products, antennas and RF components, for defence, railroad transport, airports and more.",Yahoo,2026-10-26
 KAYA,Provides skin and hair care solutions through scientific dermatological procedures and products in India.,Yahoo,2026-10-26
@@ -1975,6 +1999,7 @@ KDGREEN,"Works in the manufacture, import, export, and trading of iron and steel
 KEC,"Works in the engineering, procurement, and construction business.",Yahoo,2026-10-26
 KECL,Makes and sells many electrical equipment in India and abroad.,Yahoo,2026-10-26
 KEEPLEARN,Provides technical services to educational institution in India.,Yahoo,2026-10-26
+KEERTHI,"Works in the manufacturing, sale, and distribution of cement in India, Malaysia, and abroad.",Yahoo,2026-12-21
 KEI,Makes and sells wires and cables in India and abroad.,Yahoo,2026-10-26
 KEIL,"Makes and sells asbestos cement pressure pipes, asbestos cement corrugated roofing sheets, and allied products in India.",Yahoo,2026-11-16
 KELENRG,"Makes and sells cartridge explosives, bulk emulsion explosives, mono methyl amine nitrate solutions, expanded perlite products and more.",Yahoo,2026-11-25
@@ -1993,6 +2018,7 @@ KEYFINSERV,"Provides investment banking, corporate and ESOP advisory, and broker
 KFBL,Makes and sells yeast and its derivatives in India.,Yahoo,2026-10-26
 KFINTECH,"A corporate registrar and transfer agency in India, the United States, Canada, and abroad.",Yahoo,2026-10-26
 KGDENIM,"Makes and sells denim, apparel, and home fabrics abroad.",Yahoo,2026-12-24
+KGPETRO,Makes and sells textile products in India and abroad.,Yahoo,2026-12-21
 KHADIM,Retails footwear and accessories in India and abroad.,Yahoo,2026-10-26
 KHAICHEM,"Makes and sells single super phosphate, sulphuric acid, and other chemicals in India.",Yahoo,2026-11-24
 KHAITANLTD,Trades electrical goods in the agriculture and sugar sectors in India.,Yahoo,2026-11-24
@@ -2036,6 +2062,7 @@ KMSUGAR,Works in manufacturing and sells of sugar in India.,Yahoo,2026-11-24
 KNACK,A packaging solutions provider.,Yahoo,2026-12-21
 KNAGRI,"Makes and sells edible oils, animal feed ingredients, and soy value added products in India and abroad.",Yahoo,2026-12-22
 KNRCON,"Works in the construction, engineering, and infrastructure development activities in India.",Yahoo,2026-10-26
+KOBO,Makes and sells active pharmaceutical ingredients based on fermentation technology in India.,Yahoo,2026-12-24
 KOHINOOR,"Makes and sells food products in Asia-Pacific, the Americas, Europe, Africa, and the Middle East.",Yahoo,2026-10-26
 KOKUYOCMLN,"Works in the manufacturing, selling, and trading of scholastic, writing instruments, notebooks, marker pens, inks and more.",Yahoo,2026-10-26
 KOLTEPATIL,A real estate development company in India.,Yahoo,2026-12-21
@@ -2061,6 +2088,7 @@ KREBSBIO,Makes active pharmaceutical ingredients in India.,Yahoo,2026-11-16
 KREONFIN,Works in the retail loan lending business in India.,Yahoo,2026-11-16
 KRETTOSYS,Works in the software development and real estate projects in India.,Yahoo,2026-10-26
 KRIDHANINF,Makes and sells iron and steel and allied materials in India and abroad.,Yahoo,2026-10-26
+KRIFILIND,Mited does not have significant operations.,Yahoo,2026-10-26
 KRISHANA,"Works in the manufacturing, Distribution, sales, and marketing of fertilizers and chemicals under the Annadata and Bharat brands in India.",Yahoo,2026-10-26
 KRISHIVAL,"Works in the processing, selling, and trading of dry fruits and nuts.",Yahoo,2026-11-16
 KRISHNA,Offers engineering solutions in the form of products and services in the area of HVAC steel fabrication and more.,Yahoo,2026-10-26
@@ -2104,7 +2132,6 @@ LAGNAM,Makes and sells cotton yarns in India and abroad.,Yahoo,2026-11-24
 LAHL,Works in the real estate business in India.,Yahoo,2026-10-26
 LAHOTIOV,Works in the export trading of cotton yarns and fabrics.,Yahoo,2026-10-26
 LAKESHORE,Works in the real estate business in India.,Yahoo,2026-10-26
-LAKHOTIA,Makes and sells metallic yarns and textile fabrics in India and abroad.,Yahoo,2026-11-25
 LAKPRE,Makes and sells high tensile fasteners in India.,Yahoo,2026-12-22
 LAKSELEC,Makes and sells control panels and plastic components in India and abroad.,Yahoo,2026-11-16
 LAKSHMIEW,Provides warehouse rental services in India and abroad.,Yahoo,2026-11-25
@@ -2132,6 +2159,7 @@ LAXMIINDIA,"Provides financial products and services to individuals, businesses,
 LCCINFOTEC,An information technology and software training company in India.,Yahoo,2026-10-26
 LCCPROJECT,"An engineering, procurement, and construction company in India.",Yahoo,2026-12-21
 LCL,Makes and sells machinery and equipment for woven plastic packaging and technical textiles value chain in India and abroad.,Yahoo,2026-12-21
+LEADFIN,A non-banking financial company in India.,Yahoo,2026-10-26
 LEAPIND,Provides asset pooling and supply chain solutions in India.,Yahoo,2026-12-21
 LEENEE,"Designs, develops, manufactures, processes, and assembles computer software, hardware, and allied products in India and worldwide.",Yahoo,2026-12-22
 LEHAR,Makes and sells footwear under the LEHAR brand in India and abroad.,Yahoo,2026-11-16
@@ -2141,7 +2169,6 @@ LEMONTREE,"Owns, leases, operates, and franchises hotels in India.",Yahoo,2026-1
 LENSKART,"Works in designing, manufacturing, branding, and retailing of eyewear products in India, Japan, Southeast Asia, the Middle East, and abroad.",Yahoo,2026-10-26
 LESHAIND,"Trades steel, chemicals, and other ancillary products in India.",Yahoo,2026-11-25
 LEXGLOBAL,Works in investment and financing activities in India.,Yahoo,2026-10-26
-LEXORAA,"Trades, imports, and exports gold, silver, diamonds, precious stones, and related jewelry items in India.",Yahoo,2026-10-26
 LEXUS,"Works in the manufacturing, trading, and marketing of vitrified ceramic tiles and wall tiles in the domestic and international market.",Yahoo,2026-12-22
 LFIC,"Invests in equity shares, mutual funds, and other securities in India.",Yahoo,2026-11-24
 LGBBROSLTD,"Makes and sells chains, sprockets, and metal formed parts for automotive and industrial applications in India and abroad.",Yahoo,2026-11-16
@@ -2156,7 +2183,7 @@ LICI,"Provides life insurance products in India, Fiji, Mauritius, and the United
 LICNETFN50,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 LICNETFSEN,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 LICNFNHGP,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
-LIKHAMI,"Provides consultancy, financial, and other allied services in India.",Yahoo,2026-12-01
+LICNMID100,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 LIKHITHA,"Works in laying, erection, testing, and commissioning of oil and gas pipelines in India.",Yahoo,2026-11-24
 LIMECHM,Makes and sells precipitated and coated calcium carbonate in India.,Yahoo,2026-10-26
 LINC,Makes and sells writing instruments and stationeries in India and abroad.,Yahoo,2026-11-24
@@ -2220,6 +2247,7 @@ MAGNUS,Trades iron and steel products in India and abroad.,Yahoo,2026-10-26
 MAHABANK,Provides many banking products and services in India.,Yahoo,2026-11-16
 MAHACOAL,Makes and sells non-coking coal.,Yahoo,2026-12-18
 MAHACORP,"Works in investing, trading, and distributing textile products, commodities, and goods in India.",Yahoo,2026-10-26
+MAHALXSE,Makes and sells cold drawn seamless pipes and tubes in India.,Yahoo,2026-12-18
 MAHANIN,Trades equity shares in India.,Yahoo,2026-11-16
 MAHAPEXLTD,Maha Rashtra Apex Corporation Limited does not have significant operations.,Yahoo,2026-10-26
 MAHASTEEL,Makes and sells steel structures products in India.,Yahoo,2026-11-24
@@ -2232,6 +2260,7 @@ MAHLOG,Provides integrated logistics solutions in India and abroad.,Yahoo,2026-1
 MAHSEAMLES,Makes and sells seamless steel pipes and tubes in India.,Yahoo,2026-11-23
 MAINFRA,Works in the real estate development and construction activities in India.,Yahoo,2026-10-26
 MAITHANALL,Makes and sells ferro alloys.,Yahoo,2026-10-26
+MAITRI,Trades pharmaceutical and medical goods in India.,Yahoo,2026-10-26
 MAJESAUT,Provides facility management and rental services in India.,Yahoo,2026-11-24
 MAKEINDIA,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 MAKERSL,Makes and sells formulations in India.,Yahoo,2026-10-26
@@ -2292,7 +2321,6 @@ MAXHEIGHTS,Works in real estate development and financing activities in India.,Y
 MAXIMUS,Trades oils and chemicals in India and abroad.,Yahoo,2026-11-25
 MAXIND,Provides services related to senior living communities in India.,Yahoo,2026-10-26
 MAYUR,"Works in the manufacture and export of leather shoe uppers, footwear, and other leather products in India.",Yahoo,2026-10-26
-MAYURFL,Makes and sells mineral powders and other ancillary mineral products in India.,Yahoo,2026-10-26
 MAYURUNIQ,"Makes and sells coated textile fabrics in India, the United States, South Africa, and abroad.",Yahoo,2026-11-23
 MAZDA,Makes and sells engineering goods in India and abroad.,Yahoo,2026-11-23
 MAZDOCK,"Works in the building and repairing of ships, submarines, vessels, and related engineering products in India and abroad.",Yahoo,2026-11-16
@@ -2304,7 +2332,6 @@ MCCHRLS-B,Works in the generation of electricity through wind turbine generators
 MCL,Makes and sells copper wires and cables in India.,Yahoo,2026-12-22
 MCLEODRUSS,"Works in the cultivation and production, and sale of tea in India, the United Kingdom, and Europe.",Yahoo,2026-11-24
 MCLOUD,Provides IT solutions in India.,Yahoo,2026-10-26
-MCLTD,Sells and distributes mobile phones and accessories in India.,Yahoo,2026-10-26
 MCX,Provides a platform to facilitate online trading of commodity derivatives in India.,Yahoo,2026-11-03
 MDRNSTL,Works in the steel manufacturing business in India.,Yahoo,2026-10-26
 MEAPL,Works in the construction and development of infrastructure projects in India.,Yahoo,2026-10-26
@@ -2324,7 +2351,7 @@ MEGAMONT,Works in import-export and trading services.,Yahoo,2026-10-26
 MEGASTAR,Works in the bulk food processing and producing a range of wholesome wheat flour products in India.,Yahoo,2026-10-26
 MEGRISOFT,Provides digital solutions and web-based products in India and abroad.,Yahoo,2026-10-26
 MEHAI,"Works in trading, dealing, installation, commission, maintaining and repairing all kinds of electrical and electronic goods.",Yahoo,2026-10-26
-MEHSECU,Works in share and securities broking and intermediation services in India.,Yahoo,2026-11-04
+MEHIF,Works in capital market investment and consulting business in India.,Yahoo,2026-11-25
 MEHTAHITEC,"Makes CNC, laser, and digital printing machines.",Yahoo,2026-12-22
 MEIL,"Works in the manufacture and trade of electrical transformers, cold rolled grain oriented electrical steel, electrical accessories and more.",Yahoo,2026-11-16
 MELSTAR,Nologies Limited does not have significant operations.,Yahoo,2026-11-04
@@ -2369,7 +2396,6 @@ MIDSELIETF,"A fund, such as an ETF, that trades on the stock exchange.",Industry
 MIDSMALL,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 MIDWESTLTD,"Works in the exploration, exploitation, manufacturing, processing, and selling of dressed granite blocks and slabs in India and abroad.",Yahoo,2026-11-23
 MIHIKA,Works in the trading and distribution of commodities and fabrics in India.,Yahoo,2026-10-26
-MIHIKAPP,Works in the trading and distribution of commodities and fabrics in India.,Yahoo,2026-12-21
 MIIL,Works in the real estate development business in India.,Yahoo,2026-10-26
 MIL,Trades pharmaceutical products.,Yahoo,2026-10-26
 MILEGEARS,Makes and supplies precision transmission components in India and abroad.,Yahoo,2026-12-22
@@ -2414,6 +2440,7 @@ MODIRUBBER,"Makes and sells automobile tyres, tubes, and flaps in India.",Yahoo,
 MODIS,Works in the real estate business in India.,Yahoo,2026-10-26
 MODISONLTD,"Makes and sells electrical contacts for low, medium, and high voltage switchgear industries in India and abroad.",Yahoo,2026-10-26
 MODMA,"Makes accessories and hardware for transmission lines, distribution lines, aerial optical fiber cables, aerial bunched cables and more.",Yahoo,2026-12-24
+MODRNSH,Provides stockbroking services in India.,Yahoo,2026-11-16
 MODTHREAD,Makes and sells wool and blended worsted yarn products in India.,Yahoo,2026-11-24
 MODULEX,"Works in production, building, supplying, fabricating, and manufacturing of modular steel buildings.",Yahoo,2026-10-26
 MOHEALTH,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
@@ -2472,7 +2499,6 @@ MROTEK,"Works in the manufacture, supply, and distribution of access and network
 MRPL,Works in refining of crude oil in India and abroad.,Yahoo,2026-10-26
 MRUTR,Works in trading business in India.,Yahoo,2026-10-26
 MSCI360,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
-MSCIADD,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 MSCTC,Makes and sells agricultural products in India.,Yahoo,2026-10-26
 MSL,"Makes, processes, and markets hybrid and GM seeds in India.",Yahoo,2026-10-26
 MSLGLOBAL,Works in investment activities in India.,Yahoo,2026-10-26
@@ -2518,16 +2544,15 @@ NAHARINDUS,Works in the textile and sugar business in India.,Yahoo,2026-11-24
 NAHARPOLY,Makes and sells biaxially oriented polypropylene films used in flexible packaging in India and abroad.,Yahoo,2026-10-26
 NAHARSPING,Makes and sells yarns and garments in India.,Yahoo,2026-11-16
 NAKSH,Works in the manufacturing and distribution of jewelry products in India.,Yahoo,2026-10-26
+NAM,Provides securities trading and brokerage services in India.,Yahoo,2026-10-26
 NAM-INDIA,A publicly owned investment manager.,Yahoo,2026-10-26
 NAPEROL,Works in investment and leasing businesses in India and abroad.,Yahoo,2026-11-25
 NAPL,"Makes, supplies, and exports a range of spice oils, oleoresins, natural food colors, and herbal products in India.",Yahoo,2026-12-24
 NARMADA,Makes and sells cotton seeds and cattle feeds in India.,Yahoo,2026-10-26
 NARMP,Provides drip irrigation systems services.,Yahoo,2026-10-26
-NARPROP,Works in the property development and civil construction activities in India.,Yahoo,2026-11-25
 NATCAPSUQ,Makes and sells hard gelatin and cellulose capsule shells in India and abroad.,Yahoo,2026-12-22
 NATCOPHARM,"Works in the research and development, manufacturing, and marketing of finished dosage formulations, active pharmaceutical ingredients, and intermediates.",Yahoo,2026-11-13
 NATFIT,"Makes and sells SG iron grooved and screwed pipe fittings, stainless pipe fittings and more.",Yahoo,2026-11-16
-NATGENI,Makes and sells steel products in India.,Yahoo,2026-12-18
 NATHBIOGEN,"Works in the production, processing, and marketing of hybrid and GM seeds in India and abroad.",Yahoo,2026-11-24
 NATHIND,Makes and sells industrial and specialty papers and industrial chemicals in India.,Yahoo,2026-11-25
 NATHUEC,Provides management consultancy services in India.,Yahoo,2026-10-26
@@ -2535,7 +2560,6 @@ NATIONALUM,Makes and sells alumina and aluminum products in India and abroad.,Ya
 NATIONSTD,Works in real estate development in India.,Yahoo,2026-11-16
 NATPLAS,Makes and sells moulded plastic furniture and allied products under the NATIONAL brand name in India.,Yahoo,2026-10-26
 NATPLASTI,Makes and supplies injection moulded plastic products in India.,Yahoo,2026-10-26
-NATPLY,"Makes and sells plywood, laminates, and other allied products in India.",Yahoo,2026-12-24
 NATRAJPR,Makes and sells oil seeds and refining of soya crude oil for edible use in India.,Yahoo,2026-10-26
 NATURAL,"Trades agricultural produce, chemicals, and natural extracts in India.",Yahoo,2026-10-26
 NAUKRI,"An online classifieds company in the areas of recruitment, matrimony, real estate, and education and related services.",Yahoo,2026-11-16
@@ -2560,12 +2584,11 @@ NDTV,"A news television and digital journalism company in India, the United Stat
 NEAGI,Makes and sells tea in India and abroad.,Yahoo,2026-10-26
 NECCLTD,"Provides logistics and transportation services in India, Nepal, Bhutan, Tibet, and Bangladesh.",Yahoo,2026-11-16
 NECLIFE,Makes and sells pharmaceutical products in India and abroad.,Yahoo,2026-10-26
-NEELKANTH,Trades agriculture and allied sector activities in India.,Yahoo,2026-10-26
+NEELKAN,"Makes and sells granite slabs and tiles, and mineral products in India.",Yahoo,2026-10-26
 NEIL,A non-banking finance company in India.,Yahoo,2026-10-26
 NELCAST,Makes and sells ductile and grey iron castings in India and abroad.,Yahoo,2026-11-16
 NELCO,Provides satellite communication connectivity systems and solutions.,Yahoo,2026-11-23
 NEOGEN,Makes and sells specialty chemicals in India.,Yahoo,2026-10-26
-NEOINFRA,Works in the real estate development and construction business in India.,Yahoo,2026-11-25
 NEPHROPLUS,Provides dialysis healthcare services through a chain of kidney care clinics and dialysis centers.,Yahoo,2026-10-26
 NESCO,Builds an IT park in India and abroad.,Yahoo,2026-11-16
 NESTLEIND,Makes and sells food products in India and abroad.,Yahoo,2026-10-26
@@ -2584,13 +2607,13 @@ NEWTRAC,TED does not have significant operations.,Yahoo,2026-10-26
 NEXOME,"Sells Limited engages in the merchant banking, and trading in government securities and shares in India.",Yahoo,2026-11-25
 NEXT30ADD,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 NEXT50,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
-NEXT50ADD,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 NEXT50BETA,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 NEXT50IETF,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 NEXTMEDIA,Does not have significant operations.,Yahoo,2026-10-26
 NEXUSSURGL,Trades medical supplies in India.,Yahoo,2026-10-26
 NFL,"Makes and sells neem coated urea, bio-fertilizers, and other allied Industrial products in India.",Yahoo,2026-11-23
 NGIL,"Works in manufacturing, processing, selling, distribution, and trading of tutti frutti, cotton bales, and other agricultural commodities in India.",Yahoo,2026-10-26
+NGIND,Provides many healthcare services in India.,Yahoo,2026-12-24
 NGLFINE,"Develops and manufactures veterinary APIs, human APIs, intermediates, and finished dosage forms.",Yahoo,2026-11-24
 NH,"Provides medical and healthcare services in India, the United Kingdom, and the Cayman Islands.",Yahoo,2026-11-16
 NHCFOODS,Provides whole and ground spices products in India and abroad.,Yahoo,2026-11-25
@@ -2602,6 +2625,7 @@ NICCOPAR,Works in the operation of theme-based entertainment businesses in India
 NIDHGRN,"Makes and sells granite and marble slabs, tiles, and sandstone and limestone products in India.",Yahoo,2026-12-24
 NIF100BEES,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 NIF100IETF,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
+NIF500BETA,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 NIFTY1,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 NIFTYADD,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 NIFTYBEES,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
@@ -2616,7 +2640,7 @@ NIHARINF,Works in the software and e-commerce businesses in India.,Yahoo,2026-10
 NIITLTD,"Works in providing learning and knowledge solutions to individuals, enterprises, and many institutions in India and abroad.",Yahoo,2026-11-16
 NIITMTS,"Provides managed training services in India, the United States, Europe, and abroad.",Yahoo,2026-10-26
 NIKHILAD,Makes and sells polymer emulsions and adhesives in India.,Yahoo,2026-12-24
-NIKKIGL,Provides many debt products to corporates and individuals in India.,Yahoo,2026-10-26
+NILACHAL,Provides refractory products in India.,Yahoo,2026-10-26
 NILAINFRA,Builds and develops infrastructure and real estate projects in India.,Yahoo,2026-11-16
 NILASPACES,Works in real estate development activities.,Yahoo,2026-11-16
 NILE,Makes and sells pure lead for battery consumption in India and abroad.,Yahoo,2026-10-26
@@ -2629,6 +2653,7 @@ NIRAJISPAT,Makes and sells polyester buttons in two or four thread holes in Indi
 NIRAVCOM,"Makes and sells aluminum grills, doors, and windows in India.",Yahoo,2026-10-26
 NIRLON,Works in the development and management of an industrial/information technology park.,Yahoo,2026-11-16
 NITCO,Works in the tiles and marble business in India and abroad.,Yahoo,2026-10-26
+NITINCAST,Makes and sells alloy steel castings in India and abroad.,Yahoo,2026-11-16
 NITINSPIN,"Makes and sells cotton and blended yarns, knitted fabrics, and finished woven fabrics in India and abroad.",Yahoo,2026-11-16
 NITIRAJ,"Makes and sells many electronic weighing scales, currency counting machines, and taxi fare meters for industrial and domestic sectors.",Yahoo,2026-11-24
 NITTAGELA,"Makes and sells ossein, gelatin, and collagen peptide in India and abroad.",Yahoo,2026-11-16
@@ -2682,8 +2707,6 @@ OBCL,Provides transportation and logistics services in India.,Yahoo,2026-11-16
 OBEROIRLTY,Works in real estate development business in India.,Yahoo,2026-11-23
 OCCLLTD,Makes and sells insoluble sulphur in India.,Yahoo,2026-10-26
 OCEANIC,"Works in the production, processing, and sale of dehydrated vegetables and herbs in India and abroad.",Yahoo,2026-10-26
-OCTAL,Works in the loan financing and trading in shares and securities activities in India.,Yahoo,2026-10-28
-OCTAVE,Works in the television broadcasting and content syndication business in India.,Yahoo,2026-10-26
 ODIGMA,A digital marketing agency and domain registry service provider in India.,Yahoo,2026-10-26
 ODYCORP,Works in trading activities in India.,Yahoo,2026-10-26
 ODYSSEY,"Works in developing software focusing on public key infrastructure, cryptography, and other related services in India.",Yahoo,2026-11-25
@@ -2726,6 +2749,7 @@ OPTIFIN,Works in the financing and investment activities in India.,Yahoo,2026-12
 ORBTEXP,Makes and sells novelty fabrics in India and abroad.,Yahoo,2026-11-16
 ORCHASP,"Provides computer programming, consultancy, and related services in India.",Yahoo,2026-11-24
 ORCHPHARMA,"Works in the development, manufacture, and marketing of active pharmaceutical ingredients, bulk actives, finished dosage formulations, and nutraceuticals in India.",Yahoo,2026-11-23
+ORGCOAT,Makes and sells printing inks and allied products in India and abroad.,Yahoo,2026-11-25
 ORIBEVER,Works in the beverages business in India.,Yahoo,2026-10-26
 ORICONENT,Works in trading and real estate businesses in India and abroad.,Yahoo,2026-10-26
 ORIENTALTL,Works in importing and processing of natural stones in India.,Yahoo,2026-10-26
@@ -2751,6 +2775,7 @@ OSWALAGRO,Works in the development and trading of real estate properties in Indi
 OSWALGREEN,Develops real estate projects in India.,Yahoo,2026-10-26
 OSWALPUMPS,Makes and sells solar pumps in India and abroad.,Yahoo,2026-10-26
 OSWALSEEDS,"Makes, processes, and sells many agricultural seeds in India.",Yahoo,2026-10-26
+OSWAYRN,Makes and sells knitted clothes in India.,Yahoo,2026-11-16
 OVOBELE,Makes and sells egg powder and other egg related products in India.,Yahoo,2026-10-26
 OXFORDIN,"Oxford Industries Limited supplies cotton, cotton blended, linen, linen blended, polyester cotton, and polyester viscose shirting fabrics to apparel manufacturers.",Yahoo,2026-10-26
 OXYGENTAPH,"Makes and sells pharmaceutical, medical, and veterinary preparations in India and abroad.",Yahoo,2026-10-26
@@ -2777,6 +2802,7 @@ PANCHMAHQ,"Makes and sells stainless steel long products in the form of wire rod
 PANCHSHEEL,Works in the manufacture and trade of bulk drugs and intermediates in India and abroad.,Yahoo,2026-12-24
 PANCM,Makes and sells cement in India.,Yahoo,2026-12-24
 PANELEC,Makes and sells BOPP films and capacitors.,Yahoo,2026-10-26
+PANIDPR,Works in trading activities in India.,Yahoo,2026-11-13
 PANINDIAC,"Invests in, buys, sells, transfers, hypothecates, deals in, and disposes shares, stocks, debentures, debenture stocks and more.",Yahoo,2026-12-24
 PANJON,Works in the manufacture and trade of consumer and pharmaceutical products in India.,Yahoo,2026-10-26
 PANKAJPO,Makes and sells polymer products in India.,Yahoo,2026-11-25
@@ -2787,6 +2813,7 @@ PAR,"Develops, manufactures, and sells active pharmaceutical ingredients and fin
 PARACABLES,Makes and sells wires and cables in India.,Yahoo,2026-11-16
 PARADEEP,Makes and sells urea and complex fertilizers in India.,Yahoo,2026-11-16
 PARAGMILK,Makes and sells milk and milk products in India and abroad.,Yahoo,2026-10-26
+PARAGONF,Works in loans against hypothecation of vehicles in India.,Yahoo,2026-11-25
 PARAS,"Designs, develops, manufactures, and tests defense and space engineering products and solutions in India and abroad.",Yahoo,2026-11-16
 PARASHLTH,Provides tertiary and quaternary healthcare services.,Yahoo,2026-12-22
 PARASPETRO,Paras Petrofils Limited does not have significant operations.,Yahoo,2026-10-26
@@ -2796,10 +2823,8 @@ PARKHOSPS,Runs a network of hospitals.,Yahoo,2026-10-26
 PARKHOTELS,"Owns, operates, and manages hotels in India.",Yahoo,2026-10-26
 PARLEIND,Works in the infrastructure and real estate businesses.,Yahoo,2026-10-26
 PARMCOS-B,Makes and sells cosmetic products for women in India.,Yahoo,2026-11-25
-PARMSILK,Makes and sells woven fabrics in India.,Yahoo,2026-10-26
 PARNAXLAB,Works in the manufacture and export of pharmaceutical formulations in India and abroad.,Yahoo,2026-12-22
 PARSHVA,"Works in the sales and trade of gold and diamond jewelry, and cut and polished diamonds in India.",Yahoo,2026-10-26
-PARSHWANA,Works in the construction and development of housing projects in India.,Yahoo,2026-10-29
 PARSVNATH,Works in the real estate development business in India.,Yahoo,2026-12-22
 PARVATI,Makes and sells sugar and its by-products in India.,Yahoo,2026-12-24
 PASARI,Pasari Spinning Mills Limited does not have any significant operations.,Yahoo,2026-11-25
@@ -2812,7 +2837,6 @@ PATANJALI,Works in the processing of oil seeds and refining crude oil for edible
 PATELENG,Provides infrastructure and construction services in India and abroad.,Yahoo,2026-11-23
 PATELRMART,Runs a chain of retail supermarkets in India and abroad.,Yahoo,2026-11-23
 PATELSAI,"Makes and sells heat exchangers, pressure vessels, and air-conditioning and refrigeration equipment.",Yahoo,2026-11-16
-PATIDAR,Works in the real estate business in India.,Yahoo,2026-11-27
 PATINTLOG,Provides logistics services in India.,Yahoo,2026-11-24
 PATSPINLTD,Makes and sells cotton yarns in India.,Yahoo,2026-10-26
 PAUSHAKLTD,Makes and sells specialty chemicals and intermediates in India and abroad.,Yahoo,2026-12-21
@@ -2830,7 +2854,6 @@ PEARLPOLY,"Makes and sells PET bottles, jars, and containers to consumers and in
 PEIL,"Works in construction, housing development, and energy businesses in India.",Yahoo,2026-10-26
 PENIND,An engineering company in India and abroad.,Yahoo,2026-11-23
 PENINLAND,Works in the real estate development business in India.,Yahoo,2026-10-26
-PERFEPA,Makes and sells corrugated packaging in India.,Yahoo,2026-11-26
 PERMAGN,"Makes and sells cast alloy permanent magnets, parts, and accessories of electricity and electric vehicle worldwide.",Yahoo,2026-11-16
 PERNIASPOP,"A fashion house, acquiring and managing designer brands and running an omni-channel platform for premium fashion retail.",Yahoo,2026-12-21
 PERSISTENT,"Provides software products, services, and technology solutions in India, North America, and abroad.",Yahoo,2026-10-26
@@ -2855,6 +2878,7 @@ PHOSPHATE,Works in the engages in manufacturing and trading of farm inputs in In
 PHOTON,"Works in the software services, information technology, and information technology enabled services in India.",Yahoo,2026-12-24
 PHOTOQUP,Trades digital studio flashlights and photographic accessories in India.,Yahoo,2026-12-24
 PHRMASI,Makes and sells oral contraceptive pills in India.,Yahoo,2026-10-26
+PHYTO,Makes and sells pesticides for the agriculture sector in India.,Yahoo,2026-10-26
 PICCADIL,Makes and sells alcoholic beverages in India and abroad.,Yahoo,2026-11-30
 PICCASUG,Tries Ltd is in the sugar mills and distillery business.,Screener About,2026-10-26
 PICTUREHS,"Works in movie production and financing, and related activities in India.",Yahoo,2026-10-26
@@ -2888,6 +2912,7 @@ PODDARMENT,Makes and sells color and additive masterbatches for dope dyeing of m
 POEL,"Makes and sells many metals, chemicals, and its oxides in India and abroad.",Yahoo,2026-12-22
 POKARNA,"Works in the quarrying, manufacturing, processing, and selling of granites in India, China, the United States, and abroad.",Yahoo,2026-10-26
 POLICYBZR,Runs an online marketplace for insurance and lending products in India and the United Arab Emirates.,Yahoo,2026-11-16
+POLSON,Makes and sells synthetic organic tanning substances in India and abroad.,Yahoo,2026-12-18
 POLYCAB,Makes and sells wires and cables under the POLYCAB brand in India and abroad.,Yahoo,2026-11-23
 POLYCHEM,"Makes and sells polymers and co-polymers in India, the United Kingdom, the United States, the Netherlands, Germany, Japan, and Hungary.",Yahoo,2026-11-25
 POLYCHMP,Works in the manufacturing and export of many range of plastic processing machines in India and abroad.,Yahoo,2026-11-25
@@ -2939,8 +2964,6 @@ PREMSYN,Trades cotton and cotton yarn in India.,Yahoo,2026-12-24
 PRERINFRA,Works in the real estate business in India.,Yahoo,2026-11-25
 PRESTIGE,Works in the real estate development and related activities in India.,Yahoo,2026-11-18
 PRICOLLTD,Makes and sells instrument clusters and other allied automobile components to original equipment manufacturers and replacement markets.,Yahoo,2026-11-16
-PRIMAGR,Makes and sells compounded animal feed products in India.,Yahoo,2026-12-24
-PRIMAIN,"Makes and sells solvent extraction, edible oil refining, and cattle feed in India.",Yahoo,2026-12-22
 PRIMAINNO,Provides plastic and safety solutions for many industries in India.,Yahoo,2026-12-24
 PRIMAPLA,Makes and sells plastic products in India and abroad.,Yahoo,2026-10-26
 PRIMEFRESH,"Works in sourcing, handling, sorting, grading, warehousing, ripening, storage, packaging, and distribution of fruits and vegetables in India.",Yahoo,2026-11-25
@@ -3031,14 +3054,15 @@ RAJKSYN,Works in the textile processing business in India.,Yahoo,2026-10-26
 RAJMET,Makes and sells copper continuous casting rods and wires in India.,Yahoo,2026-12-22
 RAJNISH,Makes and sells many ayurvedic medicinal products for personal sexual wellness in India.,Yahoo,2026-10-26
 RAJOOENG,Makes and sells plastic processing machineries and post extrusion equipment in India and abroad.,Yahoo,2026-11-16
-RAJPACK,Makes and sells multilayer co-extruded plastic film and flexible packaging material in India.,Yahoo,2026-11-25
 RAJPALAYAM,Makes and sells cotton yarn and fabrics in India.,Yahoo,2026-11-24
+RAJPUTANA,"Works in the purchase, sale, and exchange of pre-owned luxury cars and related activities in India.",Yahoo,2026-12-24
 RAJRATAN,"Makes and sells tyre bead wires in India, Thailand, the United States, and abroad.",Yahoo,2026-11-16
 RAJRILTD,"Works in the manufacture and trade of polyester chips, and polyester and processed yarns in India.",Yahoo,2026-11-16
 RAJSEC,Works in investment and securities trading business in India.,Yahoo,2026-10-26
 RAJSREESUG,"Works in the sugar, distillery, power, and biotechnology businesses in India.",Yahoo,2026-11-24
 RAJTUBE,"Makes and sells in, and sells steel tubes and pipes in India.",Yahoo,2026-10-26
 RAJTV,A television satellite broadcaster in India.,Yahoo,2026-10-26
+RAJVI,Provides transportation and logistics services.,Yahoo,2026-10-26
 RALEGRA,Makes and sells granite slabs and tiles in India.,Yahoo,2026-12-24
 RALLIS,Makes and sells agri input products in India and abroad.,Yahoo,2026-11-16
 RAMANEWS,Makes and sells packaged water bottles in India.,Yahoo,2026-11-24
@@ -3056,10 +3080,11 @@ RAMKY,"Provides integrated construction, infrastructure development, and managem
 RAMRAT,Makes and sells winding wires in India and abroad.,Yahoo,2026-10-26
 RAMSONS,Works in the real estate business in India.,Yahoo,2026-10-26
 RANASUG,"Makes sugar, ethanol, and co-generation of power in India.",Yahoo,2026-11-24
+RANDER,Works in the financing and securities trading businesses in India.,Yahoo,2026-10-26
 RANEHOLDIN,Makes and sells automotive components for the transportation industry in India and abroad.,Yahoo,2026-10-26
+RANJITSE,A non-deposit taking non-banking financial company in India.,Yahoo,2026-12-18
 RAP,"Works in ownership, development, management, and leasing of real estate assets in India.",Yahoo,2026-10-26
 RAPICUT,Makes and sells tungsten carbide products in India and abroad.,Yahoo,2026-11-25
-RAPIDIN,Provides mortgage loans and advances in India.,Yahoo,2026-10-26
 RASANDIK,"Makes and sells sheet metal components, muffler assemblies, fuel tanks, tools and dies for motor vehicles, and spare parts.",Yahoo,2026-10-26
 RASIELEC,Makes and sells welding electrodes and consumables under the RASI brand in India.,Yahoo,2026-12-24
 RASRESOR,Owns and operates a hotel and resort in India.,Yahoo,2026-11-26
@@ -3078,8 +3103,8 @@ RAYMONDREL,Works in the development and sale of housing projects in India.,Yahoo
 RBA,Runs quick service restaurant chains in India and Indonesia.,Yahoo,2026-11-16
 RBLBANK,A scheduled commercial bank in India.,Yahoo,2026-11-23
 RBZJEWEL,Makes and sells jewelries and other accessories in India.,Yahoo,2026-11-23
+RCCL,Rajasthan Cylinders and Containers Limited does not have significant operations.,Yahoo,2026-10-26
 RCF,Makes and sells fertilizers and industrial chemicals in India.,Yahoo,2026-10-26
-RCL,Trades fabrics and fabrication materials in India.,Yahoo,2026-10-26
 RCOM,Provides wireline and wireless telecom services to the business and government segments.,Yahoo,2026-10-26
 RDBIPL,A real estate company in India.,Yahoo,2026-11-25
 RDBRL,Makes and sells polymer-based woven bags and flexible intermediate bulk container jumbo bags in India.,Yahoo,2026-10-26
@@ -3101,6 +3126,7 @@ RELIABLE,"Provides customized services to banking, financial services, and other
 RELIABVEN,Works in the hotel and resort business in India.,Yahoo,2026-12-24
 RELIANCE,"Works in hydrocarbon exploration and production, petroleum refining and marketing, petrochemicals, advanced materials and composites, renewable, financial services and more.",Yahoo,2026-11-16
 RELICAB,"Makes and sells PVC compounds, and wires and cables under the Relicab brand in India.",Yahoo,2026-12-24
+RELICTEC,"Works in trading, marketing, distribution, and dealing pharmaceuticals, nutraceuticals, wellness, healthcare, chemicals, and allied products.",Yahoo,2026-11-25
 RELIGARE,Provides many financial services in India.,Yahoo,2026-10-26
 RELINFRA,"Generates, transmits, and distributes electrical power to residential, industrial, commercial, and other consumers in India.",Yahoo,2026-11-23
 RELTD,Sells solar pumps and setting up of solar generation power plants in India.,Yahoo,2026-11-16
@@ -3142,7 +3168,6 @@ RISHITECH,Makes and sells plastic woven sacks and shade nets in India and abroad
 RITCO,Provides logistics services in India.,Yahoo,2026-11-24
 RITES,"An engineering consultancy company in the field of railways, highways, airports, ports, ropeways, urban transport, and inland waterways.",Yahoo,2026-11-16
 RITESHIN,Makes and sells stearic acids and other non-edible oils for rubber and PVC industries in India.,Yahoo,2026-10-26
-RKDAGRRTL,"Works in the retail and wholesale trade of printing and stationery, and bags products in India.",Yahoo,2026-10-26
 RKDL,Makes and sellsdian made foreign liquors in India.,Yahoo,2026-11-24
 RKEC,Works in the civil and defense construction business in India.,Yahoo,2026-12-22
 RKFORGE,"Makes and sells forged components for automobiles, railway wagons and coaches, and engineering parts in India and abroad.",Yahoo,2026-10-26
@@ -3180,7 +3205,6 @@ RRETAIL,Works in the retail businesses in India.,Yahoo,2026-10-26
 RRFIN,Provides financial services in India.,Yahoo,2026-10-26
 RRIL,Makes and sells textile products in India.,Yahoo,2026-10-26
 RRKABEL,"Makes and sells wires and cables, and fast-moving electrical goods under the RR Signature brand name in India and abroad.",Yahoo,2026-11-16
-RRMETAL,"Makes and sells steel pipes, and doors and windows in India.",Yahoo,2026-12-24
 RSCINT,Works in the trading and agency business of synthetic fabrics in India.,Yahoo,2026-10-26
 RSDFIN,A non-banking finance company in India.,Yahoo,2026-12-22
 RSL,Makes and sells long and flat stainless-steel products under the RSL brand name in India and abroad.,Yahoo,2026-11-16
@@ -3213,6 +3237,7 @@ SACHEMT,"Makes and sells aluminum, stainless, and mild steel houseware kitchenwa
 SADBHAV,"Works in the engineering, procurement, construction, and infrastructure development projects business in India.",Yahoo,2026-10-26
 SADBHIN,"Works in the development, construction, operation, and maintenance of infrastructure projects in India.",Yahoo,2026-10-26
 SADHNANIQ,Makes and sells chemical intermediates and organic and performance chemicals in India and abroad.,Yahoo,2026-11-16
+SAENTER,Trades many earthing and lightning protection systems in India.,Yahoo,2026-11-23
 SAFARI,"Works in the design, manufacturing, trading, and marketing of luggage, backpacks and travel accessories in India.",Yahoo,2026-11-16
 SAFFRON,Works in real estate development business in India.,Yahoo,2026-10-26
 SAGARDEEP,Makes and sells copper metal items in India.,Yahoo,2026-12-22
@@ -3239,7 +3264,6 @@ SALAUTO,Makes and sells automobile components in India.,Yahoo,2026-12-24
 SALEM,Salem Erode Investments Limited was incorporated in 1931.,Yahoo,2026-10-26
 SALONA,"Makes and sells cotton yarn, knitted fabrics, and garments in India and abroad.",Yahoo,2026-11-24
 SALORAINTL,"Works in the manufacture, distribution, and marketing of consumer electronics under Salora brand in India and abroad.",Yahoo,2026-11-26
-SALSAIN,An investment company in India.,Yahoo,2026-10-26
 SALSTEEL,Makes and sells ferro alloys and sponge iron in India.,Yahoo,2026-10-26
 SALZERELEC,"Makes and supplies CAM operated rotary switches, selector switches, wiring ducts, voltmeter switches, copper wires and cables, and allied products.",Yahoo,2026-11-23
 SAMBANDAM,Makes and sells yarn and related products in India and abroad.,Yahoo,2026-12-22
@@ -3258,7 +3282,6 @@ SAMTELIN,Trades electrical and electronic goods.,Yahoo,2026-10-26
 SAMTEX,Makes and sells ready-made garments in India.,Yahoo,2026-10-26
 SAMYAKINT,"Trades many petroleum products, aluminum caps, and other commodities in India.",Yahoo,2026-10-26
 SANATHAN,Makes and sells yarn in India and abroad.,Yahoo,2026-11-16
-SANBLUE,Works in the trading business in India.,Yahoo,2026-11-27
 SANCTRN,Provides logistics services across multimodal transport operators and container freight station operations in India.,Yahoo,2026-12-18
 SANDESH,"Works in the editing, printing, and publishing of newspapers and periodicals in India.",Yahoo,2026-10-26
 SANDHAR,Works in the manufacturing and assembling of automotive components for the automotive industry in India and abroad.,Yahoo,2026-10-26
@@ -3271,6 +3294,7 @@ SANINFRA,Trades petroleum in India.,Yahoo,2026-12-24
 SANJIVIN,A pharmaceutical company in India.,Yahoo,2026-11-26
 SANOFI,"Makes and sells drugs and pharmaceutical products in India, Singapore and abroad.",Yahoo,2026-11-16
 SANOFICONR,A fast-moving consumer healthcare company in India.,Yahoo,2026-11-16
+SANPA,Makes paper in India.,Yahoo,2026-12-21
 SANSERA,"Makes and sells precision engineered components in India, Europe, the United States, and abroad.",Yahoo,2026-11-16
 SANSTAR,Makes and sells plant-based specialty products and ingredient solutions in India and abroad.,Yahoo,2026-10-26
 SANTETX,Makes and sells industrial fabrics in India and abroad.,Yahoo,2026-10-26
@@ -3337,7 +3361,6 @@ SDL,"Works in the food, agriculture, and life science businesses in India.",Yaho
 SEAMECLTD,Provides offshore diving support vessel services in India and abroad.,Yahoo,2026-11-16
 SEASONST,"Makes and sells in, and exports furnishing fabrics in India.",Yahoo,2026-12-18
 SEATV,A media and entertainment company in India.,Yahoo,2026-10-26
-SECLEDBETA,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 SECMARK,"Provides consulting, technology, and outsourcing services to financial market participants in the areas of compliance, operations, software development and more.",Yahoo,2026-10-26
 SECURKLOUD,Provides information and technology services in India and the United States.,Yahoo,2026-11-24
 SEDEMAC,Provides electronic control units to original equipment manufacturers in the mobility and industrial markets.,Yahoo,2026-11-16
@@ -3345,6 +3368,7 @@ SEIL,Provides educational services in India.,Yahoo,2026-10-26
 SEJALLTD,Makes and sells value added glass in India and abroad.,Yahoo,2026-11-23
 SEKURITIND,Makes and sells laminated and tempered automotive glass in India.,Yahoo,2026-11-16
 SEL,Works in the real estate development business in India.,Yahoo,2026-12-24
+SELECTIPO,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 SELECTRIC,"Designs, manufactures, and supplies standard and customized enclosure systems in India, Sri Lanka, Bangladesh, Nepal, Europe, Pacific, and North America.",Yahoo,2026-12-24
 SEMAC,"Provides integrated design, engineering, procurement, construction, and consultancy services for commercial and industrial projects in India.",Yahoo,2026-11-24
 SENCO,"Makes and sells jewelry and articles made of gold, silver, platinum, and other precious and semi-precious stones.",Yahoo,2026-11-23
@@ -3366,6 +3390,7 @@ SETUINFRA,Setubandhan Infrastructure Limited does not have significant operation
 SEYAIND,Makes and sells specialty chemicals in India and abroad.,Yahoo,2026-11-24
 SFCTECH,"Works in the design, technology, manufacturing and more.",Yahoo,2026-12-22
 SFL,Makes and sells polyurethane foams and mattresses in India and abroad.,Yahoo,2026-11-16
+SFPIL,Works in the real estate business and corporate loans in India.,Yahoo,2026-10-26
 SGFIN,A non-banking financial company in India.,Yahoo,2026-10-26
 SGIL,Makes and sells wind turbine casting and other large precision castings in India.,Yahoo,2026-11-24
 SGL,Works in the textile business in India.,Yahoo,2026-11-24
@@ -3409,6 +3434,7 @@ SHBAJRG,Makes and sells structural steel products in India and abroad.,Yahoo,202
 SHEKHAWATI,Works in the textile and real estate operation businesses in India.,Yahoo,2026-11-16
 SHEMAROO,Sells content for broadcasting of satellite channels and digital technologies in India.,Yahoo,2026-11-16
 SHERVANI,Works in the real estate business in India.,Yahoo,2026-10-26
+SHESHAINDS,Makes and sells textile products in India.,Yahoo,2026-10-26
 SHETR,Makes and sells metal packaging products in India and abroad.,Yahoo,2026-10-26
 SHHARICH,"Makes, supplies, and exports dye intermediates in India and abroad.",Yahoo,2026-10-26
 SHILCTECH,Makes and sells transformers and parts in India and abroad.,Yahoo,2026-10-26
@@ -3429,10 +3455,10 @@ SHIVAUM,Trades iron and steel products in India.,Yahoo,2026-12-21
 SHK,"Makes and supplies fragrances, flavors, and aroma ingredients in India, Europe, and abroad.",Yahoo,2026-11-16
 SHKARTP,Makes and sells papers in India.,Yahoo,2026-10-26
 SHOPERSTOP,Works in the retailing of household and consumer products through departmental stores under the Shoppers Stop brand in India.,Yahoo,2026-10-26
-SHPLPUNE,Owns and operates a hotel.,Yahoo,2026-11-16
 SHRAAITECH,Provides solutions to the complex information management requirements.,Yahoo,2026-10-26
 SHRADDHA,Works in the real estate development business in India.,Yahoo,2026-10-26
 SHRADHA,Works in the real estate development business in India.,Yahoo,2026-11-24
+SHRAJSYNQ,Makes textile products in India.,Yahoo,2026-11-26
 SHRDAIS,Makes and sells alloy steel flat/rolled products for the automobile component industry in India.,Yahoo,2026-11-26
 SHREDIGCEM,Makes and sells cement in India.,Yahoo,2026-11-16
 SHREECEM,Makes and sells cement and clinker in India and abroad.,Yahoo,2026-11-16
@@ -3447,6 +3473,7 @@ SHRENIK,"Works in processing and trading of paper, pulp, and paperboard products
 SHREYANIND,Makes and sells writing and printing papers and soda ash in India and abroad.,Yahoo,2026-10-26
 SHREYASI,Makes and sells pigments in India.,Yahoo,2026-11-16
 SHRICON,"Works in the online retail of neutraceutics, books, labs and science equipment, toys, home décor, handicraft, and other products.",Yahoo,2026-11-16
+SHRIDINE,Makes and sells textile products in India and abroad.,Yahoo,2026-11-16
 SHRIGANG,"Makes and sells vanaspati, refined oils, and bakery shortening in India.",Yahoo,2026-12-24
 SHRIKRISH,Works in real estate business in India.,Yahoo,2026-10-26
 SHRINGARMS,"Works in the design, manufacture, and market of mangalsutras in India and abroad.",Yahoo,2026-11-16
@@ -3456,11 +3483,11 @@ SHRIRAMFIN,Provides financing services in India.,Yahoo,2026-11-23
 SHRIRAMPPS,"Works in construction, development, and sale of residential and commercial properties in India.",Yahoo,2026-11-23
 SHRISTI,Works in the construction and real estate business in India.,Yahoo,2026-10-26
 SHRJAGP,Makes and sells technical textile products in India.,Yahoo,2026-10-26
+SHRMFGC,Shree Manufacturing Company Limited does not have significant operations.,Yahoo,2026-10-26
 SHRYDUS,Does not have significant operations.,Yahoo,2026-10-26
 SHUBHAM,Makes and sells polypropylene multifilament yarns and fabrics in India and abroad.,Yahoo,2026-11-26
 SHUKRAMED,"Works in the manufacturing, marketing, and export of pharmaceutical formulations in India and abroad.",Yahoo,2026-11-30
 SHVFL,A non-banking finance company in India.,Yahoo,2026-10-29
-SHYAMACOMP,Provides information technology services in India and abroad.,Yahoo,2026-10-26
 SHYAMCENT,Shyam Century Ferrous Limited does not have significant operations.,Yahoo,2026-11-24
 SHYAMMETL,"Makes and sells long steel products, ferro alloys, and aluminium and stainless steel in India and abroad.",Yahoo,2026-11-16
 SHYAMTEL,Trades mobile accessories and home appliances in India.,Yahoo,2026-11-16
@@ -3479,12 +3506,14 @@ SIGMA,Works in the enterprise software development business worldwide.,Yahoo,202
 SIGMAADV,"Designs, develops, and manufactures mission-critical platforms, sub-systems, and components.",Yahoo,2026-11-16
 SIGNATURE,A real estate development company in India.,Yahoo,2026-11-16
 SIGNPOST,Provides advertising services in India.,Yahoo,2026-11-16
+SIIL,"Trades mobile phones, tablets, and accessories in India.",Yahoo,2026-12-24
 SIKA,"Works in manufacturing and rendering of services in engineering products and engineering projects/systems for aerospace, defense and space and more.",Yahoo,2026-10-26
 SIKKO,"Makes and sells pesticides, bio agrochemicals, NPK fertilizers products in India and abroad.",Yahoo,2026-11-24
 SIL,Trades textiles and chemical products in India.,Yahoo,2026-11-24
 SILGO,"Designs, manufactures, retails, trades, and wholesales silver jewelry and precious stone in India.",Yahoo,2026-11-24
 SILINV,Works in investment and lending activities in India.,Yahoo,2026-10-26
 SILLVERTON,Makes specialty paper and paper-based packaging products in India.,Yahoo,2026-12-23
+SILVERO,Works in stock market brokerage activities.,Yahoo,2026-12-24
 SILVERTUC,"Provides information technology solutions in India, the United Kingdom, the United States, Canada, and France.",Yahoo,2026-10-26
 SILVOAK,Works in the manufacturing and processing of country liquor and operates in the distillery and alcohol manufacturing sector in India.,Yahoo,2026-12-24
 SIMANDHAR,"Works in wholesale and retail trading of metals, bullion, precious and semi-precious stones.",Yahoo,2026-10-26
@@ -3515,8 +3544,6 @@ SKIPPER,"Makes and sells transmission and distribution structures, telecom tower
 SKMEGGPROD,"Makes and sells eggs and egg products in India, Japan, Russia, Europe, and abroad.",Yahoo,2026-10-26
 SKPMIL,Makes and sells paper and paper products in India and abroad.,Yahoo,2026-12-24
 SKPSEC,Works in providing stock brokerage and depositary participant services in India.,Yahoo,2026-11-16
-SKRABUL,Makes and sells diamond studded gold jewellery in India.,Yahoo,2026-10-26
-SKYBIOTECH,Makes and sells pharmaceuticals and allied products in India.,Yahoo,2026-10-26
 SKYGOLD,"Designs, manufactures, assembles, cuts, polishes, deals, markets, and sells gold and silver Jewellery in India.",Yahoo,2026-10-26
 SKYIND,Makes and sells narrow woven fabrics in India.,Yahoo,2026-10-26
 SKYLMILAR,Works in real estate business in India.,Yahoo,2026-11-16
@@ -3589,6 +3616,7 @@ SPECTRUM,"Designs, manufactures, and sells electrical, automobile, and irrigatio
 SPECTSTM,Provides manpower solutions in India and abroad.,Yahoo,2026-12-21
 SPELS,Provides contract manufacturing services for semiconductor companies in India.,Yahoo,2026-10-26
 SPENCERS,"Works in developing, conducting, and promoting organised retail and operates departmental and neighbourhood stores under many formats across the country.",Yahoo,2026-11-24
+SPENTA,"Designs, manufactures, and exports cotton socks for men, women, and children.",Yahoo,2026-12-24
 SPIC,Makes and sells fertilizers in India and abroad.,Yahoo,2026-10-26
 SPICEISLIN,"Works in trading branded packaged beverages, providing hospitality services, and renting electric vehicles.",Yahoo,2026-12-24
 SPICELOUNG,"Provides information technology services and solutions in India, the United States, Canada, and abroad.",Yahoo,2026-11-26
@@ -3598,6 +3626,7 @@ SPMLINFRA,An infrastructure development company in India.,Yahoo,2026-10-26
 SPORTKING,"Makes, purchases, and sells textile yarns in India and abroad.",Yahoo,2026-11-16
 SPRAYKING,Makes and sells brass products in India.,Yahoo,2026-11-26
 SPRIGHT,Trades agricultural products in India.,Yahoo,2026-10-26
+SPSL,Works in the real estate business in India.,Yahoo,2026-10-26
 SPTRSHI,Trades mushrooms and other allied agricultural products in India.,Yahoo,2026-11-26
 SRAMSET,A publicly owned investment manager.,Yahoo,2026-11-26
 SRD,"Trades dyes, chemicals, and allied products.",Yahoo,2026-10-26
@@ -3655,7 +3684,6 @@ STLSTRINF,"Works in the infrastructure, real estate, trading, and commission bus
 STLTECH,Makes and sells telecom products in India and abroad.,Yahoo,2026-11-16
 STOVACQ,Makes and sells textile machinery and consumables in India and abroad.,Yahoo,2026-11-26
 STOVEKRAFT,Makes and sells kitchen and home solutions in India and abroad.,Yahoo,2026-10-26
-STRATMONT,"Trades coking coal, LAMC, steel, and other products in India.",Yahoo,2026-10-26
 STRGRENWO,Works in the real estate business in India.,Yahoo,2026-10-26
 STUDDS,"Works in the designing, manufacturing, marketing, and sale of helmets and riding accessories in India and abroad.",Yahoo,2026-11-16
 STYL,"Provides payment, communications and fulfilment, and IoT solutions in India.",Yahoo,2026-10-26
@@ -3693,7 +3721,6 @@ SUNGOLD,A non-banking finance company in India.,Yahoo,2026-11-17
 SUNILAGR,Trades wheat and wheat products in India.,Yahoo,2026-10-26
 SUNLOC,"Makes and sells empty hard gelatin, hydroxypropyl methylcellulose, and pullulan capsules shells in India and abroad.",Yahoo,2026-10-26
 SUNPHARMA,"Develops, manufactures, and markets branded and generic formulations, and active pharmaceutical ingredients in India, the United States, and abroad.",Yahoo,2026-11-16
-SUNRAJDI,"Works in manufacturing, trading, and exporting of gems and precious metals in India.",Yahoo,2026-10-26
 SUNRAKSHAK,"Works in the manufacture, processing, and sales of textiles in India.",Yahoo,2026-11-24
 SUNSHIEL,Makes and sells specialty chemicals in India and abroad.,Yahoo,2026-11-24
 SUNSHINE,"Works in film production, content development, media distribution, and allied entertainment services in India.",Yahoo,2026-12-21
@@ -3724,6 +3751,7 @@ SURANAT&P,Works in the generation of renewable energy in India.,Yahoo,2026-11-24
 SURATRAML,Trades and Mercantile Limited engages in the commodity trading business and other commodity related activities in India.,Yahoo,2026-11-26
 SURBHIN,Makes and sells knitted fabrics and yarns in India.,Yahoo,2026-11-17
 SURJIND,Works in alcoholic beverages and trading businesses in India.,Yahoo,2026-12-24
+SURYAAMBA,Makes and sells specialty synthetic spun yarns in India.,Yahoo,2026-12-24
 SURYALA,"Makes and sells synthetic yarns for knitting, weaving, and technical applications.",Yahoo,2026-12-22
 SURYALAXMI,"Makes and sells cotton and blended yarns, denim fabrics, and garments.",Yahoo,2026-10-26
 SURYAROSNI,"Makes and sells steel pipes and strips, and lighting and consumer durables in India.",Yahoo,2026-11-16
@@ -3785,6 +3813,7 @@ TANAA,Provides aerospace and aviation services in India.,Yahoo,2026-10-26
 TANDHANIN,Makes and sells plastic and polymer-based products in India.,Yahoo,2026-12-21
 TANFACIND,Makes and sells fluorine chemicals in India.,Yahoo,2026-10-26
 TANLA,Provides cloud communication platforms as a service solution to enterprises in India and abroad.,Yahoo,2026-11-16
+TAPARIA,Makes and sells hand tools in India.,Yahoo,2026-11-26
 TARACHAND,Provides logistics solutions in India.,Yahoo,2026-11-24
 TARAI,Makes and sells frozen fruits and vegetables using individual quick frozen freezing Technology in India.,Yahoo,2026-10-26
 TARAPUR,"Works in the manufacture, repair, refurbishment, and upliftment of transformers in India.",Yahoo,2026-10-26
@@ -3813,6 +3842,7 @@ TCI,Provides end-to-end integrated supply chain and logistics solutions in India
 TCIEXP,Provides express delivery solutions in India and abroad.,Yahoo,2026-10-26
 TCIFINANCE,"A is a non-deposit-taking, non-banking financial company in India.",Yahoo,2026-10-26
 TCIIND,"Provides space for film shooting, TV serials, advertisements, and corporate and social events in India.",Yahoo,2026-10-26
+TCMLMTD,Works in the production and sales of cattle feeds in India.,Yahoo,2026-11-26
 TCPLPACK,"Makes and sells paperboard-based packaging, flexible packaging, rigid boxes, and gravure printing cylinders in India.",Yahoo,2026-11-23
 TCS,Provides information technology and IT enabled services.,Yahoo,2026-11-23
 TDPOWERSYS,Makes and sells AC generators and electric motors in India and abroad.,Yahoo,2026-11-16
@@ -3826,6 +3856,7 @@ TECHNOCRAF,"Works in the engineering, procurement, and construction turnkey proj
 TECHNOE,"Provides engineering, procurement, and construction services to the power generation, transmission, and distribution sectors in India and abroad.",Yahoo,2026-11-16
 TECHNVISN,Provides information technology products and services in India and abroad.,Yahoo,2026-10-26
 TECILCHEM,And Hydro Power Ltd. does not have significant operations.,Yahoo,2026-10-26
+TEEAI,Makes and sells fertilizers in India.,Yahoo,2026-10-26
 TEGA,"Designs, manufactures, and installs process equipment and accessories for the mineral processing, mining, and material handling industries.",Yahoo,2026-11-16
 TEJASNET,Provides telecom and data networking-related products and services in India and abroad.,Yahoo,2026-11-23
 TEJNAKSH,Provides hospital and healthcare services in India.,Yahoo,2026-10-26
@@ -3847,7 +3878,7 @@ TGBHOTELS,"Provides restaurant, banquet, and hotel services in India.",Yahoo,202
 TGVSL,"Makes and sells chlor-alkali chemicals, chloromethane, castor oil derivatives, and fatty acids in India and abroad.",Yahoo,2026-11-23
 THACKER,Trades scanners and related products in India.,Yahoo,2026-11-16
 THAKDEV,A real estate and construction company in India.,Yahoo,2026-12-22
-THAKRAL,"Provides electronic security solutions, including CCTV, access control, fire detection, alarms, and intrusion alarms in India.",Yahoo,2026-12-24
+THAKKERS,Works in the real estate and land development activities in India.,Yahoo,2026-12-24
 THANGAMAYL,Runs a chain of retail jewelry stores in India.,Yahoo,2026-11-16
 THEINVEST,Provides investment banking and corporate finance activities in India.,Yahoo,2026-11-24
 THEJO,"Designs, develops, manufactures, and supplies rubber and polyurethane based engineering products for bulk material handling systems, mineral processing and more.",Yahoo,2026-11-24
@@ -3880,6 +3911,7 @@ TIPSFILMS,"Works in the production and distribution of films, web-series, and re
 TIPSMUSIC,Works in the acquisition and exploitation of music rights in India and abroad.,Yahoo,2026-10-26
 TIRSARJ,Works in the civil construction and real estate development businesses in India.,Yahoo,2026-11-26
 TIRTPLS,"Trades plastics, plastic materials, and its allied products in India.",Yahoo,2026-10-26
+TIRUFOAM,Makes and sells polyurethane foam and articles in India.,Yahoo,2026-11-26
 TIRUMALCHM,Makes and sells organic chemicals in India and abroad.,Yahoo,2026-10-26
 TIRUPATIFL,"Makes and sells carbon steel forged flanges, forged, and other automotive components in India.",Yahoo,2026-10-26
 TIRUPATIIN,A tyre manufacturer in India with a range of products catering to diverse business segments in the automobile industry.,Yahoo,2026-12-24
@@ -3896,6 +3928,7 @@ TMPV,"Designs, develops, manufactures, and sells many automotive vehicles.",Yaho
 TNPETRO,Makes and sells petrochemical products in India.,Yahoo,2026-11-16
 TNPL,Makes and sells paper and paperboards in India and abroad.,Yahoo,2026-11-23
 TNTELE,Makes and sells optical fiber cables for telecommunications in India.,Yahoo,2026-10-26
+TOKYOFIN,A non-banking financial company.,Yahoo,2026-11-17
 TOKYOPLAST,"Makes and sells thermo food containers and coolers in India, the United States, Australia, and abroad.",Yahoo,2026-11-24
 TOLINS,Makes and sells tyres and tread rubber in India.,Yahoo,2026-10-26
 TONBO,"Designs, develops, manufactures, and sells electro-optical and infrared sensing, processing, communication, and guidance systems for defense, surveillance, and security applications.",Yahoo,2026-12-23
@@ -3915,6 +3948,7 @@ TPLPLASTEH,Makes and sells polymer products in India.,Yahoo,2026-11-24
 TPROJECT,Works in the investment and finance businesses in India.,Yahoo,2026-10-26
 TRABI,Provides research and development services for bulk drugs in India.,Yahoo,2026-10-26
 TRACXN,Runs a private market intelligence platform worldwide.,Yahoo,2026-10-26
+TRADEWELL,"Trades securities, properties, and other products in India.",Yahoo,2026-11-03
 TRADWIN,"Trades Wings Limited Trade Wings Hotels Limited, provides travel and travel related services in India and abroad.",Yahoo,2026-10-27
 TRANSCHEM,Transchem Limited does not have significant operations.,Yahoo,2026-11-17
 TRANSCOR,Works in the foreign exchange and remittance business in India.,Yahoo,2026-11-24
@@ -3934,6 +3968,8 @@ TRF,Undertakes turnkey projects of material handling in India.,Yahoo,2026-10-26
 TRICOMFRU,Does not have significant operations.,Yahoo,2026-12-24
 TRIDENT,"Makes and sells textiles, Yarn, paper, chemicals, and energy in India, the United States, and abroad.",Yahoo,2026-10-26
 TRIGYN,Provides communications and information technology staffing support services in India and abroad.,Yahoo,2026-11-24
+TRILIANCE,"Works in the manufacturing, buying, selling, indenting, trading, imports, and export of many polymers and other products in India.",Yahoo,2026-10-26
+TRINITYLEA,Works in the management and financial consultancy business in India.,Yahoo,2026-10-27
 TRIOMERC,Works in trading activities in India.,Yahoo,2026-11-26
 TRISHAKT,"Works in heavy equipment hiring, and commission and consultancy business in India.",Yahoo,2026-10-26
 TRITONV,"Makes and sells valves, cores and accessories to tire, tube, and original equipment manufacturers in India and abroad.",Yahoo,2026-10-26
@@ -3985,6 +4021,7 @@ UFO,Provides digital cinema distribution and in-cinema advertising services in I
 UGARSUGAR,"Makes and sells sugar, and industrial and potable alcohol in India.",Yahoo,2026-11-25
 UGROCAP,Works in the lending business in India.,Yahoo,2026-11-23
 UHZAVERI,"Works in the wholesale, retail, and trading of gold and silver jewellery, and related articles in India.",Yahoo,2026-10-26
+UJINPHARMA,Makes and sells pharmaceuticals and chemical products in India and abroad.,Yahoo,2026-12-24
 UJJIVANSFB,Provides many banking and financial services in India.,Yahoo,2026-12-21
 ULTRACAB,Makes and sells electric wires and cables in India.,Yahoo,2026-11-26
 ULTRACEMCO,"Works in the manufacturing, marketing, and distribution of building materials in India and abroad.",Yahoo,2026-10-26
@@ -3995,31 +4032,31 @@ UMIYA,Works in manufacturing and dealing in tungsten-based products parts and to
 UNIABEXAL,"Uni Abex Alloy Products Limited manufacturers and exports centrifugal and static castings in heat, corrosion, and wear resistant stainless-steel alloys.",Yahoo,2026-10-26
 UNIAUTO,"Makes and sells cast iron and ductile iron castings for the automobiles, earth movers, agriculture, railway, and international market.",Yahoo,2026-11-17
 UNICHEMLAB,"Makes and sells pharmaceutical products in Asia, Europe, Africa, CIS, the United States, and abroad.",Yahoo,2026-11-16
+UNICK,Makes and sells paper based printed materials and labels in India.,Yahoo,2026-10-26
 UNIDT,"Makes and sells OD connectors and casing pipes, wireline winches, gas lift equipment, and downhole tools under the UDT brand.",Yahoo,2026-11-25
 UNIECOM,Provides a suite of software-as-a-service products in India and abroad.,Yahoo,2026-11-16
 UNIENTER,"Trades agro commodities, chemicals, and other products in India.",Yahoo,2026-10-26
 UNIINFO,"Provides support services and solutions for telecom equipment manufacturers, telecom operators, and IT service providers in India.",Yahoo,2026-10-26
 UNIMECH,"Makes and sells tooling, precision components, electromechanical turnkey systems, and mechanical assemblies.",Yahoo,2026-10-26
+UNIOFFICE,Universal Office Automation Limited does not have significant operations.,Yahoo,2026-12-24
 UNIONBANK,Provides banking products and services in India.,Yahoo,2026-10-26
 UNIPARTS,"Makes and supplies engineering systems, solutions, and assemblies for off-highway vehicles.",Yahoo,2026-11-16
 UNIQUEO,"Makes and sells feed, food, and spices products in India and abroad.",Yahoo,2026-11-26
 UNISON,Makes and sells stainless steel and ceramic products in India.,Yahoo,2026-12-18
 UNITDSPR,Makes and sells alcoholic beverages and other allied spirits in India and abroad.,Yahoo,2026-11-16
 UNITECH,Works in the real estate development and related activities in India.,Yahoo,2026-10-26
-UNITEDINT,Trades financial market instruments in India.,Yahoo,2026-12-23
 UNITEDPOLY,"Makes and sells in, and sells woven fabrics and processed yarn products in India.",Yahoo,2026-11-16
 UNITEDTEA,"Works in growing, manufacturing, and selling teas in India and abroad.",Yahoo,2026-11-25
 UNITINT,"Makes and sells acrylic MMA monomers, acrylic sheets, and other polymers in India and abroad.",Yahoo,2026-12-18
-UNIVARTS,Sells films and TV serials in India.,Yahoo,2026-12-18
 UNIVASTU,Provides works contract services in India.,Yahoo,2026-12-23
 UNIVCABLES,"Makes and sells electrical and other cables, wires, conductors, accessories for cables and conductors, capacitors and capacitor banks and more.",Yahoo,2026-11-16
 UNIVPHOTO,Makes and sells photographic and other imaging products in India.,Yahoo,2026-11-25
-UNIVSTAR,Makes starch for many industries in India.,Yahoo,2026-10-26
 UNJHAFOR,Makes and sells ayurvedic products in India.,Yahoo,2026-10-26
 UNOMINDA,Makes and supplies auto components and systems in India and abroad.,Yahoo,2026-11-16
 UNRYLMA,"Works in manufacturing, processing, curing, canning, freezing, purchasing, selling, exporting, and dealing in marine products in India.",Yahoo,2026-10-26
 UPHOT,Owns and operates hotels in India.,Yahoo,2026-11-25
 UPL,"Makes and sells pesticides, insecticides, and micronutrients in India, Brazil, the United States, the United Kingdom, and abroad.",Yahoo,2026-11-16
+UPROTECH,Provides managed information technology services.,Yahoo,2026-10-26
 UPSURGE,A non-banking finance company that provides financial services in India.,Yahoo,2026-10-26
 URAVIDEF,Works in the manufacturing and supply of automotive components in India.,Yahoo,2026-10-26
 URBANCO,Runs an online services marketplace that provides many home and beauty services and solutions in India and more.,Yahoo,2026-10-26
@@ -4043,17 +4080,21 @@ VAARAD,Works in investment activities in India.,Yahoo,2026-10-26
 VADILALIND,Makes and sells ice-cream in India and abroad.,Yahoo,2026-11-16
 VADILENT,"Works in the marketing and distribution of ice creams, dairy products, frozen desserts and more.",Yahoo,2026-11-16
 VAIBHAVGBL,"Makes and sells fashion jewelry and lifestyle products in India, the United States of America, Canada and more.",Yahoo,2026-11-16
+VAICC,Makes and sells Portland slag cement based on vertical shaft kiln technology in India.,Yahoo,2026-10-26
 VAISHALI,Works in the pharmaceutical business in India and abroad.,Yahoo,2026-12-23
 VAKRANGEE,"Provides e-commerce, white label ATM, financial, and logistics services in India.",Yahoo,2026-11-16
 VAL30IETF,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 VALIANT,Makes and sells communications equipment.,Yahoo,2026-11-26
 VALIANTLAB,An active pharmaceutical ingredient/bulk drug manufacturing company in India and abroad.,Yahoo,2026-11-16
 VALIANTORG,Makes and sells specialty chemicals in India and abroad.,Yahoo,2026-11-23
-VALLABHSQ,Makes and sells basic iron and steel products in India.,Yahoo,2026-10-26
+VALSONQ,Makes and sells polyester texturized and twisted yarns under the VALSON brand name in India and abroad.,Yahoo,2026-12-18
+VALUE,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
+VALUEAXIS,"A fund, such as an ETF, that trades on the stock exchange.",Industry fallback,2026-12-24
 VAMA,"Distributes computers and its peripherals, and software products in India and Singapore.",Yahoo,2026-10-26
 VAML,Makes metallurgical grade alumina and aluminium products.,Yahoo,2026-12-21
 VAMSHIRU,Makes and sells tire retreading materials in India.,Yahoo,2026-10-26
 VANICOM,Provides financial services in India.,Yahoo,2026-10-26
+VAPIENTER,Does not have significant operations.,Yahoo,2026-12-01
 VARDHACRLC,Makes and supplies acrylic fibers and tows in India.,Yahoo,2026-11-16
 VARDMNPOLY,Makes and sells yarns and garments in India.,Yahoo,2026-11-25
 VARIMAN,Provides information technology solutions in India.,Yahoo,2026-10-26
@@ -4063,6 +4104,7 @@ VASCONEQ,"Provides engineering, procurement, and construction services in India.
 VASINFRA,Develops real estate properties in India.,Yahoo,2026-10-26
 VASUPRADA,"Makes and cultivates tea, coffee, and rubber products in India and abroad.",Yahoo,2026-11-25
 VASWANI,Makes and sells iron and steel products in India.,Yahoo,2026-10-26
+VBDESAI,Provides merchant banking and advisory services in India.,Yahoo,2026-11-26
 VBIND,Works in the finance and investment business in India.,Yahoo,2026-10-26
 VBL,"Makes, bottles, sells, and distributes beverages under the PepsiCo brands in India, Sri Lanka, Nepal, Zambia, Morocco, Zimbabwe and more.",Yahoo,2026-11-16
 VCL,Makes and sells textile products in India.,Yahoo,2026-11-25
@@ -4122,7 +4164,6 @@ VINEETLAB,"Works in the research, development, manufacture, and sale of active p
 VINNY,Works in the manufacture and processing of textile fabrics in India.,Yahoo,2026-11-25
 VINRKLB,Works in manufacturing and marketing pharmaceutical products and related activities in India.,Yahoo,2026-10-26
 VINYLINDIA,Trades chemicals in India.,Yahoo,2026-11-16
-VINYOFL,Makes and sells PVC films and sheets in India.,Yahoo,2026-11-26
 VIPCLOTHNG,"Works in the manufacture, trading, marketing, and distribution of garments in India.",Yahoo,2026-11-25
 VIPIND,"Makes and retails luggage, backpacks, handbags, and accessories in India and abroad.",Yahoo,2026-10-26
 VIPPYSP,Makes and sells cotton yarns in India.,Yahoo,2026-10-26
@@ -4196,6 +4237,7 @@ WALCHANNAG,A heavy engineering and project execution company in India and abroad
 WALCHPF,Provides consulting and training services to individuals and employees of corporates in India.,Yahoo,2026-10-26
 WALLFORT,"Trades and trades on behalf of its clients, including retail customers, mutual funds, and corporate clients in India.",Yahoo,2026-12-18
 WANBURY,Makes and sells formulations and active pharmaceutical ingredients in India and abroad.,Yahoo,2026-10-26
+WARDHEALTH,Works in hospital activities.,Yahoo,2026-11-17
 WARDWIZFBL,"Makes and sells ready-to-eat products, frozen food items, beverages, spices, and condiments in India.",Yahoo,2026-10-26
 WATERBASE,An aquaculture company in India and abroad.,Yahoo,2026-11-25
 WCIL,Provides logistics and allied services in India.,Yahoo,2026-11-23
@@ -4256,11 +4298,13 @@ YESBANK,Provides many banking and financial products and services in India.,Yaho
 YOGI,Trades machines and ancillary products in India.,Yahoo,2026-10-26
 YOGISUNG,Works in the construction and infrastructure projects in India.,Yahoo,2026-10-26
 YORKEXP,Works in hosiery knitted garments.,Yahoo,2026-12-18
-YSL,Works in goods trading activities in India.,Yahoo,2026-10-26
 YUKEN,Makes and sells oil hydraulic equipment in India and abroad.,Yahoo,2026-11-23
 YUNIKM,Provides consultancy and management advisory services in India.,Yahoo,2026-10-26
+YURANUS,"Works in the manufacturing, trading, processing, and finishing of cotton bales, seeds oil, and yarn in India and abroad.",Yahoo,2026-11-17
 YUVRAAJHPL,Makes and supplies hygiene and cleaning products in India.,Yahoo,2026-10-26
 ZAGGLE,"Builds financial products and solutions to manage the business expenses of corporates, small and medium-sized enterprises and more.",Yahoo,2026-10-26
+ZBINTXPP,Makes and processes textile fabrics in India and abroad.,Yahoo,2026-12-24
+ZDHJERK,Provides healthcare and hospital services in India.,Yahoo,2026-12-18
 ZEAL,"Works in the farming, producing, and harvesting of prawns in India and abroad.",Yahoo,2026-10-26
 ZEEL,Works in broadcasting satellite television channels and digital media in India and abroad.,Yahoo,2026-11-16
 ZEELEARN,Provides learning solutions and training in India.,Yahoo,2026-10-26

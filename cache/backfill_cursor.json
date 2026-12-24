@@ -78,7 +78,7 @@
   "ENERGYAXIS": "2026-12-30",
   "ENEXT50": "2026-12-25",
   "EQUAL200": "2026-12-30",
-  "EQUAL50": "2026-12-24",
+  "EQUAL50": "2026-12-31",
   "EQUAL50ADD": "2026-12-30",
   "ESENSEX": "2026-12-30",
   "ESG": "2026-12-30",
@@ -115,7 +115,7 @@
   "HEALTHCARE": "2026-12-31",
   "HEALTHIETF": "2026-12-31",
   "HEALTHY": "2026-12-31",
-  "HFTSEINDIA": "2026-12-24",
+  "HFTSEINDIA": "2026-12-31",
   "HNGSNGBEES": "2026-12-31",
   "ICICIB22": "2026-12-31",
   "INFRA": "2026-12-31",
@@ -136,7 +136,7 @@
   "LARGEMID50": "2026-12-31",
   "LICNETFN50": "2026-12-31",
   "LICNFNHGP": "2026-12-25",
-  "LICNMID100": "2026-12-24",
+  "LICNMID100": "2026-12-31",
   "LOWVOLIETF": "2026-12-31",
   "MAFANG": "2026-12-31",
   "MAHKTECH": "2026-12-31",
@@ -185,7 +185,7 @@
   "NEXT50IETF": "2026-12-31",
   "NIF100BEES": "2026-12-31",
   "NIF100IETF": "2026-12-31",
-  "NIF500BETA": "2026-12-24",
+  "NIF500BETA": "2026-12-31",
   "NIFTY1": "2026-12-31",
   "NIFTYADD": "2026-12-31",
   "NIFTYBEES": "2026-12-31",
@@ -226,7 +226,7 @@
   "SCOOBEEDAY": "2026-12-31",
   "SECLEDBETA": "2026-12-31",
   "SEL": "2026-12-31",
-  "SELECTIPO": "2026-12-24",
+  "SELECTIPO": "2026-12-31",
   "SENSEX1": "2026-12-31",
   "SENSEXADD": "2026-12-31",
   "SENSEXAXIS": "2026-12-31",
@@ -238,7 +238,7 @@
   "SETFSN50": "2026-12-24",
   "SHARIABEES": "2026-12-31",
   "SICAPIT": "2026-12-31",
-  "SILVERO": "2026-12-24",
+  "SILVERO": "2026-12-31",
   "SMALL250": "2026-12-31",
   "SMALLADD": "2026-12-31",
   "SMALLCAP": "2026-12-31",
@@ -273,9 +273,9 @@
   "SBIMID150": "2026-12-31",
   "SBINIFTY50": "2026-12-31",
   "SBIPSUBNK": "2026-12-31",
-  "BANKCASE": "2026-12-24",
+  "BANKCASE": "2026-12-31",
   "TSIFDG": "2026-12-21",
-  "IDFSENSEXE": "2026-12-24",
+  "IDFSENSEXE": "2026-12-31",
   "FRONTCORP": "2026-12-28",
   "LOWVOL": "2026-12-29",
   "BNKETFAXIS": "2026-12-18",
@@ -283,7 +283,7 @@
   "ISIFHLSG": "2026-11-26",
   "JKSHAH": "2026-12-30",
   "PRAXIS-RE3": "2026-11-28",
-  "THAKKERS": "2026-12-04",
+  "THAKKERS": "2026-12-31",
   "SMLMAH-RE": "2026-12-02",
   "BONLON-RE": "2026-12-16",
   "COSENER": "2026-12-03",
@@ -293,7 +293,7 @@
   "IGLFXPL-B": "2026-12-22",
   "HEGRAPHITE": "2026-12-25",
   "ABCAP": "2026-12-27",
-  "08QPR": "2026-12-24",
+  "08QPR": "2026-12-31",
   "INDINFRA": "2026-12-28",
   "MATANGI": "2026-12-29",
   "MONOMARK": "2026-12-30",
@@ -316,7 +316,8 @@
   "SBIBSE100": "2026-12-25",
   "SBISENXT50": "2026-12-25",
   "FIBE": "2026-12-31",
-  "LALBABA": "2026-12-31"
+  "LALBABA": "2026-12-31",
+  "BIRLACAP": "2026-12-25"
  },
  "shareholding_retry_after": {
   "08AGG": "2026-10-27",
@@ -337,10 +338,10 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-24T11:11Z",
- "last_statements_ok": 0,
- "last_statements_fail": 0,
- "last_shareholding_ok": 186,
+ "last_batch_at": "2026-12-24T16:33Z",
+ "last_statements_ok": 24,
+ "last_statements_fail": 1,
+ "last_shareholding_ok": 185,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
   "BIRET": "2026-12-24",
@@ -373,9 +374,11 @@
   "BONLON-RE": "2026-12-11",
   "ROML": "2026-12-07",
   "EVONILEPP": "2026-12-24",
-  "MIHIKAPP": "2026-12-24"
+  "MIHIKAPP": "2026-12-24",
+  "APPLCONTNR": "2026-12-24",
+  "HOTELPOLO": "2026-12-24"
  },
- "last_shareholding_empty": 14,
+ "last_shareholding_empty": 15,
  "last_shareholding_skipped": 0,
  "statements_failures": {
   "BAGMANE": {
@@ -818,8 +821,8 @@
   },
   "EQUAL50": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "EQUAL50ADD": {
@@ -1040,8 +1043,8 @@
   },
   "HFTSEINDIA": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "HNGSNGBEES": {
@@ -1166,8 +1169,8 @@
   },
   "LICNMID100": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "LOWVOLIETF": {
@@ -1460,8 +1463,8 @@
   },
   "NIF500BETA": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "NIFTY1": {
@@ -1706,8 +1709,8 @@
   },
   "SELECTIPO": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "SENSEX1": {
@@ -1778,8 +1781,8 @@
   },
   "SILVERO": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "SMALL250": {
@@ -1988,8 +1991,8 @@
   },
   "BANKCASE": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "TSIFDG": {
@@ -2000,8 +2003,8 @@
   },
   "IDFSENSEXE": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "FRONTCORP": {
@@ -2048,8 +2051,8 @@
   },
   "THAKKERS": {
    "count": 0,
-   "last_on": "2026-11-27",
-   "retry_after": "2026-12-04",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "SMLMAH-RE": {
@@ -2108,8 +2111,8 @@
   },
   "08QPR": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-31",
    "note": "quote only, no results"
   },
   "INDINFRA": {
@@ -2249,6 +2252,12 @@
    "last_on": "2026-12-24",
    "retry_after": "2026-12-31",
    "note": "quote only, no results"
+  },
+  "BIRLACAP": {
+   "count": 1,
+   "last_on": "2026-12-24",
+   "retry_after": "2026-12-25",
+   "note": "no statement source answered"
   }
  },
  "shareholding_failures": {

@@ -1,6 +1,16 @@
 {
  "incomplete": {
   "statements": [
+   "SILVERO",
+   "SELECTIPO",
+   "NIF500BETA",
+   "LICNMID100",
+   "IDFSENSEXE",
+   "HFTSEINDIA",
+   "EQUAL50",
+   "BANKCASE",
+   "08QPR",
+   "THAKKERS",
    "TPINDIA",
    "TOP20",
    "TOP15IETF",
@@ -190,29 +200,19 @@
    "BFSI",
    "BBNPNBETF",
    "BARODARY",
-   "BANKPSU",
-   "BANKNIFTY1",
-   "BANKIETF",
-   "BANKETF",
-   "BANKBETF",
-   "BANKBETA",
-   "BANKBEES",
-   "BANKADD",
-   "BANK10BETF",
-   "BANK10ADD",
-   "AUTOIETF"
+   "BANKPSU"
   ]
  },
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-12-24T04:38Z",
-   "fails": 66,
+   "cooldown_until": "2026-12-24T22:19Z",
+   "fails": 67,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
-   "cooldown_until": "2026-12-24T14:39Z",
-   "fails": 131,
+   "cooldown_until": "2026-12-24T22:19Z",
+   "fails": 132,
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE results": {
@@ -362,12 +362,12 @@
   },
   "statements:08QPR": {
    "kind": "statements",
-   "last_on": "2026-12-17",
+   "last_on": "2026-12-24",
    "note": "quote only, no results",
-   "retry_after": "2026-12-24",
+   "retry_after": "2026-12-31",
    "since": "2026-12-07",
    "ticker": "08QPR",
-   "tries": 2
+   "tries": 3
   },
   "statements:11AGG": {
    "kind": "statements",
@@ -659,12 +659,12 @@
   },
   "statements:BANKCASE": {
    "kind": "statements",
-   "last_on": "2026-12-17",
+   "last_on": "2026-12-24",
    "note": "quote only, no results",
-   "retry_after": "2026-12-24",
+   "retry_after": "2026-12-31",
    "since": "2026-11-17",
    "ticker": "BANKCASE",
-   "tries": 5
+   "tries": 6
   },
   "statements:BANKETF": {
    "kind": "statements",
@@ -737,6 +737,15 @@
    "since": "2026-11-16",
    "ticker": "BHASKAGR",
    "tries": 6
+  },
+  "statements:BIRLACAP": {
+   "kind": "statements",
+   "last_on": "2026-12-24",
+   "note": "no statement source answered",
+   "retry_after": "2026-12-25",
+   "since": "2026-12-24",
+   "ticker": "BIRLACAP",
+   "tries": 1
   },
   "statements:BIRLATOTAL": {
    "kind": "statements",
@@ -992,12 +1001,12 @@
   },
   "statements:EQUAL50": {
    "kind": "statements",
-   "last_on": "2026-12-17",
+   "last_on": "2026-12-24",
    "note": "quote only, no results",
-   "retry_after": "2026-12-24",
+   "retry_after": "2026-12-31",
    "since": "2026-11-16",
    "ticker": "EQUAL50",
-   "tries": 5
+   "tries": 6
   },
   "statements:EQUAL50ADD": {
    "kind": "statements",
@@ -1388,12 +1397,12 @@
   },
   "statements:HFTSEINDIA": {
    "kind": "statements",
-   "last_on": "2026-12-17",
+   "last_on": "2026-12-24",
    "note": "quote only, no results",
-   "retry_after": "2026-12-24",
+   "retry_after": "2026-12-31",
    "since": "2026-11-16",
    "ticker": "HFTSEINDIA",
-   "tries": 5
+   "tries": 6
   },
   "statements:HNGSNGBEES": {
    "kind": "statements",
@@ -1415,12 +1424,12 @@
   },
   "statements:IDFSENSEXE": {
    "kind": "statements",
-   "last_on": "2026-12-17",
+   "last_on": "2026-12-24",
    "note": "quote only, no results",
-   "retry_after": "2026-12-24",
+   "retry_after": "2026-12-31",
    "since": "2026-11-17",
    "ticker": "IDFSENSEXE",
-   "tries": 5
+   "tries": 6
   },
   "statements:IGLFXPL-B": {
    "kind": "statements",
@@ -1703,12 +1712,12 @@
   },
   "statements:LICNMID100": {
    "kind": "statements",
-   "last_on": "2026-12-17",
+   "last_on": "2026-12-24",
    "note": "quote only, no results",
-   "retry_after": "2026-12-24",
+   "retry_after": "2026-12-31",
    "since": "2026-11-16",
    "ticker": "LICNMID100",
-   "tries": 5
+   "tries": 6
   },
   "statements:LOWVOL": {
    "kind": "statements",
@@ -2225,12 +2234,12 @@
   },
   "statements:NIF500BETA": {
    "kind": "statements",
-   "last_on": "2026-12-17",
+   "last_on": "2026-12-24",
    "note": "quote only, no results",
-   "retry_after": "2026-12-24",
+   "retry_after": "2026-12-31",
    "since": "2026-11-16",
    "ticker": "NIF500BETA",
-   "tries": 5
+   "tries": 6
   },
   "statements:NIFTY1": {
    "kind": "statements",
@@ -2702,12 +2711,12 @@
   },
   "statements:SELECTIPO": {
    "kind": "statements",
-   "last_on": "2026-12-17",
+   "last_on": "2026-12-24",
    "note": "quote only, no results",
-   "retry_after": "2026-12-24",
+   "retry_after": "2026-12-31",
    "since": "2026-11-16",
    "ticker": "SELECTIPO",
-   "tries": 5
+   "tries": 6
   },
   "statements:SENSEX1": {
    "kind": "statements",
@@ -2819,12 +2828,12 @@
   },
   "statements:SILVERO": {
    "kind": "statements",
-   "last_on": "2026-12-17",
+   "last_on": "2026-12-24",
    "note": "quote only, no results",
-   "retry_after": "2026-12-24",
+   "retry_after": "2026-12-31",
    "since": "2026-11-16",
    "ticker": "SILVERO",
-   "tries": 5
+   "tries": 6
   },
   "statements:SINGERIND": {
    "kind": "statements",
@@ -2981,12 +2990,12 @@
   },
   "statements:THAKKERS": {
    "kind": "statements",
-   "last_on": "2026-11-27",
+   "last_on": "2026-12-24",
    "note": "quote only, no results",
-   "retry_after": "2026-12-04",
+   "retry_after": "2026-12-31",
    "since": "2026-11-27",
    "ticker": "THAKKERS",
-   "tries": 1
+   "tries": 2
   },
   "statements:TIERAMET": {
    "kind": "statements",
