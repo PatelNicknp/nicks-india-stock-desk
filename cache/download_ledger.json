@@ -1,6 +1,8 @@
 {
  "incomplete": {
   "statements": [
+   "POWERIETF",
+   "FOODLINK",
    "ZMILGFIN",
    "VIKASPROP",
    "VALUEAXIS",
@@ -198,9 +200,7 @@
    "EQUAL50ADD",
    "EQUAL200",
    "ENERGYAXIS",
-   "ENERGY",
-   "ECAPINSURE",
-   "DIVIDEND"
+   "ENERGY"
   ]
  },
  "needs_person": {},
@@ -242,8 +242,8 @@
   },
   "Yahoo NS": {
    "cooldown_until": "",
-   "fails": 2,
-   "last_error": "skipped after repeated failures in this run"
+   "fails": 0,
+   "last_error": ""
   }
  },
  "stalls": {
@@ -257,7 +257,7 @@
   },
   "statements": {
    "cooldown_until": "",
-   "runs": 1
+   "runs": 0
   }
  },
  "unavailable": {
@@ -467,15 +467,6 @@
    "since": "2026-11-16",
    "ticker": "AARNAV",
    "tries": 6
-  },
-  "statements:ABCAP": {
-   "kind": "statements",
-   "last_on": "2026-12-20",
-   "note": "quote only, no results",
-   "retry_after": "2026-12-27",
-   "since": "2026-12-04",
-   "ticker": "ABCAP",
-   "tries": 5
   },
   "statements:ABSL10BANK": {
    "kind": "statements",
@@ -1109,12 +1100,12 @@
   },
   "statements:FOODLINK": {
    "kind": "statements",
-   "last_on": "2026-12-20",
+   "last_on": "2026-12-27",
    "note": "quote only, no results",
-   "retry_after": "2026-12-27",
+   "retry_after": "2027-01-03",
    "since": "2026-12-03",
    "ticker": "FOODLINK",
-   "tries": 6
+   "tries": 7
   },
   "statements:FRONTCORP": {
    "kind": "statements",
@@ -2423,12 +2414,12 @@
   },
   "statements:POWERIETF": {
    "kind": "statements",
-   "last_on": "2026-12-20",
+   "last_on": "2026-12-27",
    "note": "quote only, no results",
-   "retry_after": "2026-12-27",
+   "retry_after": "2027-01-03",
    "since": "2026-11-11",
    "ticker": "POWERIETF",
-   "tries": 10
+   "tries": 11
   },
   "statements:PRAXIS-RE3": {
    "kind": "statements",

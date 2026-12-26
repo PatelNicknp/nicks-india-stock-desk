@@ -9,7 +9,7 @@
   "TEAM24": "2027-01-07",
   "KHAZANCHI": "2026-10-29",
   "TRANOCE": "2026-11-04",
-  "POWERIETF": "2026-12-27",
+  "POWERIETF": "2027-01-03",
   "SANCF": "2026-12-23",
   "SUVID-RE": "2026-11-22",
   "ARTEMISMED": "2026-12-28",
@@ -287,12 +287,11 @@
   "SMLMAH-RE": "2026-12-02",
   "BONLON-RE": "2026-12-16",
   "COSENER": "2026-12-03",
-  "FOODLINK": "2026-12-27",
+  "FOODLINK": "2027-01-03",
   "RAIDEEPIND": "2027-01-01",
   "TSIFRG": "2026-12-10",
   "IGLFXPL-B": "2026-12-22",
   "HEGRAPHITE": "2026-12-28",
-  "ABCAP": "2026-12-27",
   "08QPR": "2026-12-31",
   "INDINFRA": "2026-12-28",
   "MATANGI": "2026-12-29",
@@ -340,9 +339,9 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-26T18:43Z",
- "last_statements_ok": 0,
- "last_statements_fail": 6,
+ "last_batch_at": "2026-12-26T19:34Z",
+ "last_statements_ok": 3,
+ "last_statements_fail": 0,
  "last_shareholding_ok": 186,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
@@ -408,8 +407,8 @@
   },
   "POWERIETF": {
    "count": 0,
-   "last_on": "2026-12-20",
-   "retry_after": "2026-12-27",
+   "last_on": "2026-12-27",
+   "retry_after": "2027-01-03",
    "note": "quote only, no results"
   },
   "SANCF": {
@@ -2076,8 +2075,8 @@
   },
   "FOODLINK": {
    "count": 0,
-   "last_on": "2026-12-20",
-   "retry_after": "2026-12-27",
+   "last_on": "2026-12-27",
+   "retry_after": "2027-01-03",
    "note": "quote only, no results"
   },
   "RAIDEEPIND": {
@@ -2103,12 +2102,6 @@
    "last_on": "2026-12-27",
    "retry_after": "2026-12-28",
    "note": "no statement source answered"
-  },
-  "ABCAP": {
-   "count": 0,
-   "last_on": "2026-12-20",
-   "retry_after": "2026-12-27",
-   "note": "quote only, no results"
   },
   "08QPR": {
    "count": 0,
