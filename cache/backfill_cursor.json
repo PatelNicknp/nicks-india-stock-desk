@@ -14,8 +14,8 @@
   "SUVID-RE": "2026-11-22",
   "ARTEMISMED": "2027-01-04",
   "SINGERIND": "2026-12-28",
-  "TCC": "2026-12-28",
-  "AARNAV": "2026-12-28",
+  "TCC": "2027-01-04",
+  "AARNAV": "2027-01-04",
   "DISAQ": "2026-12-28",
   "ELCIDIN": "2026-12-28",
   "GOLDENTOBC": "2026-12-28",
@@ -291,7 +291,7 @@
   "RAIDEEPIND": "2027-01-01",
   "TSIFRG": "2026-12-10",
   "IGLFXPL-B": "2026-12-22",
-  "HEGRAPHITE": "2026-12-28",
+  "HEGRAPHITE": "2027-01-04",
   "08QPR": "2026-12-31",
   "INDINFRA": "2026-12-28",
   "MATANGI": "2026-12-29",
@@ -299,7 +299,7 @@
   "SWARA": "2026-12-30",
   "ANANTHBIO": "2026-12-30",
   "ENCUBE": "2026-12-31",
-  "INTEGRIS": "2026-12-28",
+  "INTEGRIS": "2027-01-04",
   "TIERAMET": "2027-01-01",
   "TMCINDIA": "2027-01-01",
   "TRAVELPLUS": "2027-01-01",
@@ -317,7 +317,7 @@
   "FIBE": "2026-12-31",
   "LALBABA": "2026-12-31",
   "BIRLACAP": "2027-01-04",
-  "ATOMBERG": "2026-12-28",
+  "ATOMBERG": "2027-01-04",
   "PRISMOYO": "2027-01-01"
  },
  "shareholding_retry_after": {
@@ -339,8 +339,8 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-27T19:34Z",
- "last_statements_ok": 50,
+ "last_batch_at": "2026-12-27T21:14Z",
+ "last_statements_ok": 70,
  "last_statements_fail": 0,
  "last_shareholding_ok": 186,
  "last_shareholding_fail": 0,
@@ -437,14 +437,14 @@
   },
   "TCC": {
    "count": 0,
-   "last_on": "2026-12-21",
-   "retry_after": "2026-12-28",
+   "last_on": "2026-12-28",
+   "retry_after": "2027-01-04",
    "note": "quote only, no results"
   },
   "AARNAV": {
    "count": 0,
-   "last_on": "2026-12-21",
-   "retry_after": "2026-12-28",
+   "last_on": "2026-12-28",
+   "retry_after": "2027-01-04",
    "note": "quote only, no results"
   },
   "DISAQ": {
@@ -2098,10 +2098,10 @@
    "note": "quote only, no results"
   },
   "HEGRAPHITE": {
-   "count": 3,
-   "last_on": "2026-12-27",
-   "retry_after": "2026-12-28",
-   "note": "no statement source answered"
+   "count": 0,
+   "last_on": "2026-12-28",
+   "retry_after": "2027-01-04",
+   "note": "quote only, no results"
   },
   "08QPR": {
    "count": 0,
@@ -2146,10 +2146,10 @@
    "note": "quote only, no results"
   },
   "INTEGRIS": {
-   "count": 3,
-   "last_on": "2026-12-27",
-   "retry_after": "2026-12-28",
-   "note": "no statement source answered"
+   "count": 0,
+   "last_on": "2026-12-28",
+   "retry_after": "2027-01-04",
+   "note": "quote only, no results"
   },
   "TIERAMET": {
    "count": 0,
@@ -2254,10 +2254,10 @@
    "note": "quote only, no results"
   },
   "ATOMBERG": {
-   "count": 3,
-   "last_on": "2026-12-27",
-   "retry_after": "2026-12-28",
-   "note": "no statement source answered"
+   "count": 0,
+   "last_on": "2026-12-28",
+   "retry_after": "2027-01-04",
+   "note": "quote only, no results"
   },
   "PRISMOYO": {
    "count": 0,
