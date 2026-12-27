@@ -1,6 +1,8 @@
 {
  "incomplete": {
   "statements": [
+   "ARTEMISMED",
+   "BIRLACAP",
    "POWERIETF",
    "FOODLINK",
    "ZMILGFIN",
@@ -198,16 +200,14 @@
    "ESG",
    "ESENSEX",
    "EQUAL50ADD",
-   "EQUAL200",
-   "ENERGYAXIS",
-   "ENERGY"
+   "EQUAL200"
   ]
  },
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-12-27T00:30Z",
-   "fails": 69,
+   "cooldown_until": "2026-12-28T01:16Z",
+   "fails": 70,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
@@ -569,12 +569,12 @@
   },
   "statements:ARTEMISMED": {
    "kind": "statements",
-   "last_on": "2026-12-21",
+   "last_on": "2026-12-28",
    "note": "quote only, no results",
-   "retry_after": "2026-12-28",
+   "retry_after": "2027-01-04",
    "since": "2026-11-16",
    "ticker": "ARTEMISMED",
-   "tries": 6
+   "tries": 7
   },
   "statements:ATOMBERG": {
    "kind": "statements",
@@ -740,12 +740,12 @@
   },
   "statements:BIRLACAP": {
    "kind": "statements",
-   "last_on": "2026-12-27",
-   "note": "no statement source answered",
-   "retry_after": "2026-12-28",
+   "last_on": "2026-12-28",
+   "note": "quote only, no results",
+   "retry_after": "2027-01-04",
    "since": "2026-12-24",
    "ticker": "BIRLACAP",
-   "tries": 4
+   "tries": 5
   },
   "statements:BIRLATOTAL": {
    "kind": "statements",
