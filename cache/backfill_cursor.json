@@ -13,12 +13,12 @@
   "SANCF": "2026-12-23",
   "SUVID-RE": "2026-11-22",
   "ARTEMISMED": "2027-01-04",
-  "SINGERIND": "2026-12-28",
+  "SINGERIND": "2027-01-04",
   "TCC": "2027-01-04",
   "AARNAV": "2027-01-04",
-  "DISAQ": "2026-12-28",
-  "ELCIDIN": "2026-12-28",
-  "GOLDENTOBC": "2026-12-28",
+  "DISAQ": "2027-01-04",
+  "ELCIDIN": "2027-01-04",
+  "GOLDENTOBC": "2027-01-04",
   "GUJRAFFIA": "2026-12-30",
   "IL&FSTRANS": "2026-12-30",
   "LAKPRE": "2026-12-29",
@@ -109,7 +109,7 @@
   "HDFCQUAL": "2026-12-24",
   "HDFCSENSEX": "2026-12-31",
   "HDFCSML250": "2026-12-31",
-  "HDFCVALUE": "2026-12-28",
+  "HDFCVALUE": "2027-01-04",
   "HEALTHADD": "2026-12-31",
   "HEALTHAXIS": "2026-12-31",
   "HEALTHCARE": "2026-12-31",
@@ -276,7 +276,7 @@
   "BANKCASE": "2026-12-31",
   "TSIFDG": "2026-12-21",
   "IDFSENSEXE": "2026-12-31",
-  "FRONTCORP": "2026-12-28",
+  "FRONTCORP": "2027-01-04",
   "LOWVOL": "2026-12-29",
   "BNKETFAXIS": "2026-12-18",
   "NATPLY": "2026-12-31",
@@ -293,7 +293,7 @@
   "IGLFXPL-B": "2026-12-22",
   "HEGRAPHITE": "2027-01-04",
   "08QPR": "2026-12-31",
-  "INDINFRA": "2026-12-28",
+  "INDINFRA": "2027-01-04",
   "MATANGI": "2026-12-29",
   "MONOMARK": "2026-12-30",
   "SWARA": "2026-12-30",
@@ -303,7 +303,7 @@
   "TIERAMET": "2027-01-01",
   "TMCINDIA": "2027-01-01",
   "TRAVELPLUS": "2027-01-01",
-  "GUJVICTORY": "2026-12-28",
+  "GUJVICTORY": "2027-01-04",
   "RDRL": "2026-12-28",
   "IVZBSEBK10": "2026-12-28",
   "MEHTAHITEC": "2026-12-29",
@@ -339,8 +339,8 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-27T21:14Z",
- "last_statements_ok": 70,
+ "last_batch_at": "2026-12-27T23:17Z",
+ "last_statements_ok": 50,
  "last_statements_fail": 0,
  "last_shareholding_ok": 186,
  "last_shareholding_fail": 0,
@@ -431,8 +431,8 @@
   },
   "SINGERIND": {
    "count": 0,
-   "last_on": "2026-12-21",
-   "retry_after": "2026-12-28",
+   "last_on": "2026-12-28",
+   "retry_after": "2027-01-04",
    "note": "quote only, no results"
   },
   "TCC": {
@@ -449,20 +449,20 @@
   },
   "DISAQ": {
    "count": 0,
-   "last_on": "2026-12-21",
-   "retry_after": "2026-12-28",
+   "last_on": "2026-12-28",
+   "retry_after": "2027-01-04",
    "note": "quote only, no results"
   },
   "ELCIDIN": {
    "count": 0,
-   "last_on": "2026-12-21",
-   "retry_after": "2026-12-28",
+   "last_on": "2026-12-28",
+   "retry_after": "2027-01-04",
    "note": "quote only, no results"
   },
   "GOLDENTOBC": {
    "count": 0,
-   "last_on": "2026-12-21",
-   "retry_after": "2026-12-28",
+   "last_on": "2026-12-28",
+   "retry_after": "2027-01-04",
    "note": "quote only, no results"
   },
   "GUJRAFFIA": {
@@ -1007,8 +1007,8 @@
   },
   "HDFCVALUE": {
    "count": 0,
-   "last_on": "2026-12-21",
-   "retry_after": "2026-12-28",
+   "last_on": "2026-12-28",
+   "retry_after": "2027-01-04",
    "note": "quote only, no results"
   },
   "HEALTHADD": {
@@ -2009,8 +2009,8 @@
   },
   "FRONTCORP": {
    "count": 0,
-   "last_on": "2026-12-21",
-   "retry_after": "2026-12-28",
+   "last_on": "2026-12-28",
+   "retry_after": "2027-01-04",
    "note": "quote only, no results"
   },
   "LOWVOL": {
@@ -2111,8 +2111,8 @@
   },
   "INDINFRA": {
    "count": 0,
-   "last_on": "2026-12-21",
-   "retry_after": "2026-12-28",
+   "last_on": "2026-12-28",
+   "retry_after": "2027-01-04",
    "note": "quote only, no results"
   },
   "MATANGI": {
@@ -2171,8 +2171,8 @@
   },
   "GUJVICTORY": {
    "count": 0,
-   "last_on": "2026-12-21",
-   "retry_after": "2026-12-28",
+   "last_on": "2026-12-28",
+   "retry_after": "2027-01-04",
    "note": "quote only, no results"
   },
   "RDRL": {
