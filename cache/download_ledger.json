@@ -1,6 +1,12 @@
 {
  "incomplete": {
   "statements": [
+   "RAJVIR",
+   "ORTEL",
+   "MILEGEARS",
+   "MEHTAHITEC",
+   "MATANGI",
+   "LAKPRE",
    "INDINFRA",
    "HDFCVALUE",
    "FRONTCORP",
@@ -194,30 +200,24 @@
    "GROWWRAIL",
    "GROWWPOWER",
    "GROWWHOSPI",
-   "GROWWDEFNC",
-   "CONSUMAXIS",
-   "BIRLATOTAL",
-   "LALBABA",
-   "FIBE",
-   "ENCUBE",
-   "MSCIADD"
+   "GROWWDEFNC"
   ]
  },
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-12-28T01:16Z",
-   "fails": 70,
+   "cooldown_until": "2026-12-29T00:52Z",
+   "fails": 71,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
-   "cooldown_until": "2026-12-28T16:55Z",
-   "fails": 144,
+   "cooldown_until": "2026-12-29T00:52Z",
+   "fails": 145,
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE results": {
-   "cooldown_until": "2026-12-28T02:55Z",
-   "fails": 5,
+   "cooldown_until": "2026-12-29T00:52Z",
+   "fails": 6,
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE shareholding": {
@@ -755,6 +755,15 @@
    "since": "2026-11-17",
    "ticker": "BIRLATOTAL",
    "tries": 6
+  },
+  "statements:BIRLATR": {
+   "kind": "statements",
+   "last_on": "2026-12-29",
+   "note": "no statement source answered",
+   "retry_after": "2026-12-30",
+   "since": "2026-12-29",
+   "ticker": "BIRLATR",
+   "tries": 1
   },
   "statements:BNKETFAXIS": {
    "kind": "statements",
@@ -1658,12 +1667,12 @@
   },
   "statements:LAKPRE": {
    "kind": "statements",
-   "last_on": "2026-12-22",
+   "last_on": "2026-12-29",
    "note": "quote only, no results",
-   "retry_after": "2026-12-29",
+   "retry_after": "2027-01-05",
    "since": "2026-11-16",
    "ticker": "LAKPRE",
-   "tries": 6
+   "tries": 7
   },
   "statements:LALBABA": {
    "kind": "statements",
@@ -1793,21 +1802,21 @@
   },
   "statements:MATANGI": {
    "kind": "statements",
-   "last_on": "2026-12-22",
+   "last_on": "2026-12-29",
    "note": "quote only, no results",
-   "retry_after": "2026-12-29",
+   "retry_after": "2027-01-05",
    "since": "2026-12-15",
    "ticker": "MATANGI",
-   "tries": 2
+   "tries": 3
   },
   "statements:MEHTAHITEC": {
    "kind": "statements",
-   "last_on": "2026-12-22",
+   "last_on": "2026-12-29",
    "note": "quote only, no results",
-   "retry_after": "2026-12-29",
+   "retry_after": "2027-01-05",
    "since": "2026-12-22",
    "ticker": "MEHTAHITEC",
-   "tries": 1
+   "tries": 2
   },
   "statements:METAL": {
    "kind": "statements",
@@ -1919,12 +1928,12 @@
   },
   "statements:MILEGEARS": {
    "kind": "statements",
-   "last_on": "2026-12-22",
+   "last_on": "2026-12-29",
    "note": "quote only, no results",
-   "retry_after": "2026-12-29",
+   "retry_after": "2027-01-05",
    "since": "2026-12-22",
    "ticker": "MILEGEARS",
-   "tries": 1
+   "tries": 2
   },
   "statements:MOCAPITAL": {
    "kind": "statements",
@@ -2387,12 +2396,21 @@
   },
   "statements:ORTEL": {
    "kind": "statements",
-   "last_on": "2026-12-22",
+   "last_on": "2026-12-29",
    "note": "quote only, no results",
-   "retry_after": "2026-12-29",
+   "retry_after": "2027-01-05",
    "since": "2026-11-16",
    "ticker": "ORTEL",
-   "tries": 6
+   "tries": 7
+  },
+  "statements:PANTHAORA": {
+   "kind": "statements",
+   "last_on": "2026-12-29",
+   "note": "no statement source answered",
+   "retry_after": "2026-12-30",
+   "since": "2026-12-29",
+   "ticker": "PANTHAORA",
+   "tries": 1
   },
   "statements:PHARMABEES": {
    "kind": "statements",
@@ -2522,12 +2540,12 @@
   },
   "statements:RAJVIR": {
    "kind": "statements",
-   "last_on": "2026-12-22",
+   "last_on": "2026-12-29",
    "note": "quote only, no results",
-   "retry_after": "2026-12-29",
+   "retry_after": "2027-01-05",
    "since": "2026-11-16",
    "ticker": "RAJVIR",
-   "tries": 6
+   "tries": 7
   },
   "statements:RALEGRA": {
    "kind": "statements",
