@@ -1,6 +1,19 @@
 {
  "incomplete": {
   "statements": [
+   "LOWVOL",
+   "SCBL",
+   "RRPDEFENSE",
+   "RDRL",
+   "KLIFESTYL",
+   "IVZBSEBK10",
+   "MOQUALITY",
+   "HDFCLOWVOL",
+   "ENEXT50",
+   "HDFCQUAL",
+   "ELMDIV",
+   "EBANK10",
+   "DATIWARE",
    "RAJVIR",
    "ORTEL",
    "MILEGEARS",
@@ -187,20 +200,7 @@
    "HDFCPVTBAN",
    "HDFCPSUBK",
    "HDFCNIMEG",
-   "HDFCNIFTY",
-   "HDFCNIFIT",
-   "HDFCNIFBAN",
-   "HDFCNIF100",
-   "HDFCNEXT50",
-   "HDFCMOMENT",
-   "HDFCMID150",
-   "HDFCGROWTH",
-   "HDFCBSE500",
-   "HARCR",
-   "GROWWRAIL",
-   "GROWWPOWER",
-   "GROWWHOSPI",
-   "GROWWDEFNC"
+   "HDFCNIFTY"
   ]
  },
  "needs_person": {},
@@ -875,12 +875,12 @@
   },
   "statements:DATIWARE": {
    "kind": "statements",
-   "last_on": "2026-12-11",
+   "last_on": "2026-12-29",
    "note": "quote only, no results",
-   "retry_after": "2026-12-18",
+   "retry_after": "2027-01-05",
    "since": "2026-11-17",
    "ticker": "DATIWARE",
-   "tries": 4
+   "tries": 5
   },
   "statements:DEFENCE": {
    "kind": "statements",
@@ -929,12 +929,12 @@
   },
   "statements:EBANK10": {
    "kind": "statements",
-   "last_on": "2026-12-17",
+   "last_on": "2026-12-29",
    "note": "quote only, no results",
-   "retry_after": "2026-12-24",
+   "retry_after": "2027-01-05",
    "since": "2026-11-17",
    "ticker": "EBANK10",
-   "tries": 5
+   "tries": 6
   },
   "statements:ECAPINSURE": {
    "kind": "statements",
@@ -956,12 +956,12 @@
   },
   "statements:ELMDIV": {
    "kind": "statements",
-   "last_on": "2026-12-17",
+   "last_on": "2026-12-29",
    "note": "quote only, no results",
-   "retry_after": "2026-12-24",
+   "retry_after": "2027-01-05",
    "since": "2026-11-16",
    "ticker": "ELMDIV",
-   "tries": 5
+   "tries": 6
   },
   "statements:ENCUBE": {
    "kind": "statements",
@@ -992,12 +992,12 @@
   },
   "statements:ENEXT50": {
    "kind": "statements",
-   "last_on": "2026-12-18",
+   "last_on": "2026-12-29",
    "note": "quote only, no results",
-   "retry_after": "2026-12-25",
+   "retry_after": "2027-01-05",
    "since": "2026-11-16",
    "ticker": "ENEXT50",
-   "tries": 5
+   "tries": 6
   },
   "statements:EQUAL200": {
    "kind": "statements",
@@ -1217,12 +1217,12 @@
   },
   "statements:HDFCLOWVOL": {
    "kind": "statements",
-   "last_on": "2026-12-18",
+   "last_on": "2026-12-29",
    "note": "quote only, no results",
-   "retry_after": "2026-12-25",
+   "retry_after": "2027-01-05",
    "since": "2026-11-16",
    "ticker": "HDFCLOWVOL",
-   "tries": 5
+   "tries": 6
   },
   "statements:HDFCMID150": {
    "kind": "statements",
@@ -1316,12 +1316,12 @@
   },
   "statements:HDFCQUAL": {
    "kind": "statements",
-   "last_on": "2026-12-17",
+   "last_on": "2026-12-29",
    "note": "quote only, no results",
-   "retry_after": "2026-12-24",
+   "retry_after": "2027-01-05",
    "since": "2026-11-16",
    "ticker": "HDFCQUAL",
-   "tries": 5
+   "tries": 6
   },
   "statements:HDFCSENSEX": {
    "kind": "statements",
@@ -1604,12 +1604,12 @@
   },
   "statements:IVZBSEBK10": {
    "kind": "statements",
-   "last_on": "2026-12-21",
+   "last_on": "2026-12-29",
    "note": "quote only, no results",
-   "retry_after": "2026-12-28",
+   "retry_after": "2027-01-05",
    "since": "2026-12-21",
    "ticker": "IVZBSEBK10",
-   "tries": 1
+   "tries": 2
   },
   "statements:IVZSENSEX": {
    "kind": "statements",
@@ -1658,12 +1658,12 @@
   },
   "statements:KLIFESTYL": {
    "kind": "statements",
-   "last_on": "2026-12-21",
+   "last_on": "2026-12-29",
    "note": "quote only, no results",
-   "retry_after": "2026-12-28",
+   "retry_after": "2027-01-05",
    "since": "2026-11-16",
    "ticker": "KLIFESTYL",
-   "tries": 5
+   "tries": 6
   },
   "statements:LAKPRE": {
    "kind": "statements",
@@ -1730,12 +1730,12 @@
   },
   "statements:LOWVOL": {
    "kind": "statements",
-   "last_on": "2026-12-22",
+   "last_on": "2026-12-29",
    "note": "quote only, no results",
-   "retry_after": "2026-12-29",
+   "retry_after": "2027-01-05",
    "since": "2026-11-17",
    "ticker": "LOWVOL",
-   "tries": 5
+   "tries": 6
   },
   "statements:LOWVOLIETF": {
    "kind": "statements",
@@ -2099,12 +2099,12 @@
   },
   "statements:MOQUALITY": {
    "kind": "statements",
-   "last_on": "2026-12-18",
+   "last_on": "2026-12-29",
    "note": "quote only, no results",
-   "retry_after": "2026-12-25",
+   "retry_after": "2027-01-05",
    "since": "2026-11-16",
    "ticker": "MOQUALITY",
-   "tries": 5
+   "tries": 6
   },
   "statements:MOREALTY": {
    "kind": "statements",
@@ -2567,21 +2567,21 @@
   },
   "statements:RDRL": {
    "kind": "statements",
-   "last_on": "2026-12-21",
+   "last_on": "2026-12-29",
    "note": "quote only, no results",
-   "retry_after": "2026-12-28",
+   "retry_after": "2027-01-05",
    "since": "2026-12-21",
    "ticker": "RDRL",
-   "tries": 1
+   "tries": 2
   },
   "statements:RRPDEFENSE": {
    "kind": "statements",
-   "last_on": "2026-12-21",
+   "last_on": "2026-12-29",
    "note": "quote only, no results",
-   "retry_after": "2026-12-28",
+   "retry_after": "2027-01-05",
    "since": "2026-11-16",
    "ticker": "RRPDEFENSE",
-   "tries": 5
+   "tries": 6
   },
   "statements:SANCF": {
    "kind": "statements",
@@ -2702,12 +2702,12 @@
   },
   "statements:SCBL": {
    "kind": "statements",
-   "last_on": "2026-12-21",
+   "last_on": "2026-12-29",
    "note": "quote only, no results",
-   "retry_after": "2026-12-28",
+   "retry_after": "2027-01-05",
    "since": "2026-11-16",
    "ticker": "SCBL",
-   "tries": 5
+   "tries": 6
   },
   "statements:SCOOBEEDAY": {
    "kind": "statements",

@@ -73,10 +73,10 @@
   "DEFENCE": "2026-12-30",
   "DIVIDEND": "2026-12-30",
   "ECAPINSURE": "2026-12-30",
-  "ELMDIV": "2026-12-24",
+  "ELMDIV": "2027-01-05",
   "ENERGY": "2026-12-30",
   "ENERGYAXIS": "2026-12-30",
-  "ENEXT50": "2026-12-25",
+  "ENEXT50": "2027-01-05",
   "EQUAL200": "2026-12-30",
   "EQUAL50": "2026-12-31",
   "EQUAL50ADD": "2026-12-30",
@@ -95,7 +95,7 @@
   "HARCR": "2026-12-31",
   "HDFCBSE500": "2026-12-31",
   "HDFCGROWTH": "2026-12-31",
-  "HDFCLOWVOL": "2026-12-25",
+  "HDFCLOWVOL": "2027-01-05",
   "HDFCMID150": "2026-12-31",
   "HDFCMOMENT": "2026-12-31",
   "HDFCNEXT50": "2026-12-31",
@@ -106,7 +106,7 @@
   "HDFCNIMEG": "2026-12-31",
   "HDFCPSUBK": "2026-12-31",
   "HDFCPVTBAN": "2026-12-31",
-  "HDFCQUAL": "2026-12-24",
+  "HDFCQUAL": "2027-01-05",
   "HDFCSENSEX": "2026-12-31",
   "HDFCSML250": "2026-12-31",
   "HDFCVALUE": "2027-01-04",
@@ -171,7 +171,7 @@
   "MON100": "2026-12-31",
   "MONIFTY500": "2026-12-31",
   "MONQ50": "2026-12-31",
-  "MOQUALITY": "2026-12-25",
+  "MOQUALITY": "2027-01-05",
   "MOREALTY": "2026-12-31",
   "MOSMALL250": "2026-12-31",
   "MOVALUE": "2026-12-31",
@@ -205,7 +205,7 @@
   "RAJVIR": "2027-01-05",
   "11QPR": "2026-12-30",
   "ABSLMSCIN": "2026-12-30",
-  "KLIFESTYL": "2026-12-28",
+  "KLIFESTYL": "2027-01-05",
   "PHARMABEES": "2026-12-31",
   "PSUBANK": "2026-12-31",
   "PSUBANKADD": "2026-12-31",
@@ -217,12 +217,12 @@
   "QUAL30IETF": "2026-12-31",
   "RALEGRA": "2026-12-31",
   "RAMGOPOLY": "2026-12-31",
-  "RRPDEFENSE": "2026-12-28",
+  "RRPDEFENSE": "2027-01-05",
   "SBIMIDMOM": "2026-12-31",
   "SBISENSEX": "2026-12-31",
   "SBISMLETF": "2026-12-31",
   "SBIVALETF": "2026-12-31",
-  "SCBL": "2026-12-28",
+  "SCBL": "2027-01-05",
   "SCOOBEEDAY": "2026-12-31",
   "SECLEDBETA": "2026-12-31",
   "SEL": "2026-12-31",
@@ -264,8 +264,8 @@
   "LICNETFSEN": "2026-12-31",
   "MSCIADD": "2026-12-30",
   "SBIDEFETF": "2026-12-31",
-  "DATIWARE": "2026-12-18",
-  "EBANK10": "2026-12-24",
+  "DATIWARE": "2027-01-05",
+  "EBANK10": "2027-01-05",
   "JAYTEX": "2026-11-24",
   "PHARMAIETF": "2026-12-31",
   "SBIBANKNIF": "2026-12-31",
@@ -277,7 +277,7 @@
   "TSIFDG": "2026-12-21",
   "IDFSENSEXE": "2026-12-31",
   "FRONTCORP": "2027-01-04",
-  "LOWVOL": "2026-12-29",
+  "LOWVOL": "2027-01-05",
   "BNKETFAXIS": "2026-12-18",
   "NATPLY": "2026-12-31",
   "ISIFHLSG": "2026-11-26",
@@ -304,8 +304,8 @@
   "TMCINDIA": "2027-01-01",
   "TRAVELPLUS": "2027-01-01",
   "GUJVICTORY": "2027-01-04",
-  "RDRL": "2026-12-28",
-  "IVZBSEBK10": "2026-12-28",
+  "RDRL": "2027-01-05",
+  "IVZBSEBK10": "2027-01-05",
   "MEHTAHITEC": "2027-01-05",
   "MILEGEARS": "2027-01-05",
   "INCRDFIN": "2026-12-30",
@@ -341,9 +341,9 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-28T19:10Z",
- "last_statements_ok": 69,
- "last_statements_fail": 2,
+ "last_batch_at": "2026-12-28T20:28Z",
+ "last_statements_ok": 60,
+ "last_statements_fail": 0,
  "last_shareholding_ok": 185,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
@@ -795,8 +795,8 @@
   },
   "ELMDIV": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-29",
+   "retry_after": "2027-01-05",
    "note": "quote only, no results"
   },
   "ENERGY": {
@@ -813,8 +813,8 @@
   },
   "ENEXT50": {
    "count": 0,
-   "last_on": "2026-12-18",
-   "retry_after": "2026-12-25",
+   "last_on": "2026-12-29",
+   "retry_after": "2027-01-05",
    "note": "quote only, no results"
   },
   "EQUAL200": {
@@ -927,8 +927,8 @@
   },
   "HDFCLOWVOL": {
    "count": 0,
-   "last_on": "2026-12-18",
-   "retry_after": "2026-12-25",
+   "last_on": "2026-12-29",
+   "retry_after": "2027-01-05",
    "note": "quote only, no results"
   },
   "HDFCMID150": {
@@ -993,8 +993,8 @@
   },
   "HDFCQUAL": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-29",
+   "retry_after": "2027-01-05",
    "note": "quote only, no results"
   },
   "HDFCSENSEX": {
@@ -1383,8 +1383,8 @@
   },
   "MOQUALITY": {
    "count": 0,
-   "last_on": "2026-12-18",
-   "retry_after": "2026-12-25",
+   "last_on": "2026-12-29",
+   "retry_after": "2027-01-05",
    "note": "quote only, no results"
   },
   "MOREALTY": {
@@ -1587,8 +1587,8 @@
   },
   "KLIFESTYL": {
    "count": 0,
-   "last_on": "2026-12-21",
-   "retry_after": "2026-12-28",
+   "last_on": "2026-12-29",
+   "retry_after": "2027-01-05",
    "note": "quote only, no results"
   },
   "PHARMABEES": {
@@ -1659,8 +1659,8 @@
   },
   "RRPDEFENSE": {
    "count": 0,
-   "last_on": "2026-12-21",
-   "retry_after": "2026-12-28",
+   "last_on": "2026-12-29",
+   "retry_after": "2027-01-05",
    "note": "quote only, no results"
   },
   "SBIMIDMOM": {
@@ -1689,8 +1689,8 @@
   },
   "SCBL": {
    "count": 0,
-   "last_on": "2026-12-21",
-   "retry_after": "2026-12-28",
+   "last_on": "2026-12-29",
+   "retry_after": "2027-01-05",
    "note": "quote only, no results"
   },
   "SCOOBEEDAY": {
@@ -1941,14 +1941,14 @@
   },
   "DATIWARE": {
    "count": 0,
-   "last_on": "2026-12-11",
-   "retry_after": "2026-12-18",
+   "last_on": "2026-12-29",
+   "retry_after": "2027-01-05",
    "note": "quote only, no results"
   },
   "EBANK10": {
    "count": 0,
-   "last_on": "2026-12-17",
-   "retry_after": "2026-12-24",
+   "last_on": "2026-12-29",
+   "retry_after": "2027-01-05",
    "note": "quote only, no results"
   },
   "JAYTEX": {
@@ -2019,8 +2019,8 @@
   },
   "LOWVOL": {
    "count": 0,
-   "last_on": "2026-12-22",
-   "retry_after": "2026-12-29",
+   "last_on": "2026-12-29",
+   "retry_after": "2027-01-05",
    "note": "quote only, no results"
   },
   "BNKETFAXIS": {
@@ -2181,14 +2181,14 @@
   },
   "RDRL": {
    "count": 0,
-   "last_on": "2026-12-21",
-   "retry_after": "2026-12-28",
+   "last_on": "2026-12-29",
+   "retry_after": "2027-01-05",
    "note": "quote only, no results"
   },
   "IVZBSEBK10": {
    "count": 0,
-   "last_on": "2026-12-21",
-   "retry_after": "2026-12-28",
+   "last_on": "2026-12-29",
+   "retry_after": "2027-01-05",
    "note": "quote only, no results"
   },
   "MEHTAHITEC": {
