@@ -1,6 +1,8 @@
 {
  "incomplete": {
   "statements": [
+   "SBISENXT50",
+   "SBIBSE100",
    "LOWVOL",
    "SCBL",
    "RRPDEFENSE",
@@ -198,16 +200,14 @@
    "HDFCSML250",
    "HDFCSENSEX",
    "HDFCPVTBAN",
-   "HDFCPSUBK",
-   "HDFCNIMEG",
-   "HDFCNIFTY"
+   "HDFCPSUBK"
   ]
  },
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-12-29T00:52Z",
-   "fails": 71,
+   "cooldown_until": "2026-12-30T00:59Z",
+   "fails": 72,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
@@ -216,9 +216,9 @@
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE results": {
-   "cooldown_until": "2026-12-29T00:52Z",
-   "fails": 6,
-   "last_error": "skipped after repeated failures in this run"
+   "cooldown_until": "",
+   "fails": 0,
+   "last_error": ""
   },
   "NSE shareholding": {
    "cooldown_until": "",
@@ -758,12 +758,12 @@
   },
   "statements:BIRLATR": {
    "kind": "statements",
-   "last_on": "2026-12-29",
+   "last_on": "2026-12-30",
    "note": "no statement source answered",
-   "retry_after": "2026-12-30",
+   "retry_after": "2026-12-31",
    "since": "2026-12-29",
    "ticker": "BIRLATR",
-   "tries": 1
+   "tries": 2
   },
   "statements:BNKETFAXIS": {
    "kind": "statements",
@@ -2405,12 +2405,12 @@
   },
   "statements:PANTHAORA": {
    "kind": "statements",
-   "last_on": "2026-12-29",
+   "last_on": "2026-12-30",
    "note": "no statement source answered",
-   "retry_after": "2026-12-30",
+   "retry_after": "2026-12-31",
    "since": "2026-12-29",
    "ticker": "PANTHAORA",
-   "tries": 1
+   "tries": 2
   },
   "statements:PHARMABEES": {
    "kind": "statements",
@@ -2603,12 +2603,12 @@
   },
   "statements:SBIBSE100": {
    "kind": "statements",
-   "last_on": "2026-12-27",
-   "note": "no statement source answered",
-   "retry_after": "2026-12-30",
+   "last_on": "2026-12-30",
+   "note": "quote only, no results",
+   "retry_after": "2027-01-06",
    "since": "2026-12-23",
    "ticker": "SBIBSE100",
-   "tries": 5
+   "tries": 6
   },
   "statements:SBIDEFETF": {
    "kind": "statements",
@@ -2675,12 +2675,12 @@
   },
   "statements:SBISENXT50": {
    "kind": "statements",
-   "last_on": "2026-12-27",
-   "note": "no statement source answered",
-   "retry_after": "2026-12-30",
+   "last_on": "2026-12-30",
+   "note": "quote only, no results",
+   "retry_after": "2027-01-06",
    "since": "2026-12-23",
    "ticker": "SBISENXT50",
-   "tries": 5
+   "tries": 6
   },
   "statements:SBISMLETF": {
    "kind": "statements",
