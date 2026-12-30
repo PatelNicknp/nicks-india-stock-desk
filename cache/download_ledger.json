@@ -1,6 +1,9 @@
 {
  "incomplete": {
   "statements": [
+   "ESENSEX",
+   "BBNPNBETF",
+   "SANCF",
    "MONIFTY",
    "MOMID100",
    "FMCGIETF",
@@ -197,22 +200,19 @@
    "NIFTY1",
    "NIF100IETF",
    "NIF100BEES",
-   "NEXT50IETF",
-   "NEXT50BETA",
-   "NEXT50ADD",
-   "NEXT50"
+   "NEXT50IETF"
   ]
  },
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-12-30T00:59Z",
-   "fails": 72,
+   "cooldown_until": "2026-12-30T21:24Z",
+   "fails": 73,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
-   "cooldown_until": "2026-12-30T13:27Z",
-   "fails": 150,
+   "cooldown_until": "2026-12-30T21:24Z",
+   "fails": 151,
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE results": {
@@ -242,8 +242,8 @@
   },
   "Yahoo NS": {
    "cooldown_until": "",
-   "fails": 0,
-   "last_error": ""
+   "fails": 1,
+   "last_error": "skipped after repeated failures in this run"
   }
  },
  "stalls": {
@@ -713,12 +713,12 @@
   },
   "statements:BBNPNBETF": {
    "kind": "statements",
-   "last_on": "2026-12-23",
+   "last_on": "2026-12-30",
    "note": "quote only, no results",
-   "retry_after": "2026-12-30",
+   "retry_after": "2027-01-06",
    "since": "2026-11-16",
    "ticker": "BBNPNBETF",
-   "tries": 6
+   "tries": 7
   },
   "statements:BFSI": {
    "kind": "statements",
@@ -1028,12 +1028,12 @@
   },
   "statements:ESENSEX": {
    "kind": "statements",
-   "last_on": "2026-12-23",
+   "last_on": "2026-12-30",
    "note": "quote only, no results",
-   "retry_after": "2026-12-30",
+   "retry_after": "2027-01-06",
    "since": "2026-11-16",
    "ticker": "ESENSEX",
-   "tries": 6
+   "tries": 7
   },
   "statements:ESG": {
    "kind": "statements",
@@ -1502,6 +1502,15 @@
    "since": "2026-11-16",
    "ticker": "INFRAIETF",
    "tries": 6
+  },
+  "statements:INFRAIND": {
+   "kind": "statements",
+   "last_on": "2026-12-30",
+   "note": "no statement source answered",
+   "retry_after": "2026-12-31",
+   "since": "2026-12-30",
+   "ticker": "INFRAIND",
+   "tries": 1
   },
   "statements:INSURADD": {
    "kind": "statements",
@@ -2340,6 +2349,15 @@
    "ticker": "NIFTYQLITY",
    "tries": 6
   },
+  "statements:NILKANTH": {
+   "kind": "statements",
+   "last_on": "2026-12-30",
+   "note": "no statement source answered",
+   "retry_after": "2026-12-31",
+   "since": "2026-12-30",
+   "ticker": "NILKANTH",
+   "tries": 1
+  },
   "statements:NORRIS": {
    "kind": "statements",
    "last_on": "2026-12-24",
@@ -2585,12 +2603,12 @@
   },
   "statements:SANCF": {
    "kind": "statements",
-   "last_on": "2026-12-16",
+   "last_on": "2026-12-30",
    "note": "quote only, no results",
-   "retry_after": "2026-12-23",
+   "retry_after": "2027-01-06",
    "since": "2026-11-11",
    "ticker": "SANCF",
-   "tries": 5
+   "tries": 6
   },
   "statements:SBIBANKNIF": {
    "kind": "statements",
@@ -2996,6 +3014,15 @@
    "since": "2026-12-16",
    "ticker": "SWARA",
    "tries": 3
+  },
+  "statements:TANDHANENG": {
+   "kind": "statements",
+   "last_on": "2026-12-30",
+   "note": "no statement source answered",
+   "retry_after": "2026-12-31",
+   "since": "2026-12-30",
+   "ticker": "TANDHANENG",
+   "tries": 1
   },
   "statements:TCC": {
    "kind": "statements",

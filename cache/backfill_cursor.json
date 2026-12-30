@@ -10,7 +10,7 @@
   "KHAZANCHI": "2026-10-29",
   "TRANOCE": "2026-11-04",
   "POWERIETF": "2027-01-03",
-  "SANCF": "2026-12-23",
+  "SANCF": "2027-01-06",
   "SUVID-RE": "2026-11-22",
   "ARTEMISMED": "2027-01-04",
   "SINGERIND": "2027-01-04",
@@ -58,7 +58,7 @@
   "BANKNIFTY1": "2027-01-06",
   "BANKPSU": "2027-01-06",
   "BARODARY": "2027-01-06",
-  "BBNPNBETF": "2026-12-30",
+  "BBNPNBETF": "2027-01-06",
   "BFSI": "2027-01-06",
   "BHASKAGR": "2027-01-06",
   "BSE500IETF": "2027-01-06",
@@ -80,7 +80,7 @@
   "EQUAL200": "2027-01-06",
   "EQUAL50": "2026-12-31",
   "EQUAL50ADD": "2027-01-06",
-  "ESENSEX": "2026-12-30",
+  "ESENSEX": "2027-01-06",
   "ESG": "2027-01-06",
   "EVIETF": "2027-01-06",
   "EVINDIA": "2027-01-06",
@@ -322,7 +322,10 @@
   "BIRLATR": "2026-12-31",
   "PANTHAORA": "2026-12-31",
   "SILLVERTON": "2027-01-06",
-  "SVATANTRA": "2027-01-06"
+  "SVATANTRA": "2027-01-06",
+  "INFRAIND": "2026-12-31",
+  "NILKANTH": "2026-12-31",
+  "TANDHANENG": "2026-12-31"
  },
  "shareholding_retry_after": {
   "08AGG": "2026-10-27",
@@ -343,10 +346,10 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-30T11:31Z",
- "last_statements_ok": 0,
- "last_statements_fail": 0,
- "last_shareholding_ok": 186,
+ "last_batch_at": "2026-12-30T15:39Z",
+ "last_statements_ok": 12,
+ "last_statements_fail": 3,
+ "last_shareholding_ok": 182,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
   "BIRET": "2026-12-30",
@@ -358,7 +361,7 @@
   "DUMMYINXGN": "2026-12-30",
   "OLAELEC-RE": "2026-10-27",
   "APLABPP": "2026-12-30",
-  "ATLPP": "2026-12-28",
+  "ATLPP": "2026-12-30",
   "GSAILPP": "2026-12-30",
   "JAYKAYPP": "2026-12-30",
   "QDLCCPS": "2026-12-11",
@@ -373,17 +376,19 @@
   "SUVID-RE": "2026-11-17",
   "PRAXIS-RE3": "2026-12-01",
   "FRATELLIPP": "2026-12-30",
-  "INDRAYANIPP": "2026-12-23",
+  "INDRAYANIPP": "2026-12-30",
   "SMLMAH-RE": "2026-12-07",
   "SHRADDHAPP": "2026-12-16",
   "BONLON-RE": "2026-12-11",
   "ROML": "2026-12-07",
   "EVONILEPP": "2026-12-30",
   "MIHIKAPP": "2026-12-24",
-  "HOTELPOLO": "2026-12-30",
-  "CAMLIN-RE1": "2026-12-30"
+  "CAMLIN-RE1": "2026-12-30",
+  "KBUILD": "2026-12-30",
+  "SDE": "2026-12-30",
+  "SUPREET": "2026-12-30"
  },
- "last_shareholding_empty": 14,
+ "last_shareholding_empty": 18,
  "last_shareholding_skipped": 0,
  "statements_failures": {
   "BAGMANE": {
@@ -418,8 +423,8 @@
   },
   "SANCF": {
    "count": 0,
-   "last_on": "2026-12-16",
-   "retry_after": "2026-12-23",
+   "last_on": "2026-12-30",
+   "retry_after": "2027-01-06",
    "note": "quote only, no results"
   },
   "SUVID-RE": {
@@ -706,8 +711,8 @@
   },
   "BBNPNBETF": {
    "count": 0,
-   "last_on": "2026-12-23",
-   "retry_after": "2026-12-30",
+   "last_on": "2026-12-30",
+   "retry_after": "2027-01-06",
    "note": "quote only, no results"
   },
   "BFSI": {
@@ -838,8 +843,8 @@
   },
   "ESENSEX": {
    "count": 0,
-   "last_on": "2026-12-23",
-   "retry_after": "2026-12-30",
+   "last_on": "2026-12-30",
+   "retry_after": "2027-01-06",
    "note": "quote only, no results"
   },
   "ESG": {
@@ -2293,6 +2298,24 @@
    "last_on": "2026-12-30",
    "retry_after": "2027-01-06",
    "note": "quote only, no results"
+  },
+  "INFRAIND": {
+   "count": 1,
+   "last_on": "2026-12-30",
+   "retry_after": "2026-12-31",
+   "note": "no statement source answered"
+  },
+  "NILKANTH": {
+   "count": 1,
+   "last_on": "2026-12-30",
+   "retry_after": "2026-12-31",
+   "note": "no statement source answered"
+  },
+  "TANDHANENG": {
+   "count": 1,
+   "last_on": "2026-12-30",
+   "retry_after": "2026-12-31",
+   "note": "no statement source answered"
   }
  },
  "shareholding_failures": {
