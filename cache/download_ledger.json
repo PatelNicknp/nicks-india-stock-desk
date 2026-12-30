@@ -242,7 +242,7 @@
   },
   "Yahoo NS": {
    "cooldown_until": "",
-   "fails": 1,
+   "fails": 2,
    "last_error": "skipped after repeated failures in this run"
   }
  },
@@ -257,7 +257,7 @@
   },
   "statements": {
    "cooldown_until": "",
-   "runs": 0
+   "runs": 1
   }
  },
  "unavailable": {
@@ -758,12 +758,12 @@
   },
   "statements:BIRLATR": {
    "kind": "statements",
-   "last_on": "2026-12-30",
+   "last_on": "2026-12-31",
    "note": "no statement source answered",
-   "retry_after": "2026-12-31",
+   "retry_after": "2027-01-01",
    "since": "2026-12-29",
    "ticker": "BIRLATR",
-   "tries": 2
+   "tries": 3
   },
   "statements:BNKETFAXIS": {
    "kind": "statements",
@@ -1505,12 +1505,12 @@
   },
   "statements:INFRAIND": {
    "kind": "statements",
-   "last_on": "2026-12-30",
+   "last_on": "2026-12-31",
    "note": "no statement source answered",
-   "retry_after": "2026-12-31",
+   "retry_after": "2027-01-01",
    "since": "2026-12-30",
    "ticker": "INFRAIND",
-   "tries": 1
+   "tries": 2
   },
   "statements:INSURADD": {
    "kind": "statements",
@@ -2351,12 +2351,12 @@
   },
   "statements:NILKANTH": {
    "kind": "statements",
-   "last_on": "2026-12-30",
+   "last_on": "2026-12-31",
    "note": "no statement source answered",
-   "retry_after": "2026-12-31",
+   "retry_after": "2027-01-01",
    "since": "2026-12-30",
    "ticker": "NILKANTH",
-   "tries": 1
+   "tries": 2
   },
   "statements:NORRIS": {
    "kind": "statements",
@@ -2402,6 +2402,15 @@
    "since": "2026-11-16",
    "ticker": "OIVL",
    "tries": 6
+  },
+  "statements:OLIL": {
+   "kind": "statements",
+   "last_on": "2026-12-31",
+   "note": "no statement source answered",
+   "retry_after": "2027-01-01",
+   "since": "2026-12-31",
+   "ticker": "OLIL",
+   "tries": 1
   },
   "statements:ORIENTTR": {
    "kind": "statements",
@@ -3017,12 +3026,12 @@
   },
   "statements:TANDHANENG": {
    "kind": "statements",
-   "last_on": "2026-12-30",
+   "last_on": "2026-12-31",
    "note": "no statement source answered",
-   "retry_after": "2026-12-31",
+   "retry_after": "2027-01-01",
    "since": "2026-12-30",
    "ticker": "TANDHANENG",
-   "tries": 1
+   "tries": 2
   },
   "statements:TCC": {
    "kind": "statements",
@@ -3140,6 +3149,15 @@
    "since": "2026-12-18",
    "ticker": "TRAVELPLUS",
    "tries": 2
+  },
+  "statements:TRIVENIPT": {
+   "kind": "statements",
+   "last_on": "2026-12-31",
+   "note": "no statement source answered",
+   "retry_after": "2027-01-01",
+   "since": "2026-12-31",
+   "ticker": "TRIVENIPT",
+   "tries": 1
   },
   "statements:TSIFDG": {
    "kind": "statements",
