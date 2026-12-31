@@ -37,7 +37,7 @@
   "11MPD": "2027-01-06",
   "11MPR": "2027-01-06",
   "11QPD": "2027-01-06",
-  "ABSL10BANK": "2026-12-29",
+  "ABSL10BANK": "2027-01-07",
   "ABSLBANETF": "2027-01-06",
   "ABSLNN50ET": "2027-01-06",
   "ABSLPSE": "2027-01-06",
@@ -65,7 +65,7 @@
   "BSLNIFTY": "2027-01-06",
   "BSLSENETFG": "2027-01-06",
   "COMMOIETF": "2027-01-06",
-  "CONSUMAXIS": "2026-12-31",
+  "CONSUMAXIS": "2027-01-07",
   "CONSUMER": "2027-01-06",
   "CONSUMIETF": "2027-01-06",
   "CONTCHM": "2026-12-28",
@@ -78,7 +78,7 @@
   "ENERGYAXIS": "2027-01-06",
   "ENEXT50": "2027-01-05",
   "EQUAL200": "2027-01-06",
-  "EQUAL50": "2026-12-31",
+  "EQUAL50": "2027-01-07",
   "EQUAL50ADD": "2027-01-06",
   "ESENSEX": "2027-01-06",
   "ESG": "2027-01-06",
@@ -115,7 +115,7 @@
   "HEALTHCARE": "2027-01-07",
   "HEALTHIETF": "2027-01-07",
   "HEALTHY": "2027-01-07",
-  "HFTSEINDIA": "2026-12-31",
+  "HFTSEINDIA": "2027-01-07",
   "HNGSNGBEES": "2027-01-07",
   "ICICIB22": "2027-01-07",
   "INFRA": "2027-01-07",
@@ -124,7 +124,7 @@
   "INSURADD": "2027-01-07",
   "INSUREIETF": "2027-01-07",
   "INTERNET": "2027-01-07",
-  "ITADD": "2026-12-31",
+  "ITADD": "2027-01-07",
   "ITAXIS": "2027-01-07",
   "ITBEES": "2027-01-07",
   "ITBETA": "2027-01-01",
@@ -224,8 +224,8 @@
   "SBIVALETF": "2027-01-07",
   "SCBL": "2027-01-05",
   "SCOOBEEDAY": "2027-01-07",
-  "SECLEDBETA": "2026-12-31",
-  "SEL": "2026-12-31",
+  "SECLEDBETA": "2027-01-07",
+  "SEL": "2027-01-07",
   "SELECTIPO": "2027-01-07",
   "SENSEX1": "2027-01-07",
   "SENSEXADD": "2027-01-07",
@@ -274,8 +274,8 @@
   "SBINIFTY50": "2027-01-07",
   "SBIPSUBNK": "2027-01-07",
   "BANKCASE": "2027-01-07",
-  "TSIFDG": "2026-12-21",
-  "IDFSENSEXE": "2026-12-31",
+  "TSIFDG": "2027-01-07",
+  "IDFSENSEXE": "2027-01-07",
   "FRONTCORP": "2027-01-04",
   "LOWVOL": "2027-01-05",
   "BNKETFAXIS": "2026-12-18",
@@ -332,7 +332,9 @@
   "CARLINDIA": "2027-01-07",
   "HOTELPOLO": "2027-01-07",
   "UJINPHARMA": "2027-01-07",
-  "DEFENCBEES": "2027-01-07"
+  "DEFENCBEES": "2027-01-07",
+  "TASHIND": "2027-01-01",
+  "VEDIC": "2027-01-01"
  },
  "shareholding_retry_after": {
   "08AGG": "2026-10-27",
@@ -353,10 +355,10 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-31T09:11Z",
- "last_statements_ok": 0,
- "last_statements_fail": 0,
- "last_shareholding_ok": 185,
+ "last_batch_at": "2026-12-31T14:52Z",
+ "last_statements_ok": 18,
+ "last_statements_fail": 2,
+ "last_shareholding_ok": 186,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
   "BIRET": "2026-12-31",
@@ -392,7 +394,7 @@
   "MIHIKAPP": "2026-12-24",
   "CAMLIN-RE1": "2026-12-31"
  },
- "last_shareholding_empty": 15,
+ "last_shareholding_empty": 14,
  "last_shareholding_skipped": 0,
  "statements_failures": {
   "BAGMANE": {
@@ -589,8 +591,8 @@
   },
   "ABSL10BANK": {
    "count": 0,
-   "last_on": "2026-12-22",
-   "retry_after": "2026-12-29",
+   "last_on": "2026-12-31",
+   "retry_after": "2027-01-07",
    "note": "quote only, no results"
   },
   "ABSLBANETF": {
@@ -757,8 +759,8 @@
   },
   "CONSUMAXIS": {
    "count": 0,
-   "last_on": "2026-12-24",
-   "retry_after": "2026-12-31",
+   "last_on": "2026-12-31",
+   "retry_after": "2027-01-07",
    "note": "quote only, no results"
   },
   "CONSUMER": {
@@ -835,8 +837,8 @@
   },
   "EQUAL50": {
    "count": 0,
-   "last_on": "2026-12-24",
-   "retry_after": "2026-12-31",
+   "last_on": "2026-12-31",
+   "retry_after": "2027-01-07",
    "note": "quote only, no results"
   },
   "EQUAL50ADD": {
@@ -1057,8 +1059,8 @@
   },
   "HFTSEINDIA": {
    "count": 0,
-   "last_on": "2026-12-24",
-   "retry_after": "2026-12-31",
+   "last_on": "2026-12-31",
+   "retry_after": "2027-01-07",
    "note": "quote only, no results"
   },
   "HNGSNGBEES": {
@@ -1111,8 +1113,8 @@
   },
   "ITADD": {
    "count": 0,
-   "last_on": "2026-12-24",
-   "retry_after": "2026-12-31",
+   "last_on": "2026-12-31",
+   "retry_after": "2027-01-07",
    "note": "quote only, no results"
   },
   "ITAXIS": {
@@ -1711,14 +1713,14 @@
   },
   "SECLEDBETA": {
    "count": 0,
-   "last_on": "2026-12-24",
-   "retry_after": "2026-12-31",
+   "last_on": "2026-12-31",
+   "retry_after": "2027-01-07",
    "note": "quote only, no results"
   },
   "SEL": {
    "count": 0,
-   "last_on": "2026-12-24",
-   "retry_after": "2026-12-31",
+   "last_on": "2026-12-31",
+   "retry_after": "2027-01-07",
    "note": "quote only, no results"
   },
   "SELECTIPO": {
@@ -2011,14 +2013,14 @@
   },
   "TSIFDG": {
    "count": 0,
-   "last_on": "2026-12-14",
-   "retry_after": "2026-12-21",
+   "last_on": "2026-12-31",
+   "retry_after": "2027-01-07",
    "note": "quote only, no results"
   },
   "IDFSENSEXE": {
    "count": 0,
-   "last_on": "2026-12-24",
-   "retry_after": "2026-12-31",
+   "last_on": "2026-12-31",
+   "retry_after": "2027-01-07",
    "note": "quote only, no results"
   },
   "FRONTCORP": {
@@ -2362,6 +2364,18 @@
    "last_on": "2026-12-31",
    "retry_after": "2027-01-07",
    "note": "quote only, no results"
+  },
+  "TASHIND": {
+   "count": 1,
+   "last_on": "2026-12-31",
+   "retry_after": "2027-01-01",
+   "note": "no statement source answered"
+  },
+  "VEDIC": {
+   "count": 1,
+   "last_on": "2026-12-31",
+   "retry_after": "2027-01-01",
+   "note": "no statement source answered"
   }
  },
  "shareholding_failures": {

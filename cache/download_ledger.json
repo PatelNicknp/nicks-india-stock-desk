@@ -1,6 +1,15 @@
 {
  "incomplete": {
   "statements": [
+   "SEL",
+   "SECLEDBETA",
+   "ITADD",
+   "IDFSENSEXE",
+   "HFTSEINDIA",
+   "EQUAL50",
+   "CONSUMAXIS",
+   "ABSL10BANK",
+   "TSIFDG",
    "TPINDIA",
    "TOP20",
    "TOP15IETF",
@@ -191,28 +200,19 @@
    "BSLSENETFG",
    "BSLNIFTY",
    "BSE500IETF",
-   "BHASKAGR",
-   "BFSI",
-   "BARODARY",
-   "BANKPSU",
-   "BANKNIFTY1",
-   "BANKIETF",
-   "BANKETF",
-   "BANKBETF",
-   "BANKBETA",
-   "BANKBEES"
+   "BHASKAGR"
   ]
  },
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-12-31T03:31Z",
-   "fails": 74,
+   "cooldown_until": "2026-12-31T20:40Z",
+   "fails": 75,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
-   "cooldown_until": "2026-12-31T12:15Z",
-   "fails": 153,
+   "cooldown_until": "2026-12-31T20:40Z",
+   "fails": 154,
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE results": {
@@ -470,12 +470,12 @@
   },
   "statements:ABSL10BANK": {
    "kind": "statements",
-   "last_on": "2026-12-22",
+   "last_on": "2026-12-31",
    "note": "quote only, no results",
-   "retry_after": "2026-12-29",
+   "retry_after": "2027-01-07",
    "since": "2026-11-16",
    "ticker": "ABSL10BANK",
-   "tries": 5
+   "tries": 6
   },
   "statements:ABSLBANETF": {
    "kind": "statements",
@@ -839,12 +839,12 @@
   },
   "statements:CONSUMAXIS": {
    "kind": "statements",
-   "last_on": "2026-12-24",
+   "last_on": "2026-12-31",
    "note": "quote only, no results",
-   "retry_after": "2026-12-31",
+   "retry_after": "2027-01-07",
    "since": "2026-11-16",
    "ticker": "CONSUMAXIS",
-   "tries": 6
+   "tries": 7
   },
   "statements:CONSUMER": {
    "kind": "statements",
@@ -1037,12 +1037,12 @@
   },
   "statements:EQUAL50": {
    "kind": "statements",
-   "last_on": "2026-12-24",
+   "last_on": "2026-12-31",
    "note": "quote only, no results",
-   "retry_after": "2026-12-31",
+   "retry_after": "2027-01-07",
    "since": "2026-11-16",
    "ticker": "EQUAL50",
-   "tries": 6
+   "tries": 7
   },
   "statements:EQUAL50ADD": {
    "kind": "statements",
@@ -1433,12 +1433,12 @@
   },
   "statements:HFTSEINDIA": {
    "kind": "statements",
-   "last_on": "2026-12-24",
+   "last_on": "2026-12-31",
    "note": "quote only, no results",
-   "retry_after": "2026-12-31",
+   "retry_after": "2027-01-07",
    "since": "2026-11-16",
    "ticker": "HFTSEINDIA",
-   "tries": 6
+   "tries": 7
   },
   "statements:HNGSNGBEES": {
    "kind": "statements",
@@ -1469,12 +1469,12 @@
   },
   "statements:IDFSENSEXE": {
    "kind": "statements",
-   "last_on": "2026-12-24",
+   "last_on": "2026-12-31",
    "note": "quote only, no results",
-   "retry_after": "2026-12-31",
+   "retry_after": "2027-01-07",
    "since": "2026-11-17",
    "ticker": "IDFSENSEXE",
-   "tries": 6
+   "tries": 7
   },
   "statements:IGLFXPL-B": {
    "kind": "statements",
@@ -1595,12 +1595,12 @@
   },
   "statements:ITADD": {
    "kind": "statements",
-   "last_on": "2026-12-24",
+   "last_on": "2026-12-31",
    "note": "quote only, no results",
-   "retry_after": "2026-12-31",
+   "retry_after": "2027-01-07",
    "since": "2026-11-16",
    "ticker": "ITADD",
-   "tries": 6
+   "tries": 7
   },
   "statements:ITAXIS": {
    "kind": "statements",
@@ -2783,21 +2783,21 @@
   },
   "statements:SECLEDBETA": {
    "kind": "statements",
-   "last_on": "2026-12-24",
+   "last_on": "2026-12-31",
    "note": "quote only, no results",
-   "retry_after": "2026-12-31",
+   "retry_after": "2027-01-07",
    "since": "2026-11-16",
    "ticker": "SECLEDBETA",
-   "tries": 6
+   "tries": 7
   },
   "statements:SEL": {
    "kind": "statements",
-   "last_on": "2026-12-24",
+   "last_on": "2026-12-31",
    "note": "quote only, no results",
-   "retry_after": "2026-12-31",
+   "retry_after": "2027-01-07",
    "since": "2026-11-16",
    "ticker": "SEL",
-   "tries": 6
+   "tries": 7
   },
   "statements:SELECTIPO": {
    "kind": "statements",
@@ -3069,6 +3069,15 @@
    "ticker": "TANDHANENG",
    "tries": 2
   },
+  "statements:TASHIND": {
+   "kind": "statements",
+   "last_on": "2026-12-31",
+   "note": "no statement source answered",
+   "retry_after": "2027-01-01",
+   "since": "2026-12-31",
+   "ticker": "TASHIND",
+   "tries": 1
+  },
   "statements:TCC": {
    "kind": "statements",
    "last_on": "2026-12-28",
@@ -3197,12 +3206,12 @@
   },
   "statements:TSIFDG": {
    "kind": "statements",
-   "last_on": "2026-12-14",
+   "last_on": "2026-12-31",
    "note": "quote only, no results",
-   "retry_after": "2026-12-21",
+   "retry_after": "2027-01-07",
    "since": "2026-11-17",
    "ticker": "TSIFDG",
-   "tries": 4
+   "tries": 5
   },
   "statements:TSIFRG": {
    "kind": "statements",
@@ -3248,6 +3257,15 @@
    "since": "2026-11-17",
    "ticker": "VALUEAXIS",
    "tries": 6
+  },
+  "statements:VEDIC": {
+   "kind": "statements",
+   "last_on": "2026-12-31",
+   "note": "no statement source answered",
+   "retry_after": "2027-01-01",
+   "since": "2026-12-31",
+   "ticker": "VEDIC",
+   "tries": 1
   },
   "statements:VERITASFIN": {
    "kind": "statements",
