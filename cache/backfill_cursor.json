@@ -319,13 +319,13 @@
   "BIRLACAP": "2027-01-04",
   "ATOMBERG": "2027-01-04",
   "PRISMOYO": "2027-01-01",
-  "BIRLATR": "2027-01-01",
+  "BIRLATR": "2027-01-02",
   "PANTHAORA": "2026-12-31",
   "SILLVERTON": "2027-01-06",
   "SVATANTRA": "2027-01-06",
-  "INFRAIND": "2027-01-01",
-  "NILKANTH": "2027-01-01",
-  "TANDHANENG": "2027-01-01",
+  "INFRAIND": "2027-01-02",
+  "NILKANTH": "2027-01-02",
+  "TANDHANENG": "2027-01-02",
   "OLIL": "2027-01-01",
   "TRIVENIPT": "2027-01-01",
   "APPLCONTNR": "2027-01-07",
@@ -333,8 +333,8 @@
   "HOTELPOLO": "2027-01-07",
   "UJINPHARMA": "2027-01-07",
   "DEFENCBEES": "2027-01-07",
-  "TASHIND": "2027-01-01",
-  "VEDIC": "2027-01-01"
+  "TASHIND": "2027-01-02",
+  "VEDIC": "2027-01-02"
  },
  "shareholding_retry_after": {
   "08AGG": "2026-10-27",
@@ -355,44 +355,44 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2026-12-31T17:37Z",
+ "last_batch_at": "2026-12-31T21:18Z",
  "last_statements_ok": 0,
- "last_statements_fail": 0,
+ "last_statements_fail": 6,
  "last_shareholding_ok": 186,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
-  "BIRET": "2026-12-31",
-  "EMBASSY": "2026-12-31",
-  "BAGMANE": "2026-12-31",
+  "BIRET": "2027-01-01",
+  "EMBASSY": "2027-01-01",
+  "BAGMANE": "2027-01-01",
   "DUMMYHEG": "2026-11-27",
   "DUMMYINGL1": "2026-11-04",
   "DUMMYINGL2": "2026-11-04",
-  "DUMMYINXGN": "2026-12-31",
+  "DUMMYINXGN": "2027-01-01",
   "OLAELEC-RE": "2026-10-27",
-  "APLABPP": "2026-12-31",
-  "ATLPP": "2026-12-31",
-  "GSAILPP": "2026-12-31",
+  "APLABPP": "2027-01-01",
+  "ATLPP": "2027-01-01",
+  "GSAILPP": "2027-01-01",
   "JAYKAYPP": "2026-12-31",
   "QDLCCPS": "2026-12-11",
-  "SURAJINDPP": "2026-12-31",
-  "VERTEXPP": "2026-12-31",
+  "SURAJINDPP": "2027-01-01",
+  "VERTEXPP": "2027-01-01",
   "ICICIPRULI": "2026-10-27",
   "ACESEPP": "2026-11-20",
   "SHIVAM-RE1": "2026-11-16",
   "ANIRITPP": "2026-12-11",
   "CENTEXTPP": "2026-12-21",
-  "OLAPP": "2026-12-31",
+  "OLAPP": "2027-01-01",
   "SUVID-RE": "2026-11-17",
   "PRAXIS-RE3": "2026-12-01",
-  "FRATELLIPP": "2026-12-31",
-  "INDRAYANIPP": "2026-12-31",
+  "FRATELLIPP": "2027-01-01",
+  "INDRAYANIPP": "2027-01-01",
   "SMLMAH-RE": "2026-12-07",
   "SHRADDHAPP": "2026-12-16",
   "BONLON-RE": "2026-12-11",
   "ROML": "2026-12-07",
-  "EVONILEPP": "2026-12-31",
+  "EVONILEPP": "2027-01-01",
   "MIHIKAPP": "2026-12-24",
-  "CAMLIN-RE1": "2026-12-31"
+  "CAMLIN-RE1": "2027-01-01"
  },
  "last_shareholding_empty": 14,
  "last_shareholding_skipped": 0,
@@ -2282,9 +2282,9 @@
    "note": "quote only, no results"
   },
   "BIRLATR": {
-   "count": 3,
-   "last_on": "2026-12-31",
-   "retry_after": "2027-01-01",
+   "count": 4,
+   "last_on": "2027-01-01",
+   "retry_after": "2027-01-02",
    "note": "no statement source answered"
   },
   "PANTHAORA": {
@@ -2306,21 +2306,21 @@
    "note": "quote only, no results"
   },
   "INFRAIND": {
-   "count": 2,
-   "last_on": "2026-12-31",
-   "retry_after": "2027-01-01",
+   "count": 3,
+   "last_on": "2027-01-01",
+   "retry_after": "2027-01-02",
    "note": "no statement source answered"
   },
   "NILKANTH": {
-   "count": 2,
-   "last_on": "2026-12-31",
-   "retry_after": "2027-01-01",
+   "count": 3,
+   "last_on": "2027-01-01",
+   "retry_after": "2027-01-02",
    "note": "no statement source answered"
   },
   "TANDHANENG": {
-   "count": 2,
-   "last_on": "2026-12-31",
-   "retry_after": "2027-01-01",
+   "count": 3,
+   "last_on": "2027-01-01",
+   "retry_after": "2027-01-02",
    "note": "no statement source answered"
   },
   "OLIL": {
@@ -2366,15 +2366,15 @@
    "note": "quote only, no results"
   },
   "TASHIND": {
-   "count": 1,
-   "last_on": "2026-12-31",
-   "retry_after": "2027-01-01",
+   "count": 2,
+   "last_on": "2027-01-01",
+   "retry_after": "2027-01-02",
    "note": "no statement source answered"
   },
   "VEDIC": {
-   "count": 1,
-   "last_on": "2026-12-31",
-   "retry_after": "2027-01-01",
+   "count": 2,
+   "last_on": "2027-01-01",
+   "retry_after": "2027-01-02",
    "note": "no statement source answered"
   }
  },

@@ -206,13 +206,13 @@
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2026-12-31T20:40Z",
-   "fails": 75,
+   "cooldown_until": "2027-01-01T03:04Z",
+   "fails": 76,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
-   "cooldown_until": "2026-12-31T20:40Z",
-   "fails": 154,
+   "cooldown_until": "2027-01-01T03:04Z",
+   "fails": 155,
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE results": {
@@ -242,8 +242,8 @@
   },
   "Yahoo NS": {
    "cooldown_until": "",
-   "fails": 0,
-   "last_error": ""
+   "fails": 1,
+   "last_error": "skipped after repeated failures in this run"
   }
  },
  "stalls": {
@@ -257,7 +257,7 @@
   },
   "statements": {
    "cooldown_until": "",
-   "runs": 0
+   "runs": 1
   }
  },
  "unavailable": {
@@ -767,12 +767,12 @@
   },
   "statements:BIRLATR": {
    "kind": "statements",
-   "last_on": "2026-12-31",
+   "last_on": "2027-01-01",
    "note": "no statement source answered",
-   "retry_after": "2027-01-01",
+   "retry_after": "2027-01-02",
    "since": "2026-12-29",
    "ticker": "BIRLATR",
-   "tries": 3
+   "tries": 4
   },
   "statements:BNKETFAXIS": {
    "kind": "statements",
@@ -1541,12 +1541,12 @@
   },
   "statements:INFRAIND": {
    "kind": "statements",
-   "last_on": "2026-12-31",
+   "last_on": "2027-01-01",
    "note": "no statement source answered",
-   "retry_after": "2027-01-01",
+   "retry_after": "2027-01-02",
    "since": "2026-12-30",
    "ticker": "INFRAIND",
-   "tries": 2
+   "tries": 3
   },
   "statements:INSURADD": {
    "kind": "statements",
@@ -2387,12 +2387,12 @@
   },
   "statements:NILKANTH": {
    "kind": "statements",
-   "last_on": "2026-12-31",
+   "last_on": "2027-01-01",
    "note": "no statement source answered",
-   "retry_after": "2027-01-01",
+   "retry_after": "2027-01-02",
    "since": "2026-12-30",
    "ticker": "NILKANTH",
-   "tries": 2
+   "tries": 3
   },
   "statements:NORRIS": {
    "kind": "statements",
@@ -3062,21 +3062,21 @@
   },
   "statements:TANDHANENG": {
    "kind": "statements",
-   "last_on": "2026-12-31",
+   "last_on": "2027-01-01",
    "note": "no statement source answered",
-   "retry_after": "2027-01-01",
+   "retry_after": "2027-01-02",
    "since": "2026-12-30",
    "ticker": "TANDHANENG",
-   "tries": 2
+   "tries": 3
   },
   "statements:TASHIND": {
    "kind": "statements",
-   "last_on": "2026-12-31",
+   "last_on": "2027-01-01",
    "note": "no statement source answered",
-   "retry_after": "2027-01-01",
+   "retry_after": "2027-01-02",
    "since": "2026-12-31",
    "ticker": "TASHIND",
-   "tries": 1
+   "tries": 2
   },
   "statements:TCC": {
    "kind": "statements",
@@ -3260,12 +3260,12 @@
   },
   "statements:VEDIC": {
    "kind": "statements",
-   "last_on": "2026-12-31",
+   "last_on": "2027-01-01",
    "note": "no statement source answered",
-   "retry_after": "2027-01-01",
+   "retry_after": "2027-01-02",
    "since": "2026-12-31",
    "ticker": "VEDIC",
-   "tries": 1
+   "tries": 2
   },
   "statements:VERITASFIN": {
    "kind": "statements",
