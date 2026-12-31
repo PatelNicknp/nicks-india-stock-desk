@@ -1,6 +1,18 @@
 {
  "incomplete": {
   "statements": [
+   "ZMILGFIN",
+   "VIKASPROP",
+   "VALUEAXIS",
+   "VALUE",
+   "VAL30IETF",
+   "RAIDEEPIND",
+   "NEXT30ADD",
+   "LICNFNHGP",
+   "TRAVELPLUS",
+   "TMCINDIA",
+   "TIERAMET",
+   "PRISMOYO",
    "SEL",
    "SECLEDBETA",
    "ITADD",
@@ -188,19 +200,7 @@
    "ESG",
    "EQUAL50ADD",
    "EQUAL200",
-   "ENERGYAXIS",
-   "ENERGY",
-   "ECAPINSURE",
-   "DIVIDEND",
-   "DEFENCE",
-   "CPSEETF",
-   "CONSUMIETF",
-   "CONSUMER",
-   "COMMOIETF",
-   "BSLSENETFG",
-   "BSLNIFTY",
-   "BSE500IETF",
-   "BHASKAGR"
+   "ENERGYAXIS"
   ]
  },
  "needs_person": {},
@@ -242,8 +242,8 @@
   },
   "Yahoo NS": {
    "cooldown_until": "",
-   "fails": 1,
-   "last_error": "skipped after repeated failures in this run"
+   "fails": 0,
+   "last_error": ""
   }
  },
  "stalls": {
@@ -257,7 +257,7 @@
   },
   "statements": {
    "cooldown_until": "",
-   "runs": 1
+   "runs": 0
   }
  },
  "unavailable": {
@@ -1757,12 +1757,12 @@
   },
   "statements:LICNFNHGP": {
    "kind": "statements",
-   "last_on": "2026-12-25",
+   "last_on": "2027-01-01",
    "note": "quote only, no results",
-   "retry_after": "2027-01-01",
+   "retry_after": "2027-01-08",
    "since": "2026-11-16",
    "ticker": "LICNFNHGP",
-   "tries": 6
+   "tries": 7
   },
   "statements:LICNMID100": {
    "kind": "statements",
@@ -2225,12 +2225,12 @@
   },
   "statements:NEXT30ADD": {
    "kind": "statements",
-   "last_on": "2026-12-25",
+   "last_on": "2027-01-01",
    "note": "quote only, no results",
-   "retry_after": "2027-01-01",
+   "retry_after": "2027-01-08",
    "since": "2026-11-16",
    "ticker": "NEXT30ADD",
-   "tries": 6
+   "tries": 7
   },
   "statements:NEXT50": {
    "kind": "statements",
@@ -2439,15 +2439,6 @@
    "ticker": "OIVL",
    "tries": 7
   },
-  "statements:OLIL": {
-   "kind": "statements",
-   "last_on": "2026-12-31",
-   "note": "no statement source answered",
-   "retry_after": "2027-01-01",
-   "since": "2026-12-31",
-   "ticker": "OLIL",
-   "tries": 1
-  },
   "statements:ORIENTTR": {
    "kind": "statements",
    "last_on": "2026-12-31",
@@ -2513,12 +2504,12 @@
   },
   "statements:PRISMOYO": {
    "kind": "statements",
-   "last_on": "2026-12-25",
+   "last_on": "2027-01-01",
    "note": "quote only, no results",
-   "retry_after": "2027-01-01",
+   "retry_after": "2027-01-08",
    "since": "2026-12-25",
    "ticker": "PRISMOYO",
-   "tries": 1
+   "tries": 2
   },
   "statements:PSUBANK": {
    "kind": "statements",
@@ -2594,12 +2585,12 @@
   },
   "statements:RAIDEEPIND": {
    "kind": "statements",
-   "last_on": "2026-12-25",
+   "last_on": "2027-01-01",
    "note": "quote only, no results",
-   "retry_after": "2027-01-01",
+   "retry_after": "2027-01-08",
    "since": "2026-12-03",
    "ticker": "RAIDEEPIND",
-   "tries": 3
+   "tries": 4
   },
   "statements:RAJVIR": {
    "kind": "statements",
@@ -3125,21 +3116,21 @@
   },
   "statements:TIERAMET": {
    "kind": "statements",
-   "last_on": "2026-12-25",
+   "last_on": "2027-01-01",
    "note": "quote only, no results",
-   "retry_after": "2027-01-01",
+   "retry_after": "2027-01-08",
    "since": "2026-12-18",
    "ticker": "TIERAMET",
-   "tries": 2
+   "tries": 3
   },
   "statements:TMCINDIA": {
    "kind": "statements",
-   "last_on": "2026-12-25",
+   "last_on": "2027-01-01",
    "note": "quote only, no results",
-   "retry_after": "2027-01-01",
+   "retry_after": "2027-01-08",
    "since": "2026-12-18",
    "ticker": "TMCINDIA",
-   "tries": 2
+   "tries": 3
   },
   "statements:TOP100CASE": {
    "kind": "statements",
@@ -3188,21 +3179,12 @@
   },
   "statements:TRAVELPLUS": {
    "kind": "statements",
-   "last_on": "2026-12-25",
+   "last_on": "2027-01-01",
    "note": "quote only, no results",
-   "retry_after": "2027-01-01",
+   "retry_after": "2027-01-08",
    "since": "2026-12-18",
    "ticker": "TRAVELPLUS",
-   "tries": 2
-  },
-  "statements:TRIVENIPT": {
-   "kind": "statements",
-   "last_on": "2026-12-31",
-   "note": "no statement source answered",
-   "retry_after": "2027-01-01",
-   "since": "2026-12-31",
-   "ticker": "TRIVENIPT",
-   "tries": 1
+   "tries": 3
   },
   "statements:TSIFDG": {
    "kind": "statements",
@@ -3233,30 +3215,30 @@
   },
   "statements:VAL30IETF": {
    "kind": "statements",
-   "last_on": "2026-12-25",
+   "last_on": "2027-01-01",
    "note": "quote only, no results",
-   "retry_after": "2027-01-01",
+   "retry_after": "2027-01-08",
    "since": "2026-11-17",
    "ticker": "VAL30IETF",
-   "tries": 6
+   "tries": 7
   },
   "statements:VALUE": {
    "kind": "statements",
-   "last_on": "2026-12-25",
+   "last_on": "2027-01-01",
    "note": "quote only, no results",
-   "retry_after": "2027-01-01",
+   "retry_after": "2027-01-08",
    "since": "2026-11-17",
    "ticker": "VALUE",
-   "tries": 6
+   "tries": 7
   },
   "statements:VALUEAXIS": {
    "kind": "statements",
-   "last_on": "2026-12-25",
+   "last_on": "2027-01-01",
    "note": "quote only, no results",
-   "retry_after": "2027-01-01",
+   "retry_after": "2027-01-08",
    "since": "2026-11-17",
    "ticker": "VALUEAXIS",
-   "tries": 6
+   "tries": 7
   },
   "statements:VEDIC": {
    "kind": "statements",
@@ -3278,21 +3260,21 @@
   },
   "statements:VIKASPROP": {
    "kind": "statements",
-   "last_on": "2026-12-25",
+   "last_on": "2027-01-01",
    "note": "quote only, no results",
-   "retry_after": "2027-01-01",
+   "retry_after": "2027-01-08",
    "since": "2026-11-17",
    "ticker": "VIKASPROP",
-   "tries": 6
+   "tries": 7
   },
   "statements:ZMILGFIN": {
    "kind": "statements",
-   "last_on": "2026-12-25",
+   "last_on": "2027-01-01",
    "note": "quote only, no results",
-   "retry_after": "2027-01-01",
+   "retry_after": "2027-01-08",
    "since": "2026-11-17",
    "ticker": "ZMILGFIN",
-   "tries": 6
+   "tries": 7
   },
   "statements:ZODIAC": {
    "kind": "statements",
