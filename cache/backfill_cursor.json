@@ -319,20 +319,20 @@
   "BIRLACAP": "2027-01-04",
   "ATOMBERG": "2027-01-04",
   "PRISMOYO": "2027-01-08",
-  "BIRLATR": "2027-01-02",
+  "BIRLATR": "2027-01-05",
   "PANTHAORA": "2026-12-31",
   "SILLVERTON": "2027-01-06",
   "SVATANTRA": "2027-01-06",
-  "INFRAIND": "2027-01-02",
-  "NILKANTH": "2027-01-02",
-  "TANDHANENG": "2027-01-02",
+  "INFRAIND": "2027-01-03",
+  "NILKANTH": "2027-01-03",
+  "TANDHANENG": "2027-01-03",
   "APPLCONTNR": "2027-01-07",
   "CARLINDIA": "2027-01-07",
   "HOTELPOLO": "2027-01-07",
   "UJINPHARMA": "2027-01-07",
   "DEFENCBEES": "2027-01-07",
-  "TASHIND": "2027-01-02",
-  "VEDIC": "2027-01-02"
+  "TASHIND": "2027-01-03",
+  "VEDIC": "2027-01-03"
  },
  "shareholding_retry_after": {
   "08AGG": "2026-10-27",
@@ -353,33 +353,33 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2027-01-01T17:59Z",
- "last_statements_ok": 12,
- "last_statements_fail": 0,
+ "last_batch_at": "2027-01-01T19:23Z",
+ "last_statements_ok": 0,
+ "last_statements_fail": 6,
  "last_shareholding_ok": 188,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
-  "BIRET": "2027-01-01",
-  "EMBASSY": "2027-01-01",
-  "BAGMANE": "2027-01-01",
+  "BIRET": "2027-01-02",
+  "EMBASSY": "2027-01-02",
+  "BAGMANE": "2027-01-02",
   "DUMMYHEG": "2026-11-27",
   "DUMMYINGL1": "2026-11-04",
   "DUMMYINGL2": "2026-11-04",
-  "DUMMYINXGN": "2027-01-01",
+  "DUMMYINXGN": "2027-01-02",
   "OLAELEC-RE": "2026-10-27",
-  "APLABPP": "2027-01-01",
-  "ATLPP": "2027-01-01",
-  "GSAILPP": "2027-01-01",
-  "JAYKAYPP": "2027-01-01",
+  "APLABPP": "2027-01-02",
+  "ATLPP": "2027-01-02",
+  "GSAILPP": "2027-01-02",
+  "JAYKAYPP": "2027-01-02",
   "QDLCCPS": "2026-12-11",
-  "SURAJINDPP": "2027-01-01",
-  "VERTEXPP": "2027-01-01",
+  "SURAJINDPP": "2027-01-02",
+  "VERTEXPP": "2027-01-02",
   "ICICIPRULI": "2026-10-27",
   "ACESEPP": "2026-11-20",
   "SHIVAM-RE1": "2026-11-16",
   "ANIRITPP": "2026-12-11",
   "CENTEXTPP": "2026-12-21",
-  "OLAPP": "2027-01-01",
+  "OLAPP": "2027-01-02",
   "SUVID-RE": "2026-11-17",
   "PRAXIS-RE3": "2026-12-01",
   "FRATELLIPP": "2027-01-01",
@@ -388,7 +388,7 @@
   "SHRADDHAPP": "2026-12-16",
   "BONLON-RE": "2026-12-11",
   "ROML": "2026-12-07",
-  "EVONILEPP": "2027-01-01",
+  "EVONILEPP": "2027-01-02",
   "MIHIKAPP": "2026-12-24",
   "CAMLIN-RE1": "2027-01-01"
  },
@@ -2280,9 +2280,9 @@
    "note": "quote only, no results"
   },
   "BIRLATR": {
-   "count": 4,
-   "last_on": "2027-01-01",
-   "retry_after": "2027-01-02",
+   "count": 5,
+   "last_on": "2027-01-02",
+   "retry_after": "2027-01-05",
    "note": "no statement source answered"
   },
   "PANTHAORA": {
@@ -2304,21 +2304,21 @@
    "note": "quote only, no results"
   },
   "INFRAIND": {
-   "count": 3,
-   "last_on": "2027-01-01",
-   "retry_after": "2027-01-02",
+   "count": 4,
+   "last_on": "2027-01-02",
+   "retry_after": "2027-01-03",
    "note": "no statement source answered"
   },
   "NILKANTH": {
-   "count": 3,
-   "last_on": "2027-01-01",
-   "retry_after": "2027-01-02",
+   "count": 4,
+   "last_on": "2027-01-02",
+   "retry_after": "2027-01-03",
    "note": "no statement source answered"
   },
   "TANDHANENG": {
-   "count": 3,
-   "last_on": "2027-01-01",
-   "retry_after": "2027-01-02",
+   "count": 4,
+   "last_on": "2027-01-02",
+   "retry_after": "2027-01-03",
    "note": "no statement source answered"
   },
   "APPLCONTNR": {
@@ -2352,15 +2352,15 @@
    "note": "quote only, no results"
   },
   "TASHIND": {
-   "count": 2,
-   "last_on": "2027-01-01",
-   "retry_after": "2027-01-02",
+   "count": 3,
+   "last_on": "2027-01-02",
+   "retry_after": "2027-01-03",
    "note": "no statement source answered"
   },
   "VEDIC": {
-   "count": 2,
-   "last_on": "2027-01-01",
-   "retry_after": "2027-01-02",
+   "count": 3,
+   "last_on": "2027-01-02",
+   "retry_after": "2027-01-03",
    "note": "no statement source answered"
   }
  },
