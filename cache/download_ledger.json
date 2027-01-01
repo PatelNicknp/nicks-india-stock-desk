@@ -1,6 +1,11 @@
 {
  "incomplete": {
   "statements": [
+   "NATPLY",
+   "08QPR",
+   "MSCIADD",
+   "08AGG",
+   "IGLFXPL-B",
    "ZMILGFIN",
    "VIKASPROP",
    "VALUEAXIS",
@@ -195,24 +200,19 @@
    "FMCGADD",
    "FLEXIADD",
    "FINIETF",
-   "EVINDIA",
-   "EVIETF",
-   "ESG",
-   "EQUAL50ADD",
-   "EQUAL200",
-   "ENERGYAXIS"
+   "EVINDIA"
   ]
  },
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2027-01-01T03:04Z",
-   "fails": 76,
+   "cooldown_until": "2027-01-01T23:46Z",
+   "fails": 77,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
-   "cooldown_until": "2027-01-01T15:44Z",
-   "fails": 157,
+   "cooldown_until": "2027-01-01T23:46Z",
+   "fails": 158,
    "last_error": "skipped after repeated failures in this run"
   },
   "NSE results": {
@@ -335,12 +335,12 @@
   },
   "statements:08AGG": {
    "kind": "statements",
-   "last_on": "2026-12-23",
+   "last_on": "2027-01-01",
    "note": "quote only, no results",
-   "retry_after": "2026-12-30",
+   "retry_after": "2027-01-08",
    "since": "2026-11-16",
    "ticker": "08AGG",
-   "tries": 6
+   "tries": 7
   },
   "statements:08GPG": {
    "kind": "statements",
@@ -362,12 +362,12 @@
   },
   "statements:08QPR": {
    "kind": "statements",
-   "last_on": "2026-12-24",
+   "last_on": "2027-01-01",
    "note": "quote only, no results",
-   "retry_after": "2026-12-31",
+   "retry_after": "2027-01-08",
    "since": "2026-12-07",
    "ticker": "08QPR",
-   "tries": 3
+   "tries": 4
   },
   "statements:11AGG": {
    "kind": "statements",
@@ -1478,12 +1478,12 @@
   },
   "statements:IGLFXPL-B": {
    "kind": "statements",
-   "last_on": "2026-12-15",
+   "last_on": "2027-01-01",
    "note": "quote only, no results",
-   "retry_after": "2026-12-22",
+   "retry_after": "2027-01-08",
    "since": "2026-12-03",
    "ticker": "IGLFXPL-B",
-   "tries": 2
+   "tries": 3
   },
   "statements:IL&FSTRANS": {
    "kind": "statements",
@@ -2189,12 +2189,12 @@
   },
   "statements:MSCIADD": {
    "kind": "statements",
-   "last_on": "2026-12-23",
+   "last_on": "2027-01-01",
    "note": "quote only, no results",
-   "retry_after": "2026-12-30",
+   "retry_after": "2027-01-08",
    "since": "2026-11-17",
    "ticker": "MSCIADD",
-   "tries": 5
+   "tries": 6
   },
   "statements:MULTICAP": {
    "kind": "statements",
@@ -2207,12 +2207,12 @@
   },
   "statements:NATPLY": {
    "kind": "statements",
-   "last_on": "2026-12-24",
+   "last_on": "2027-01-01",
    "note": "quote only, no results",
-   "retry_after": "2026-12-31",
+   "retry_after": "2027-01-08",
    "since": "2026-11-18",
    "ticker": "NATPLY",
-   "tries": 6
+   "tries": 7
   },
   "statements:NETF": {
    "kind": "statements",

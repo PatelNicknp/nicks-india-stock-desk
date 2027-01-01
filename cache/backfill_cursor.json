@@ -25,7 +25,7 @@
   "ORTEL": "2027-01-05",
   "ZODIAC": "2027-01-06",
   "SHIVAM-RE1": "2026-11-23",
-  "08AGG": "2026-12-30",
+  "08AGG": "2027-01-08",
   "08GPG": "2027-01-06",
   "08MPD": "2027-01-06",
   "11AGG": "2027-01-06",
@@ -262,7 +262,7 @@
   "ZMILGFIN": "2027-01-08",
   "BIRLATOTAL": "2027-01-07",
   "LICNETFSEN": "2027-01-07",
-  "MSCIADD": "2026-12-30",
+  "MSCIADD": "2027-01-08",
   "SBIDEFETF": "2027-01-07",
   "DATIWARE": "2027-01-05",
   "EBANK10": "2027-01-05",
@@ -279,7 +279,7 @@
   "FRONTCORP": "2027-01-04",
   "LOWVOL": "2027-01-05",
   "BNKETFAXIS": "2026-12-18",
-  "NATPLY": "2026-12-31",
+  "NATPLY": "2027-01-08",
   "ISIFHLSG": "2026-11-26",
   "JKSHAH": "2027-01-06",
   "PRAXIS-RE3": "2026-11-28",
@@ -290,9 +290,9 @@
   "FOODLINK": "2027-01-03",
   "RAIDEEPIND": "2027-01-08",
   "TSIFRG": "2026-12-10",
-  "IGLFXPL-B": "2026-12-22",
+  "IGLFXPL-B": "2027-01-08",
   "HEGRAPHITE": "2027-01-04",
-  "08QPR": "2026-12-31",
+  "08QPR": "2027-01-08",
   "INDINFRA": "2027-01-04",
   "MATANGI": "2027-01-05",
   "MONOMARK": "2027-01-06",
@@ -353,10 +353,10 @@
   "JAYKAYPP": "2026-11-12",
   "OLAPP": "2026-11-12"
  },
- "last_batch_at": "2027-01-01T11:43Z",
- "last_statements_ok": 0,
+ "last_batch_at": "2027-01-01T17:59Z",
+ "last_statements_ok": 12,
  "last_statements_fail": 0,
- "last_shareholding_ok": 186,
+ "last_shareholding_ok": 188,
  "last_shareholding_fail": 0,
  "shareholding_empty_on": {
   "BIRET": "2027-01-01",
@@ -370,7 +370,7 @@
   "APLABPP": "2027-01-01",
   "ATLPP": "2027-01-01",
   "GSAILPP": "2027-01-01",
-  "JAYKAYPP": "2026-12-31",
+  "JAYKAYPP": "2027-01-01",
   "QDLCCPS": "2026-12-11",
   "SURAJINDPP": "2027-01-01",
   "VERTEXPP": "2027-01-01",
@@ -392,7 +392,7 @@
   "MIHIKAPP": "2026-12-24",
   "CAMLIN-RE1": "2027-01-01"
  },
- "last_shareholding_empty": 14,
+ "last_shareholding_empty": 12,
  "last_shareholding_skipped": 0,
  "statements_failures": {
   "BAGMANE": {
@@ -517,8 +517,8 @@
   },
   "08AGG": {
    "count": 0,
-   "last_on": "2026-12-23",
-   "retry_after": "2026-12-30",
+   "last_on": "2027-01-01",
+   "retry_after": "2027-01-08",
    "note": "quote only, no results"
   },
   "08GPG": {
@@ -1939,8 +1939,8 @@
   },
   "MSCIADD": {
    "count": 0,
-   "last_on": "2026-12-23",
-   "retry_after": "2026-12-30",
+   "last_on": "2027-01-01",
+   "retry_after": "2027-01-08",
    "note": "quote only, no results"
   },
   "SBIDEFETF": {
@@ -2041,8 +2041,8 @@
   },
   "NATPLY": {
    "count": 0,
-   "last_on": "2026-12-24",
-   "retry_after": "2026-12-31",
+   "last_on": "2027-01-01",
+   "retry_after": "2027-01-08",
    "note": "quote only, no results"
   },
   "ISIFHLSG": {
@@ -2107,8 +2107,8 @@
   },
   "IGLFXPL-B": {
    "count": 0,
-   "last_on": "2026-12-15",
-   "retry_after": "2026-12-22",
+   "last_on": "2027-01-01",
+   "retry_after": "2027-01-08",
    "note": "quote only, no results"
   },
   "HEGRAPHITE": {
@@ -2119,8 +2119,8 @@
   },
   "08QPR": {
    "count": 0,
-   "last_on": "2026-12-24",
-   "retry_after": "2026-12-31",
+   "last_on": "2027-01-01",
+   "retry_after": "2027-01-08",
    "note": "quote only, no results"
   },
   "INDINFRA": {
