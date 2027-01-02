@@ -206,8 +206,8 @@
  "needs_person": {},
  "providers": {
   "BSE results": {
-   "cooldown_until": "2027-01-01T23:46Z",
-   "fails": 77,
+   "cooldown_until": "2027-01-03T01:03Z",
+   "fails": 78,
    "last_error": "skipped after repeated failures in this run"
   },
   "BSE shareholding": {
@@ -242,7 +242,7 @@
   },
   "Yahoo NS": {
    "cooldown_until": "",
-   "fails": 1,
+   "fails": 2,
    "last_error": "skipped after repeated failures in this run"
   }
  },
@@ -257,7 +257,7 @@
   },
   "statements": {
    "cooldown_until": "",
-   "runs": 0
+   "runs": 1
   }
  },
  "unavailable": {
@@ -1136,12 +1136,12 @@
   },
   "statements:FOODLINK": {
    "kind": "statements",
-   "last_on": "2026-12-27",
-   "note": "quote only, no results",
-   "retry_after": "2027-01-03",
+   "last_on": "2027-01-03",
+   "note": "no statement source answered",
+   "retry_after": "2027-01-04",
    "since": "2026-12-03",
    "ticker": "FOODLINK",
-   "tries": 7
+   "tries": 8
   },
   "statements:FRONTCORP": {
    "kind": "statements",
@@ -1541,12 +1541,12 @@
   },
   "statements:INFRAIND": {
    "kind": "statements",
-   "last_on": "2027-01-02",
+   "last_on": "2027-01-03",
    "note": "no statement source answered",
-   "retry_after": "2027-01-03",
+   "retry_after": "2027-01-06",
    "since": "2026-12-30",
    "ticker": "INFRAIND",
-   "tries": 4
+   "tries": 5
   },
   "statements:INSURADD": {
    "kind": "statements",
@@ -2387,12 +2387,12 @@
   },
   "statements:NILKANTH": {
    "kind": "statements",
-   "last_on": "2027-01-02",
+   "last_on": "2027-01-03",
    "note": "no statement source answered",
-   "retry_after": "2027-01-03",
+   "retry_after": "2027-01-06",
    "since": "2026-12-30",
    "ticker": "NILKANTH",
-   "tries": 4
+   "tries": 5
   },
   "statements:NORRIS": {
    "kind": "statements",
@@ -3053,21 +3053,21 @@
   },
   "statements:TANDHANENG": {
    "kind": "statements",
-   "last_on": "2027-01-02",
+   "last_on": "2027-01-03",
    "note": "no statement source answered",
-   "retry_after": "2027-01-03",
+   "retry_after": "2027-01-06",
    "since": "2026-12-30",
    "ticker": "TANDHANENG",
-   "tries": 4
+   "tries": 5
   },
   "statements:TASHIND": {
    "kind": "statements",
-   "last_on": "2027-01-02",
+   "last_on": "2027-01-03",
    "note": "no statement source answered",
-   "retry_after": "2027-01-03",
+   "retry_after": "2027-01-04",
    "since": "2026-12-31",
    "ticker": "TASHIND",
-   "tries": 3
+   "tries": 4
   },
   "statements:TCC": {
    "kind": "statements",
@@ -3242,12 +3242,12 @@
   },
   "statements:VEDIC": {
    "kind": "statements",
-   "last_on": "2027-01-02",
+   "last_on": "2027-01-03",
    "note": "no statement source answered",
-   "retry_after": "2027-01-03",
+   "retry_after": "2027-01-04",
    "since": "2026-12-31",
    "ticker": "VEDIC",
-   "tries": 3
+   "tries": 4
   },
   "statements:VERITASFIN": {
    "kind": "statements",
